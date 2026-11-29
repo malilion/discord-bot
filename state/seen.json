@@ -614,14 +614,14 @@
   "radar": {
     "lastDate": "2026-11-24",
     "posted": {
-      "news": "2026-11-28",
-      "official": "2026-11-28",
-      "tools": "2026-11-28",
-      "releases": "2026-11-28",
-      "events": "2026-11-28",
-      "papers": "2026-11-28",
-      "tutorials": "2026-11-28",
-      "research": "2026-11-28"
+      "news": "2026-11-29",
+      "official": "2026-11-29",
+      "tools": "2026-11-29",
+      "releases": "2026-11-29",
+      "events": "2026-11-29",
+      "papers": "2026-11-29",
+      "tutorials": "2026-11-29",
+      "research": "2026-11-29"
     },
     "seen": {
       "news": [
@@ -694,7 +694,21 @@
         "https://github.com/convex/convex-backend-skill/issues/64",
         "https://www.citroenet.org.uk/miscellaneous/hydraulics/hydraulics-1.html",
         "https://twitter.com/michael_nielsen/status/2126359767362748777",
-        "https://virtuallyfun.com/2026/11/22/the-ultimate-att-unix-pc-3b1-vm-w-tcp-ip-and-apps/"
+        "https://virtuallyfun.com/2026/11/22/the-ultimate-att-unix-pc-3b1-vm-w-tcp-ip-and-apps/",
+        "https://www.engadget.com/2325814/important-gemini-security-settings-should-be-using/",
+        "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+        "https://www.engadget.com/2324752/questions-avoid-asking-chatgpt-why/",
+        "https://news.google.com/rss/articles/CBMid0FVX3lxTE53S3hiMjBaUUYzNTNYMUdVX3IzelU4a2ZCdkJ3dGE4YXNuRG5FRTlxTTkyLVNGTWFwMmFyWDh2MHZGUkdtTE5VMGo5Y0tjYkFpYWZIZlFfdmZrc2ZhN2NabTgxVk5pRW94X2FnNm9SS0cwR1ozWE00?oc=5",
+        "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+        "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/",
+        "https://www.engadget.com/2326013/nvidia-first-gpu-reason-iconic/",
+        "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+        "https://tinysfo.com/",
+        "https://github.com/pocketbase/pocketbase/issues/7872",
+        "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+        "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
+        "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+        "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive"
       ],
       "official": [
         "https://huggingface.co/blog/allenai/robotrack",
@@ -774,7 +788,12 @@
         "https://warblize.com/",
         "https://github.com/Marvinviverge/virtum",
         "https://github.com/YasserShkeir/glossbeam-open",
-        "https://github.com/run-llama/sentinel"
+        "https://github.com/run-llama/sentinel",
+        "https://moai.studio/SUMOMARKET/",
+        "https://trylanes.com",
+        "https://github.com/Zabaca/peat",
+        "https://lmwarden.com/leanprompt/audits/",
+        "https://enduser.fun/"
       ],
       "releases": [
         "https://github.com/langchain-ai/langchain/releases/tag/langchain-qdrant%3D%3D1.2.0",
@@ -791,7 +810,8 @@
         "https://github.com/ollama/ollama/releases/tag/v0.40.19-rc0",
         "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.8.5",
         "https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic%3D%3D1.7.13",
-        "https://github.com/ollama/ollama/releases/tag/v0.40.19"
+        "https://github.com/ollama/ollama/releases/tag/v0.40.19",
+        "https://github.com/ollama/ollama/releases/tag/v0.40.20-rc0"
       ],
       "events": [
         "https://gdg.community.dev/events/details/google-gdg-taipei-presents-flutter-meetup-40/",
@@ -827,7 +847,12 @@
         "https://huggingface.co/papers/2504.19413",
         "https://huggingface.co/papers/2604.14141",
         "https://huggingface.co/papers/2504.12451",
-        "https://huggingface.co/papers/2508.02739"
+        "https://huggingface.co/papers/2508.02739",
+        "https://huggingface.co/papers/2604.18394",
+        "https://huggingface.co/papers/2611.31198",
+        "https://huggingface.co/papers/2310.10688",
+        "https://huggingface.co/papers/2510.12323",
+        "https://huggingface.co/papers/2410.17799"
       ],
       "tutorials": [
         "https://community.openai.com/t/a-universal-model-that-isnt-allowed-to-be-universal/1419840",
@@ -879,7 +904,17 @@
         "https://community.openai.com/t/feature-request-chat-conversation-capacity-percentage-indicator/1421927",
         "https://community.openai.com/t/multi-person-live-development-whit-in-ite-links-to-chats/1421926",
         "https://community.openai.com/t/codex-for-open-source-accepted-aug-10-never-redeemed-activation-link-now-says-promo-code-is-invalid/1421925",
-        "https://community.openai.com/t/beyond-a-single-frontier-model-preserve-gpt-5-6-sol-pro-and-build-an-ecosystem-of-intelligence/1421921"
+        "https://community.openai.com/t/beyond-a-single-frontier-model-preserve-gpt-5-6-sol-pro-and-build-an-ecosystem-of-intelligence/1421921",
+        "https://dev.to/kapilanspec/shared-team-memory-for-claude-code-what-to-share-what-to-keep-private-and-how-to-enforce-it-311h",
+        "https://community.openai.com/t/codex-keep-crashing-and-says-nonsense-on-mac/1422372",
+        "https://community.openai.com/t/credit-packs-don-t-go-far/1422370",
+        "https://dev.to/raxxostudios/claude-codes-new-ship-command-reviews-your-pull-requests-3o22",
+        "https://community.openai.com/t/beyond-gpt-5-6-what-if-chatgpt-had-a-dedicated-creative-writing-mode/1422364",
+        "https://community.openai.com/t/chatgpt-guardian-a-life-saving-ai-emergency-response-system/1422362",
+        "https://community.openai.com/t/option-to-hide-the-featured-section-on-profiles/1422361",
+        "https://community.openai.com/t/chatgpt-home-ai-powered-smart-home-device-proposal/1422360",
+        "https://community.openai.com/t/proposta-per-trovare-nuovi-collaboratori-con-chatgpt/1422359",
+        "https://community.openai.com/t/feature-request-automatic-conversation-limit-warning-and-intelligent-handover-summary/1422352"
       ],
       "research": [
         "https://research.google/blog/supercharging-transformer-residual-connections/",
@@ -917,7 +952,12 @@
         "https://www.lesswrong.com/posts/2EQ2y3eGqm952tAZ6/a-basic-case-against-differentially-accelerating-conceptual-1",
         "https://www.lesswrong.com/posts/y8K3FREw4R7me99ib/reflections-on-37-weeks-of-hosting-ea-lw-acx-board-games",
         "https://latent.space/p/the_revolution_vs_the_renaissance_thariq_shihipar_openai/",
-        "https://latent.space/p/ainews-math-proofs-are-landing-faster-than-we-can-read-them/"
+        "https://latent.space/p/ainews-math-proofs-are-landing-faster-than-we-can-read-them/",
+        "https://www.lesswrong.com/posts/6XKHB8dFTABGPQYiD/how-should-we-split-focus-between-aligning-ai-vs-slowing-it",
+        "https://www.lesswrong.com/posts/2kZgma6h2epedGBtD/it-s-a-belief-cascade",
+        "https://latent.space/p/ainews-inside-the-exploding-coding-data-market/",
+        "https://www.lesswrong.com/posts/o39Gw6XWqtvFE32Yo/spitting-in-the-face-of-glaude",
+        "https://www.lesswrong.com/posts/xkK93DssNu7oD9vKg/thinking-about-llms-in-terms-of-cognitive-patterns"
       ]
     }
   }
