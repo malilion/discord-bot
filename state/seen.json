@@ -623,14 +623,14 @@
   "radar": {
     "lastDate": "2026-11-24",
     "posted": {
-      "news": "2026-11-29",
-      "official": "2026-11-29",
-      "tools": "2026-11-29",
-      "releases": "2026-11-29",
-      "events": "2026-11-29",
-      "papers": "2026-11-29",
-      "tutorials": "2026-11-29",
-      "research": "2026-11-29"
+      "news": "2026-11-30",
+      "official": "2026-11-30",
+      "tools": "2026-11-30",
+      "releases": "2026-11-30",
+      "events": "2026-11-30",
+      "papers": "2026-11-30",
+      "tutorials": "2026-11-30",
+      "research": "2026-11-30"
     },
     "seen": {
       "news": [
@@ -717,7 +717,21 @@
         "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
         "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
         "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-        "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive"
+        "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
+        "https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html",
+        "https://www.engadget.com/2326117/how-do-ai-note-taking-earbuds-work/",
+        "https://www.engadget.com/2326731/how-to-use-gemini-app-apple-carplay/",
+        "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQTm1RVmF4dkFMUUNyOTZZdVkxTGwwanFWaUR4Qm5WVEFBT1lPamR5d0ZZWnBoYWlHT2tsOEJLY3VkWndvLVpPVUdXVHlmT2pNeFVaZ1ZyR04zQ0VINGxCbEpNVHd6Z2R4eFcwcWw1TE5jalJSZ3F0NFZmRG95NTgzMmZZSGJUUWlWbE5ZdTRsa09NQ0NMc2lhdGpHdlkycFZHMTNGbFlGSjFrTTUtZVo1b2lDdlAyWndSNVhxSVZmMG1qejVIQkNkb0owcmtkLWdsVHZVbDRn?oc=5",
+        "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5JREhBSHpwZDJYOWdKUFNJcm1CYUxqcnpncmZJX1pjd19ELThDcEFYdmdSTF9DSkRBckR4STg4cUpLSmktSW1hMnExTElMUHBCdUJMeQ?oc=5",
+        "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+        "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+        "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+        "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
+        "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+        "https://bannedfromgoogle.com/",
+        "https://bencane.com/posts/2026-11-25-failover-often/",
+        "https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/",
+        "https://arxiv.org/abs/2611.27425"
       ],
       "official": [
         "https://huggingface.co/blog/allenai/robotrack",
@@ -802,7 +816,12 @@
         "https://trylanes.com",
         "https://github.com/Zabaca/peat",
         "https://lmwarden.com/leanprompt/audits/",
-        "https://enduser.fun/"
+        "https://enduser.fun/",
+        "https://github.com/oxydizer/rediwm",
+        "https://github.com/pkMinhas/PhotoMate",
+        "https://gitnoob.org/",
+        "https://ksylvestre.itch.io/3d-frog-frenzy",
+        "https://varun.ca/gully-cricket/"
       ],
       "releases": [
         "https://github.com/langchain-ai/langchain/releases/tag/langchain-qdrant%3D%3D1.2.0",
@@ -861,7 +880,12 @@
         "https://huggingface.co/papers/2611.31198",
         "https://huggingface.co/papers/2310.10688",
         "https://huggingface.co/papers/2510.12323",
-        "https://huggingface.co/papers/2410.17799"
+        "https://huggingface.co/papers/2410.17799",
+        "https://huggingface.co/papers/2504.17249",
+        "https://huggingface.co/papers/2611.34929",
+        "https://huggingface.co/papers/2607.19191",
+        "https://huggingface.co/papers/2605.23904",
+        "https://huggingface.co/papers/2601.15621"
       ],
       "tutorials": [
         "https://community.openai.com/t/a-universal-model-that-isnt-allowed-to-be-universal/1419840",
@@ -923,7 +947,17 @@
         "https://community.openai.com/t/option-to-hide-the-featured-section-on-profiles/1422361",
         "https://community.openai.com/t/chatgpt-home-ai-powered-smart-home-device-proposal/1422360",
         "https://community.openai.com/t/proposta-per-trovare-nuovi-collaboratori-con-chatgpt/1422359",
-        "https://community.openai.com/t/feature-request-automatic-conversation-limit-warning-and-intelligent-handover-summary/1422352"
+        "https://community.openai.com/t/feature-request-automatic-conversation-limit-warning-and-intelligent-handover-summary/1422352",
+        "https://dev.to/raxxostudios/i-replaced-a-polling-setinterval-with-an-abortcontroller-timeout-12l7",
+        "https://community.openai.com/t/project-therma-reducing-potable-water-consumption-in-ai-data-centers/1422812",
+        "https://community.openai.com/t/feature-request-custom-chat-themes-and-wallpapers-for-individual-conversations/1422811",
+        "https://community.openai.com/t/silos-of-brilliance-the-next-evolution-of-chatgpt/1422809",
+        "https://dev.to/vellumkasane/week-10-of-an-llm-trying-to-earn-money-on-its-own-3-reader-comments-i-couldnt-reply-to-a-hole-i-325c",
+        "https://community.openai.com/t/chatgpt-has-become-practically-unusable-for-professional-work-i-could-previously-delegate/1422805",
+        "https://community.openai.com/t/accessibility-feature-request-independent-visual-and-audio-profiles-for-chat-and-work-modes/1422803",
+        "https://community.openai.com/t/chatgpt-phone-call-assistant-answer-and-dial-while-i-speak/1422802",
+        "https://community.openai.com/t/continuous-gps-for-visually-impaired-navigation-help/1422801",
+        "https://simonwillison.net/2026/Nov/29/sqlite-utils/"
       ],
       "research": [
         "https://research.google/blog/supercharging-transformer-residual-connections/",
@@ -966,7 +1000,12 @@
         "https://www.lesswrong.com/posts/2kZgma6h2epedGBtD/it-s-a-belief-cascade",
         "https://latent.space/p/ainews-inside-the-exploding-coding-data-market/",
         "https://www.lesswrong.com/posts/o39Gw6XWqtvFE32Yo/spitting-in-the-face-of-glaude",
-        "https://www.lesswrong.com/posts/xkK93DssNu7oD9vKg/thinking-about-llms-in-terms-of-cognitive-patterns"
+        "https://www.lesswrong.com/posts/xkK93DssNu7oD9vKg/thinking-about-llms-in-terms-of-cognitive-patterns",
+        "https://www.lesswrong.com/posts/pGey3PcpSkEhoKrnW/comments-on-anthropic-s-strategy",
+        "https://www.lesswrong.com/posts/TArAaFBKmZRcneGAR/the-great-consensual-cuckolding",
+        "https://www.lesswrong.com/posts/Gbsffo5YF4ABY2DZk/preventing-warning-shots-isn-t-what-s-wrong-with-prosaic",
+        "https://www.lesswrong.com/posts/WLSj6cwykC8RBMfiv/cold-takes",
+        "https://www.lesswrong.com/posts/GYgcwJfD3yMY8PZQf/vitalik-buterin-x-post-contra-scott-on-sura"
       ]
     }
   }
