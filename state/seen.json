@@ -627,14 +627,14 @@
   "radar": {
     "lastDate": "2026-11-24",
     "posted": {
-      "news": "2026-11-30",
-      "official": "2026-11-30",
-      "tools": "2026-11-30",
-      "releases": "2026-11-30",
-      "events": "2026-11-30",
-      "papers": "2026-11-30",
-      "tutorials": "2026-11-30",
-      "research": "2026-11-30"
+      "news": "2026-12-01",
+      "official": "2026-12-01",
+      "tools": "2026-12-01",
+      "releases": "2026-12-01",
+      "events": "2026-12-01",
+      "papers": "2026-12-01",
+      "tutorials": "2026-12-01",
+      "research": "2026-12-01"
     },
     "seen": {
       "news": [
@@ -735,7 +735,21 @@
         "https://bannedfromgoogle.com/",
         "https://bencane.com/posts/2026-11-25-failover-often/",
         "https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/",
-        "https://arxiv.org/abs/2611.27425"
+        "https://arxiv.org/abs/2611.27425",
+        "https://www.engadget.com/2331512/google-is-adding-a-new-way-to-opt-out-of-its-ai-training-programs/",
+        "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
+        "https://www.axios.com/2026/11/30/new-essay-pacing-ai-delay",
+        "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+        "https://the-decoder.com/spacexsi-absorbs-cursor-into-grok-build-retiring-the-brand-it-bought-for-60-billion-in-august/",
+        "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
+        "https://www.axios.com/2026/11/30/amodei-new-essay-pacing-ai-delay",
+        "https://the-decoder.com/openai-would-rather-have-no-superintelligence-than-one-that-takes-control-from-humanity/",
+        "https://twitter.com/justalexoki/status/2127397764250456277",
+        "https://www.thehawk.in/news/states-and-uts/madhya-pradesh/mp-german-it-engineer-found-dead-in-bhopal",
+        "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
+        "https://github.com/QuixiAI/nvdriver",
+        "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da",
+        "https://scottaaronson.blog/?p=10405"
       ],
       "official": [
         "https://huggingface.co/blog/allenai/robotrack",
@@ -759,7 +773,15 @@
         "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
         "https://huggingface.co/blog/training-swarms",
         "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
-        "https://huggingface.co/blog/video-trainium3"
+        "https://huggingface.co/blog/video-trainium3",
+        "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+        "https://huggingface.co/blog/allenai/olmicro",
+        "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+        "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+        "https://huggingface.co/blog/nvidia/autofa",
+        "https://mistral.ai/news/mistral-multimodal-embed/",
+        "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+        "https://openai.com/business/customer-stories/netomi-2026"
       ],
       "tools": [
         "https://github.com/elementalsouls/Claude-BugHunter",
@@ -825,7 +847,12 @@
         "https://github.com/pkMinhas/PhotoMate",
         "https://gitnoob.org/",
         "https://ksylvestre.itch.io/3d-frog-frenzy",
-        "https://varun.ca/gully-cricket/"
+        "https://varun.ca/gully-cricket/",
+        "https://launchroulette.io",
+        "https://github.com/superultrainc/pods",
+        "https://github.com/mirakoz/ChargeSurf",
+        "https://humandex.ai/hn",
+        "https://darkvectorcognition.ai/mergelock/"
       ],
       "releases": [
         "https://github.com/langchain-ai/langchain/releases/tag/langchain-qdrant%3D%3D1.2.0",
@@ -889,7 +916,10 @@
         "https://huggingface.co/papers/2611.34929",
         "https://huggingface.co/papers/2607.19191",
         "https://huggingface.co/papers/2605.23904",
-        "https://huggingface.co/papers/2601.15621"
+        "https://huggingface.co/papers/2601.15621",
+        "https://huggingface.co/papers/2611.32172",
+        "https://huggingface.co/papers/2511.09540",
+        "https://huggingface.co/papers/2203.15556"
       ],
       "tutorials": [
         "https://community.openai.com/t/a-universal-model-that-isnt-allowed-to-be-universal/1419840",
@@ -961,7 +991,17 @@
         "https://community.openai.com/t/accessibility-feature-request-independent-visual-and-audio-profiles-for-chat-and-work-modes/1422803",
         "https://community.openai.com/t/chatgpt-phone-call-assistant-answer-and-dial-while-i-speak/1422802",
         "https://community.openai.com/t/continuous-gps-for-visually-impaired-navigation-help/1422801",
-        "https://simonwillison.net/2026/Nov/29/sqlite-utils/"
+        "https://simonwillison.net/2026/Nov/29/sqlite-utils/",
+        "https://community.openai.com/t/batch-api-111-21-metered-only-11-23-of-results-returned/1423232",
+        "https://community.openai.com/t/openai-ads-api-application-for-api-key/1423226",
+        "https://community.openai.com/t/feature-request-customizable-session-statuses-in-codex-projects/1423223",
+        "https://community.openai.com/t/feature-request-native-interactive-cad-stl-workspace-in-chatgpt-vibe-cad/1423220",
+        "https://dev.to/hacksgr/how-the-memory-problem-in-the-claude-code-programming-assistant-was-solved-87m",
+        "https://community.openai.com/t/voice-model-change-observations-complaint/1423218",
+        "https://community.openai.com/t/chatgpt-sos-rework-at-november-30/1423217",
+        "https://community.openai.com/t/automatic-task-resume-for-chatgpt-work/1423208",
+        "https://community.openai.com/t/sharing-chatgpt-challenges-workarounds-and-feedback/1423206",
+        "https://dev.to/pasindu_g/share-your-claude-code-usage-as-an-image-the-share-button-on-the-crewrota-widget-5f2h"
       ],
       "research": [
         "https://research.google/blog/supercharging-transformer-residual-connections/",
@@ -1009,7 +1049,15 @@
         "https://www.lesswrong.com/posts/TArAaFBKmZRcneGAR/the-great-consensual-cuckolding",
         "https://www.lesswrong.com/posts/Gbsffo5YF4ABY2DZk/preventing-warning-shots-isn-t-what-s-wrong-with-prosaic",
         "https://www.lesswrong.com/posts/WLSj6cwykC8RBMfiv/cold-takes",
-        "https://www.lesswrong.com/posts/GYgcwJfD3yMY8PZQf/vitalik-buterin-x-post-contra-scott-on-sura"
+        "https://www.lesswrong.com/posts/GYgcwJfD3yMY8PZQf/vitalik-buterin-x-post-contra-scott-on-sura",
+        "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/",
+        "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/",
+        "https://www.lesswrong.com/posts/M72yCCqN7B5zN7Bb3/at-fixed-perplexity-open-weight-models-improve-52-95-ci-35",
+        "https://latent.space/p/your_brain_is_not_ram_your_personality_is_in_the_wetware_viren_jain_google_research/",
+        "https://www.lesswrong.com/posts/xTXL4hEsuLoiTa5TS/claude-sabotages-projects-it-doesn-t-like-what-now",
+        "https://www.lesswrong.com/posts/3nEfb6Smfk2Hzb2F9/why-haven-t-more-anthropic-employees-quit",
+        "https://www.noemamag.com/the-road-to-modernity-leads-west-from-china",
+        "https://latent.space/p/canva/"
       ]
     }
   }
