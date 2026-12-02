@@ -631,14 +631,14 @@
   "radar": {
     "lastDate": "2026-11-24",
     "posted": {
-      "news": "2026-12-01",
-      "official": "2026-12-01",
-      "tools": "2026-12-01",
-      "releases": "2026-12-01",
-      "events": "2026-12-01",
-      "papers": "2026-12-01",
-      "tutorials": "2026-12-01",
-      "research": "2026-12-01"
+      "news": "2026-12-02",
+      "official": "2026-12-02",
+      "tools": "2026-12-02",
+      "releases": "2026-12-02",
+      "events": "2026-12-02",
+      "papers": "2026-12-02",
+      "tutorials": "2026-12-02",
+      "research": "2026-12-02"
     },
     "seen": {
       "news": [
@@ -753,7 +753,21 @@
         "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
         "https://github.com/QuixiAI/nvdriver",
         "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da",
-        "https://scottaaronson.blog/?p=10405"
+        "https://scottaaronson.blog/?p=10405",
+        "https://www.axios.com/2026/12/01/ai-anthropic-encryption-quantum-agility",
+        "https://www.axios.com/2026/12/01/microsoft-ai-ceo-mustafa-suleyman-axios-show",
+        "https://www.cnbc.com/2026/12/01/nvidia-kyber-galaxy-spacex-space.html",
+        "https://www.cnbc.com/2026/12/01/nvidia-nemotron-4-open-models.html",
+        "https://lastweekin.ai/p/last-week-in-ai-349-jensens-back",
+        "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
+        "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+        "https://www.cnbc.com/2026/12/01/anthropic-ai-math-security-shortcut.html",
+        "https://cirg.org/statements/1/",
+        "https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/",
+        "https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast",
+        "https://blog.cloudflare.com/open-clairic/",
+        "https://www.hetzner.com/ai/inference-api/",
+        "https://health.clevelandclinic.org/why-do-redheads-need-more-anesthesia"
       ],
       "official": [
         "https://huggingface.co/blog/allenai/robotrack",
@@ -785,7 +799,15 @@
         "https://huggingface.co/blog/nvidia/autofa",
         "https://mistral.ai/news/mistral-multimodal-embed/",
         "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
-        "https://openai.com/business/customer-stories/netomi-2026"
+        "https://openai.com/business/customer-stories/netomi-2026",
+        "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/",
+        "https://blogs.nvidia.com/blog/geonemo-open-toolkit/",
+        "https://blogs.nvidia.com/blog/genesis-mission-fusion-research/",
+        "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/",
+        "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/",
+        "https://blogs.nvidia.com/blog/america-industrial-expansion-chip-production-jobs-local-suppliers/",
+        "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+        "https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai/"
       ],
       "tools": [
         "https://github.com/elementalsouls/Claude-BugHunter",
@@ -856,7 +878,12 @@
         "https://github.com/superultrainc/pods",
         "https://github.com/mirakoz/ChargeSurf",
         "https://humandex.ai/hn",
-        "https://darkvectorcognition.ai/mergelock/"
+        "https://darkvectorcognition.ai/mergelock/",
+        "https://tohd.video/",
+        "https://fitrail.lyfmail.com",
+        "https://xutil.in/",
+        "https://0xtalks.org/",
+        "https://variation.app"
       ],
       "releases": [
         "https://github.com/langchain-ai/langchain/releases/tag/langchain-qdrant%3D%3D1.2.0",
@@ -874,7 +901,8 @@
         "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.8.5",
         "https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic%3D%3D1.7.13",
         "https://github.com/ollama/ollama/releases/tag/v0.40.19",
-        "https://github.com/ollama/ollama/releases/tag/v0.40.20-rc0"
+        "https://github.com/ollama/ollama/releases/tag/v0.40.20-rc0",
+        "https://github.com/anthropics/claude-code/releases/tag/v2.1.333"
       ],
       "events": [
         "https://gdg.community.dev/events/details/google-gdg-taipei-presents-flutter-meetup-40/",
@@ -923,7 +951,10 @@
         "https://huggingface.co/papers/2601.15621",
         "https://huggingface.co/papers/2611.32172",
         "https://huggingface.co/papers/2511.09540",
-        "https://huggingface.co/papers/2203.15556"
+        "https://huggingface.co/papers/2203.15556",
+        "https://huggingface.co/papers/2611.36099",
+        "https://huggingface.co/papers/2611.37942",
+        "https://huggingface.co/papers/2611.37118"
       ],
       "tutorials": [
         "https://community.openai.com/t/a-universal-model-that-isnt-allowed-to-be-universal/1419840",
@@ -1005,7 +1036,17 @@
         "https://community.openai.com/t/chatgpt-sos-rework-at-november-30/1423217",
         "https://community.openai.com/t/automatic-task-resume-for-chatgpt-work/1423208",
         "https://community.openai.com/t/sharing-chatgpt-challenges-workarounds-and-feedback/1423206",
-        "https://dev.to/pasindu_g/share-your-claude-code-usage-as-an-image-the-share-button-on-the-crewrota-widget-5f2h"
+        "https://dev.to/pasindu_g/share-your-claude-code-usage-as-an-image-the-share-button-on-the-crewrota-widget-5f2h",
+        "https://community.openai.com/t/feature-request-granular-github-permissions-for-detached-review-commits/1423429",
+        "https://community.openai.com/t/recents-and-reading-from-chatgpt/1423428",
+        "https://community.openai.com/t/paying-customer-no-access-no-solution/1423427",
+        "https://community.openai.com/t/anyone-received-an-update-on-the-codex-for-open-source-application/1423424",
+        "https://community.openai.com/t/feature-request-let-chatgpt-make-phone-calls-to-businesses-on-behalf-of-users/1423422",
+        "https://community.openai.com/t/stop-pretending-they-care/1423419",
+        "https://dev.to/_aded295f4f7be94bcddc1/i-replaced-myself-as-the-copy-paste-courier-between-a-cloud-agent-and-my-mac-with-9-mcp-tools-526c",
+        "https://community.openai.com/t/finally-found-how-to-copy-and-paste-all-text-from-any-chat-in-chatgpt/1423413",
+        "https://community.openai.com/t/feature-request-bookmark-individual-responses-in-chatgpt/1423411",
+        "https://blog.n8n.io/how-we-sped-up-product-research-4x-with-our-own-n8n-agent/"
       ],
       "research": [
         "https://research.google/blog/supercharging-transformer-residual-connections/",
@@ -1061,7 +1102,14 @@
         "https://www.lesswrong.com/posts/xTXL4hEsuLoiTa5TS/claude-sabotages-projects-it-doesn-t-like-what-now",
         "https://www.lesswrong.com/posts/3nEfb6Smfk2Hzb2F9/why-haven-t-more-anthropic-employees-quit",
         "https://www.noemamag.com/the-road-to-modernity-leads-west-from-china",
-        "https://latent.space/p/canva/"
+        "https://latent.space/p/canva/",
+        "https://www.anthropic.com/research/server-firmware-vulnerability",
+        "https://www.lesswrong.com/posts/PibEpd7op7trG6Tn4/despite-the-risks-this-is-the-best-chance-to-jump-we-ll-ever",
+        "https://www.lesswrong.com/posts/WdXReKtDwu4dyALwY/safety-case-based-pacing-is-not-the-right-way-to-pace-right",
+        "https://www.lesswrong.com/posts/pzjkw2muNgpWKAfRa/amodei-declares-that-pretraining-is-paused-for-six-weeks",
+        "https://www.lesswrong.com/posts/qswKgJduaQCnGK8fJ/a-response-to-spitting-in-the-face-of-glaude-as-a-short",
+        "https://latent.space/p/ainews-situational-awareness-2-years-in-to-the-decade-ahead/",
+        "https://www.lesswrong.com/posts/cFhjYjxaQ2n9CogG2/opioid-withdrawal-is-a-heartless-bitch"
       ]
     }
   }
