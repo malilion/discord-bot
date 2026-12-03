@@ -1,11 +1,12 @@
 import { firstUrl, hexToInt, sleep, splitTitle, truncate } from './util.js';
 import { pickTags } from './tags.js';
 
-const SOURCE_EMOJI = { threads: '🧵', facebook: '📘', rss: '📝', youtube: '🎬' };
+const SOURCE_EMOJI = { threads: '🧵', facebook: '📘', rss: '📝', youtube: '🎬', codex: '🔄' };
 
 /** 把統一格式的貼文轉成 Discord webhook payload */
 export function buildPayload(item, sourceCfg = {}, discordCfg = {}) {
   if (item.source === 'youtube') return buildVideoPayload(item, discordCfg);
+  if (item.source === 'codex') return buildCodexPayload(item, sourceCfg, discordCfg);
   let title = item.title;
   let body = item.text ?? '';
   if (!title) ({ title, body } = splitTitle(body));
@@ -62,6 +63,43 @@ function buildVideoPayload(item, discordCfg = {}) {
   };
   if (discordCfg.forumChannel) {
     payload.thread_name = truncate(`${item.isShort ? '🩳 ' : ''}${item.title || 'YouTube 新影片'}`, 100);
+    const tags = pickTags(item, discordCfg.tags);
+    if (tags.length) payload.applied_tags = tags;
+  }
+  return payload;
+}
+
+const CODEX_TYPES = {
+  regular: '🔄 Codex 額度已重置',
+  banked: '🏦 Codex 累積重置（Banked reset）已上線',
+};
+
+/**
+ * Codex 額度重置通知：一則訊息一個 embed；可設定 mentionRoleId 讓指定身分組收到通知
+ * 預設發到一般文字頻道，sources.codex.forumChannel: true 時改開論壇貼文
+ */
+function buildCodexPayload(item, sourceCfg = {}, discordCfg = {}) {
+  const title = CODEX_TYPES[item.resetType] ?? `🔄 Codex 額度重置（${item.resetType}）`;
+  const role = /^\d+$/.test(String(sourceCfg.mentionRoleId ?? '')) ? String(sourceCfg.mentionRoleId) : null;
+  const embed = {
+    title,
+    url: item.url || undefined,
+    description: item.text ? truncate(item.text, 1500) : undefined,
+    color: hexToInt(sourceCfg.color),
+    author: item.author ? { name: truncate(item.author, 256) } : undefined,
+    footer: { text: '資料來源：codex-resets.com' },
+    timestamp: item.publishedAt,
+  };
+  const payload = {
+    username: sourceCfg.username || discordCfg.username || undefined,
+    avatar_url: discordCfg.avatarUrl || undefined,
+    content: role ? `<@&${role}>` : undefined,
+    embeds: [embed],
+    // 只允許 tag 設定好的身分組，內文裡的 @everyone 不會生效
+    allowed_mentions: role ? { parse: [], roles: [role] } : { parse: [] },
+  };
+  if (discordCfg.forumChannel) {
+    payload.thread_name = truncate(`${title}｜${item.publishedAt.slice(0, 10)}`, 100);
     const tags = pickTags(item, discordCfg.tags);
     if (tags.length) payload.applied_tags = tags;
   }

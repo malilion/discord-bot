@@ -231,3 +231,31 @@ test('YouTube：解析影片、Shorts、Discord 內文只預覽影片', () => {
   assert.equal(p.embeds, undefined);
   assert.equal(buildPayload(s, {}, { forumChannel: true }).thread_name, '🩳 一分鐘小技巧');
 });
+
+import { parseCodexResets } from '../src/sources/codex.js';
+
+test('Codex 重置：解析 API、一般／累積重置、tag 身分組、預設非論壇', () => {
+  const items = parseCodexResets({ data: [
+    { id: '1', reset_type: 'regular', announced_at: '2026-12-03T07:47:17.000Z', text: 'reset is done @everyone', source: { type: 'x_post', author: 'thsottiaux', url: 'https://x.com/t/1' } },
+    { id: 'observed-2', reset_type: 'banked', announced_at: '2026-11-26T07:26:16.000Z', text: 'Banked', source: { type: 'observed' } },
+    { id: '3' }, // 缺日期略過
+  ] });
+  assert.equal(items.length, 2);
+  const [a, b] = items;
+  assert.equal(a.id, 'codex:1');
+  assert.equal(a.author, '@thsottiaux');
+  assert.equal(b.url, 'https://codex-resets.com/');
+
+  const p = buildPayload(a, { color: '#10A37F', mentionRoleId: '42' }, { username: 'Bot', forumChannel: false });
+  assert.equal(p.embeds[0].title, '🔄 Codex 額度已重置');
+  assert.equal(p.embeds[0].url, 'https://x.com/t/1');
+  assert.equal(p.content, '<@&42>');
+  assert.deepEqual(p.allowed_mentions, { parse: [], roles: ['42'] });
+  assert.equal(p.thread_name, undefined);
+
+  const q = buildPayload(b, {}, { forumChannel: true });
+  assert.match(q.embeds[0].title, /Banked/);
+  assert.equal(q.content, undefined);
+  assert.deepEqual(q.allowed_mentions, { parse: [] });
+  assert.equal(q.thread_name, '🏦 Codex 累積重置（Banked reset）已上線｜2026-11-26');
+});
