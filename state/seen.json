@@ -618,14 +618,14 @@
   "radar": {
     "lastDate": "2026-11-24",
     "posted": {
-      "news": "2026-12-02",
-      "official": "2026-12-02",
-      "tools": "2026-12-02",
-      "releases": "2026-12-02",
-      "events": "2026-12-02",
-      "papers": "2026-12-02",
-      "tutorials": "2026-12-02",
-      "research": "2026-12-02"
+      "news": "2026-12-03",
+      "official": "2026-12-03",
+      "tools": "2026-12-03",
+      "releases": "2026-12-03",
+      "events": "2026-12-03",
+      "papers": "2026-12-03",
+      "tutorials": "2026-12-03",
+      "research": "2026-12-03"
     },
     "seen": {
       "news": [
@@ -754,7 +754,21 @@
         "https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast",
         "https://blog.cloudflare.com/open-clairic/",
         "https://www.hetzner.com/ai/inference-api/",
-        "https://health.clevelandclinic.org/why-do-redheads-need-more-anesthesia"
+        "https://health.clevelandclinic.org/why-do-redheads-need-more-anesthesia",
+        "https://www.axios.com/2026/12/02/mustafa-suleyman-microsoft-ai-axios-wealth-risks",
+        "https://www.axios.com/2026/12/02/bernie-sanders-ai-national-emergency",
+        "https://news.google.com/rss/articles/CBMiogFBVV95cUxNU2JSY05qM01fUjVKcVJEY3pUMF9jdnd1MldpUThmSzJPWExOZW9DbWdoRGFHSjQtQVl1UkdRN3RHYmJaYjJ5NE9aaXM3VEJLMUdBTlpZNUN0N3d4V3FvR2cwSEdJZ0U5eVEzd0R4NzVqV0lpR0FCbS1FZVBFSF92RUJ6bnAxTlZLR1BaSWRUQmdmb3ljWFNUcmJDc1J5R0wzbGfSAaoBQVVfeXFMUGhZRGpfRmlRLW1jOTJHa1lnRjBRTGM1blRTRXRqR3BzZTFWYjFGcnZtUWFJMmNOeGxfLXI3V2JZeGtxT09SdV9XU3QweXNBM2p6YnZPZTZ1MzBxN2JSNkNDUU5rdV9JV05WSXlpbkdPZ1Q1cTJVVm4zSDBFc1JFSEpGTUt4YkhreTVpZmRQdUdMSmc0Y3MzekF1VDVldlVPdUdRSWN1SzhoTmc?oc=5",
+        "https://www.marktechpost.com/2026/12/02/prior-labs-tabpfn-4-tabular-foundation-model-10-million-rows/",
+        "https://news.google.com/rss/articles/CBMihwFBVV95cUxQLXRGX0V0Y3hfVkZHUjZtY2NwaVZyUnJjVnZsYjRwaFN2dk1LZzN6bExPYi1sUHd6V2R5d3ZhZ2lzMHJ0bGp5VDBNcTNsSXZ3R3h3M0VWMGxIODczWXA4SHRDR3EtRFFwalFYOWFsOFByTWVBaTI5QllENDhwcWxNbjZROFFTMGM?oc=5",
+        "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZ0ROZ3pKTUY1QldPdEFpMUhaSkVjTlpLd1A2WUNWVmRFMVdRUS1WSkF2RkFCR01YZXN6LTJEdEpGZEotNHFZOFRSZEF5eXdjSkxJb1pZNXkzS0Yzemh1YWtnc210eTNWTzFjQWV6Xy0xajExcXpCZlZTRFpldnpLY2dUMVN6YkZfLXhqUl9xazlYcUFPeE1NdWhocVBMakxUUHpRU0JydUNNM00wdHZfaFVNQ0cxLTdxbEgtUmNpRGFuZ3VfRkxHSTdWTjU?oc=5",
+        "https://news.google.com/rss/articles/CBMingFBVV95cUxNXzE2XzBMaXBkYVZFMlgtNV9PX0FiZXZPVEVmU3lvQ1I2RDR1SmtzT1FQeG9WUHd0RE10Q1AwcHpXei1HNE4zdmo3TGVmRUhNNXdPaVNaR0NET2xISEVKR2lJTW53eTJ2WW0xX2IxMnE1dmh4WVRDYVhZWXRxYTQxT21lSWIzOENvYXpoSlpoUk1LVlItdGRKRUhlRlhmQQ?oc=5",
+        "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcTV0SXV1Ym1hLXYwTVpYSUlTM0JoZDdXeEczRk9uZU96Q1FDXzNack42dnNkb2trampLem8xenVyNDUxTng3ZGhHVUVEazNHYmJrVF9KbEhwR0dCZzJmU2Z5VjRfWVVoQlBtbURmOGZRVG9icEV1clQ5a2pJNDZmTEJIeEpDRzRFcmRlMmtKZkh2ek5SVlZRV0tsZXFldnh5a0FGWGJTWHU?oc=5",
+        "https://deepmind.google/models/gemma/cellgemma/",
+        "https://www.aboutamazon.com/amazon-ergo",
+        "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0",
+        "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+        "https://openmono.com/",
+        "https://antonz.org/hn-dark-mode/"
       ],
       "official": [
         "https://huggingface.co/blog/allenai/robotrack",
@@ -794,7 +808,15 @@
         "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/",
         "https://blogs.nvidia.com/blog/america-industrial-expansion-chip-production-jobs-local-suppliers/",
         "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
-        "https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai/"
+        "https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai/",
+        "https://bair.berkeley.edu/blog/2026/12/02/fcs2/",
+        "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
+        "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/",
+        "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/",
+        "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
+        "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
+        "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+        "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
       ],
       "tools": [
         "https://github.com/elementalsouls/Claude-BugHunter",
@@ -870,7 +892,12 @@
         "https://fitrail.lyfmail.com",
         "https://xutil.in/",
         "https://0xtalks.org/",
-        "https://variation.app"
+        "https://variation.app",
+        "https://ukrainebuilders.com/developers",
+        "https://github.com/focks/playmod",
+        "https://www.daftak.com/sharing",
+        "https://elementile.netlify.app/",
+        "https://github.com/ChaoticQubit/troupekit"
       ],
       "releases": [
         "https://github.com/langchain-ai/langchain/releases/tag/langchain-qdrant%3D%3D1.2.0",
@@ -889,7 +916,10 @@
         "https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic%3D%3D1.7.13",
         "https://github.com/ollama/ollama/releases/tag/v0.40.19",
         "https://github.com/ollama/ollama/releases/tag/v0.40.20-rc0",
-        "https://github.com/anthropics/claude-code/releases/tag/v2.1.333"
+        "https://github.com/anthropics/claude-code/releases/tag/v2.1.333",
+        "https://github.com/ollama/ollama/releases/tag/v0.40.20-rc1",
+        "https://github.com/openai/codex/releases/tag/rust-v0.173.0",
+        "https://github.com/anthropics/claude-code/releases/tag/v2.1.334"
       ],
       "events": [
         "https://gdg.community.dev/events/details/google-gdg-taipei-presents-flutter-meetup-40/",
@@ -941,7 +971,13 @@
         "https://huggingface.co/papers/2203.15556",
         "https://huggingface.co/papers/2611.36099",
         "https://huggingface.co/papers/2611.37942",
-        "https://huggingface.co/papers/2611.37118"
+        "https://huggingface.co/papers/2611.37118",
+        "https://huggingface.co/papers/2611.39988",
+        "https://huggingface.co/papers/2611.40972",
+        "https://huggingface.co/papers/2611.37432",
+        "https://huggingface.co/papers/2611.38800",
+        "https://huggingface.co/papers/2611.37452",
+        "https://huggingface.co/papers/2611.37932"
       ],
       "tutorials": [
         "https://community.openai.com/t/a-universal-model-that-isnt-allowed-to-be-universal/1419840",
@@ -1033,7 +1069,17 @@
         "https://dev.to/_aded295f4f7be94bcddc1/i-replaced-myself-as-the-copy-paste-courier-between-a-cloud-agent-and-my-mac-with-9-mcp-tools-526c",
         "https://community.openai.com/t/finally-found-how-to-copy-and-paste-all-text-from-any-chat-in-chatgpt/1423413",
         "https://community.openai.com/t/feature-request-bookmark-individual-responses-in-chatgpt/1423411",
-        "https://blog.n8n.io/how-we-sped-up-product-research-4x-with-our-own-n8n-agent/"
+        "https://blog.n8n.io/how-we-sped-up-product-research-4x-with-our-own-n8n-agent/",
+        "https://community.openai.com/t/feature-request-persistent-ai-agents-task-handoffs-and-reliable-long-running-execution/1423936",
+        "https://community.openai.com/t/chatgpt-ui-regression-repeated-response-re-rendering-scroll-position-loss-and-delayed-message-loading-web-windows-app/1423935",
+        "https://community.openai.com/t/sites-source-access-blocked-after-personal-to-business-migration-please-suspend-the-affected-flow/1423920",
+        "https://community.openai.com/t/please-remove-the-hard-context-window-full-lock-and-restore-the-sliding-window/1423912",
+        "https://community.openai.com/t/chatgpt/1423910",
+        "https://community.openai.com/t/13-days-locked-out-where-is-openai-support/1423909",
+        "https://dev.to/abdullah_almania_be4b69d4/claude-code-setup-for-playwright-mcp-and-figma-mcp-34dg",
+        "https://community.openai.com/t/feature-proposal-a-physical-chatgpt-ai-companion-for-everyday-life/1423901",
+        "https://community.openai.com/t/windows-codex-desktop-app-scaling-bug-since-last-update-temporary-workaround/1423899",
+        "https://dev.to/james24k/anthropic-just-admitted-your-limits-were-draining-too-fast-and-handed-you-one-free-reset-what-3aen"
       ],
       "research": [
         "https://research.google/blog/supercharging-transformer-residual-connections/",
@@ -1096,7 +1142,12 @@
         "https://www.lesswrong.com/posts/pzjkw2muNgpWKAfRa/amodei-declares-that-pretraining-is-paused-for-six-weeks",
         "https://www.lesswrong.com/posts/qswKgJduaQCnGK8fJ/a-response-to-spitting-in-the-face-of-glaude-as-a-short",
         "https://latent.space/p/ainews-situational-awareness-2-years-in-to-the-decade-ahead/",
-        "https://www.lesswrong.com/posts/cFhjYjxaQ2n9CogG2/opioid-withdrawal-is-a-heartless-bitch"
+        "https://www.lesswrong.com/posts/cFhjYjxaQ2n9CogG2/opioid-withdrawal-is-a-heartless-bitch",
+        "https://www.lesswrong.com/posts/7SxFBD5jrQMsC7bk7/distributed-ai-training-is-less-scary-than-i-thought",
+        "https://www.lesswrong.com/posts/LDm4hBpAPDPqefbpT/spook-heuristics",
+        "https://www.lesswrong.com/posts/fkr2n2qGvmRwiqWfk/forecasting-alpha-is-running-out",
+        "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/",
+        "https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero/"
       ]
     }
   }
