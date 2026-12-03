@@ -298,6 +298,16 @@
         "fallback": "1574691280653652140",
         "max": 5
       }
+    },
+    "codex": {
+      "enabled": true,
+      "label": "Codex 額度重置",
+      "color": "#10A37F",
+      "apiBase": "https://codex-resets.com",
+      "webhookEnv": "DISCORD_CODEX_WEBHOOK_URL",
+      "forumChannel": false,
+      "mentionRoleId": "",
+      "firstRunPostLatest": 1
     }
   },
   "filter": {

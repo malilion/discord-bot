@@ -6,6 +6,7 @@ import { fetchThreads, fetchThreadReplies } from './sources/threads.js';
 import { fetchFacebook } from './sources/facebook.js';
 import { fetchRss } from './sources/rss.js';
 import { fetchYoutube } from './sources/youtube.js';
+import { fetchCodexResets } from './sources/codex.js';
 import { shouldSync, findDuplicate } from './filter.js';
 import { buildPayload, buildReplyPayload, postToDiscord } from './discord.js';
 import { loadState, saveState, sourceState, markSeen } from './state.js';
@@ -13,7 +14,7 @@ import { MissingCredentialsError } from './util.js';
 import { fetchRadarData, pickCategories, buildCategoryPost, shouldPostCategory, taipeiNow, CATEGORIES } from './radar.js';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
-const FETCHERS = { threads: fetchThreads, facebook: fetchFacebook, rss: fetchRss, youtube: fetchYoutube };
+const FETCHERS = { threads: fetchThreads, facebook: fetchFacebook, rss: fetchRss, youtube: fetchYoutube, codex: fetchCodexResets };
 
 const args = process.argv.slice(2);
 const DRY_RUN = args.includes('--dry-run');
@@ -101,8 +102,10 @@ async function main() {
 
   for (const item of batch) {
     const sourceCfg = config.sources[item.source];
-    // 來源可覆寫標籤（不同論壇的標籤 ID 不同）
-    const discordCfg = sourceCfg.tags ? { ...config.discord, tags: sourceCfg.tags } : config.discord;
+    // 來源可覆寫標籤（不同論壇的標籤 ID 不同）與是否為論壇頻道（例如通知發到一般文字頻道）
+    const discordCfg = { ...config.discord };
+    if (sourceCfg.tags) discordCfg.tags = sourceCfg.tags;
+    if (sourceCfg.forumChannel !== undefined) discordCfg.forumChannel = sourceCfg.forumChannel;
     const payload = buildPayload(item, sourceCfg, discordCfg);
     const target = (sourceCfg.webhookEnv && process.env[sourceCfg.webhookEnv]) || webhook;
     if (DRY_RUN) {
