@@ -352,7 +352,8 @@
         "threads:18363531001219025",
         "threads:18035610623683222",
         "threads:18179666128457521",
-        "threads:17887716981526348"
+        "threads:17887716981526348",
+        "threads:18040804490853682"
       ],
       "backfilling": false
     },
@@ -555,19 +556,27 @@
         "18108289346033340"
       ],
       "done": true
+    },
+    "threads:18040804490853682": {
+      "threadId": "1578576821820071988",
+      "publishedAt": "2026-12-05T00:49:36+0000",
+      "seen": [
+        "18345617515263377"
+      ],
+      "done": true
     }
   },
   "radar": {
     "lastDate": "2026-11-24",
     "posted": {
-      "news": "2026-12-04",
-      "official": "2026-12-04",
-      "tools": "2026-12-04",
-      "releases": "2026-12-04",
-      "events": "2026-12-04",
-      "papers": "2026-12-04",
-      "tutorials": "2026-12-04",
-      "research": "2026-12-04"
+      "news": "2026-12-05",
+      "official": "2026-12-05",
+      "tools": "2026-12-05",
+      "releases": "2026-12-05",
+      "events": "2026-12-05",
+      "papers": "2026-12-05",
+      "tutorials": "2026-12-05",
+      "research": "2026-12-05"
     },
     "seen": {
       "news": [
@@ -724,7 +733,21 @@
         "https://harmful.cat-v.org/software/",
         "https://ruxytrace.com/research/thought-transfer/",
         "https://github.com/hyscaler/HyScribe",
-        "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"
+        "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+        "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+        "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
+        "https://the-decoder.com/black-forest-labs-launches-flux-3-1-image-with-three-second-1-megapixel-edits-starting-at-0-015/",
+        "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
+        "https://the-decoder.com/alibabas-qwen3-8-27b-becomes-hugging-faces-most-liked-model/",
+        "https://the-decoder.com/eu-and-eight-major-corporations-launch-chip-and-industrial-ai-push-to-catch-up-with-the-us-and-china/",
+        "https://www.marktechpost.com/2026/12/04/mistral-crashtral-crash-simulation-foundation-model/",
+        "https://the-decoder.com/bill-gates-warns-an-unprecedented-wave-of-ai-cyberattacks-will-hit-banks-and-hospitals-before-ai-code-secures-them/",
+        "https://an.dywa.ng/ecc.html",
+        "https://spectrum.ieee.org/anthropic-ipo-security",
+        "https://cleanyour.tv",
+        "https://www.filfre.net/2026/12/icewind-dale/",
+        "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/",
+        "https://blesswrong.com"
       ],
       "official": [
         "https://huggingface.co/blog/allenai/robotrack",
@@ -780,7 +803,15 @@
         "https://openai.com/index/the-demand-for-frontier-intelligence",
         "https://openai.com/business/customer-stories/leave-a-nest",
         "https://huggingface.co/blog/allenai/molmoweb2",
-        "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual"
+        "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+        "https://openai.com/index/expanding-ai-access-california-government",
+        "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+        "https://huggingface.co/blog/qwen4",
+        "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
+        "https://blogs.nvidia.com/blog/grid-data-centers/",
+        "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+        "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/",
+        "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/"
       ],
       "tools": [
         "https://github.com/elementalsouls/Claude-BugHunter",
@@ -866,7 +897,20 @@
         "https://apps.apple.com/us/app/grammar-check-keyboard-mochi/id6838114791",
         "https://github.com/dshaw/stuckhunt",
         "https://vegnus.itch.io/protracker-2-clone-port",
-        "https://advent-of-networks.pages.dev/"
+        "https://advent-of-networks.pages.dev/",
+        "https://github.com/mattpocock/skills",
+        "https://github.com/bitcoin/bitcoin",
+        "https://github.com/thesysdev/openui",
+        "https://github.com/andrewyng/openworker",
+        "https://github.com/Universidade-Livre/ciencia-da-computacao",
+        "https://github.com/ravindu644/Droidspaces-OSS",
+        "https://github.com/Infisical/infisical",
+        "https://github.com/TauricResearch/TradingAgents",
+        "https://joinme.games",
+        "https://typepart.com",
+        "https://pushqueue.dev/",
+        "https://github.com/dvelton/spacetime-split",
+        "https://komu-forum.vercel.app/"
       ],
       "releases": [
         "https://github.com/langchain-ai/langchain/releases/tag/langchain-qdrant%3D%3D1.2.0",
@@ -889,7 +933,14 @@
         "https://github.com/ollama/ollama/releases/tag/v0.40.20-rc1",
         "https://github.com/openai/codex/releases/tag/rust-v0.173.0",
         "https://github.com/anthropics/claude-code/releases/tag/v2.1.334",
-        "https://github.com/anthropics/claude-code/releases/tag/v2.1.335"
+        "https://github.com/anthropics/claude-code/releases/tag/v2.1.335",
+        "https://github.com/ollama/ollama/releases/tag/v0.40.21",
+        "https://github.com/openai/codex/releases/tag/rust-v0.174.0",
+        "https://github.com/ollama/ollama/releases/tag/v0.40.20",
+        "https://github.com/anthropics/claude-code/releases/tag/v2.1.336",
+        "https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic%3D%3D1.8.0",
+        "https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.6",
+        "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.0"
       ],
       "events": [
         "https://gdg.community.dev/events/details/google-gdg-taipei-presents-flutter-meetup-40/",
@@ -953,7 +1004,13 @@
         "https://huggingface.co/papers/1910.03771",
         "https://huggingface.co/papers/2611.39519",
         "https://huggingface.co/papers/2611.38151",
-        "https://huggingface.co/papers/2611.22925"
+        "https://huggingface.co/papers/2611.22925",
+        "https://huggingface.co/papers/2612.02442",
+        "https://huggingface.co/papers/2612.02557",
+        "https://huggingface.co/papers/2612.04209",
+        "https://huggingface.co/papers/2612.02018",
+        "https://huggingface.co/papers/2612.03907",
+        "https://huggingface.co/papers/2612.05654"
       ],
       "tutorials": [
         "https://community.openai.com/t/a-universal-model-that-isnt-allowed-to-be-universal/1419840",
@@ -1065,7 +1122,17 @@
         "https://community.openai.com/t/chatgpt-space-bug-duplicate-saves-make-it-unclear-which-document-will-be-edited-next/1424371",
         "https://community.openai.com/t/feature-request-for-creating-chatgpt-wrapped-at-the-year-end-just-like-spotify-wrapped/1424370",
         "https://community.openai.com/t/upgrade-chatgpt-pets-hd-rendering-photorealistic-humans-real-time-3d-companions/1424368",
-        "https://dev.to/anbowork/keep-your-mcp-servers-in-sync-between-claude-code-and-codex-with-a-short-script-43a1"
+        "https://dev.to/anbowork/keep-your-mcp-servers-in-sync-between-claude-code-and-codex-with-a-short-script-43a1",
+        "https://community.openai.com/t/please-restore-advance-warnings-before-conversation-limits-are-reached/1425281",
+        "https://community.openai.com/t/feature-request-chatgpt-wrapped-your-year-in-conversations/1425280",
+        "https://simonwillison.net/2026/Dec/4/november/",
+        "https://community.openai.com/t/feature-request-two-way-audio-ducking-for-chatgpt-voice/1425277",
+        "https://community.openai.com/t/please-keep-gpt-5-6-sol-available-as-a-legacy-model/1425274",
+        "https://community.openai.com/t/help-me-make-sense-of-this/1425273",
+        "https://dev.to/voracompute/opencode-vs-claude-code-models-prices-and-token-test-8n7",
+        "https://community.openai.com/t/support-and-preserve-traditional-pashto-orthography-in-chatgpt/1425270",
+        "https://community.openai.com/t/account-takeover-email-and-password-changed/1425269",
+        "https://community.openai.com/t/early-stage-proposal-ai-together-day-a-1-2-week-pilot-for-openness-and-multi-ai-exploration/1425266"
       ],
       "research": [
         "https://research.google/blog/supercharging-transformer-residual-connections/",
@@ -1141,7 +1208,19 @@
         "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/",
         "https://www.lesswrong.com/posts/fwA459eKCBJYYjygD/checking-an-ai-s-homework",
         "https://www.lesswrong.com/posts/r5o4GpEXfdahWuTFm/a-60-day-waiting-period-would-delay-asi-by-only-126-days",
-        "https://www.lesswrong.com/posts/8PowKanhziqxrXoC7/the-hitching-of-stars"
+        "https://www.lesswrong.com/posts/8PowKanhziqxrXoC7/the-hitching-of-stars",
+        "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
+        "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+        "https://www.anthropic.com/research/2026-midterms",
+        "https://machinelearning.apple.com/research/hypertransport-amortized-conditioning",
+        "https://machinelearning.apple.com/research/fastframes-video-generation",
+        "https://machinelearning.apple.com/research/optimal-hypothesis-selection",
+        "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/",
+        "https://www.lesswrong.com/posts/HSHzrZgTK7DC3YHeG/my-agi-safety-research-2026-review-27-plans",
+        "https://www.noemamag.com/the-2026-berggruen-philosophy-prize-goes-to-thomas-nagel",
+        "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+        "https://www.lesswrong.com/posts/AzcEtpdi5fxuqfdf7/did-ai-synthesize-novel-viruses-not-really",
+        "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/"
       ]
     }
   }
