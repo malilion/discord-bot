@@ -449,6 +449,24 @@
         "codex:2128395632465576043"
       ],
       "backfilling": false
+    },
+    "agy": {
+      "initialized": true,
+      "seen": [
+        "agy:tag:agyreset.com,2026:reset:2111220356178751860",
+        "agy:tag:agyreset.com,2026:reset:2118855362518675720",
+        "agy:tag:agyreset.com,2026:reset:2121380918355234957",
+        "agy:tag:agyreset.com,2026:reset:2122836883877347836",
+        "agy:tag:agyreset.com,2026:reset:2123848516581892181",
+        "agy:tag:agyreset.com,2026:reset:2124070033534161407",
+        "agy:tag:agyreset.com,2026:reset:2124960419429458207",
+        "agy:tag:agyreset.com,2026:reset:manual:2124968695445553600",
+        "agy:tag:agyreset.com,2026:reset:2124968695445553600",
+        "agy:tag:agyreset.com,2026:reset:2125851902009311306",
+        "agy:tag:agyreset.com,2026:reset:2127648858826223888",
+        "agy:tag:agyreset.com,2026:reset:2129336314948681895"
+      ],
+      "backfilling": false
     }
   },
   "replies": {
