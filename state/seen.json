@@ -595,14 +595,14 @@
   "radar": {
     "lastDate": "2026-11-24",
     "posted": {
-      "news": "2026-12-05",
-      "official": "2026-12-05",
-      "tools": "2026-12-05",
-      "releases": "2026-12-05",
-      "events": "2026-12-05",
-      "papers": "2026-12-05",
-      "tutorials": "2026-12-05",
-      "research": "2026-12-05"
+      "news": "2026-12-06",
+      "official": "2026-12-06",
+      "tools": "2026-12-06",
+      "releases": "2026-12-06",
+      "events": "2026-12-06",
+      "papers": "2026-12-06",
+      "tutorials": "2026-12-06",
+      "research": "2026-12-06"
     },
     "seen": {
       "news": [
@@ -773,7 +773,21 @@
         "https://cleanyour.tv",
         "https://www.filfre.net/2026/12/icewind-dale/",
         "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/",
-        "https://blesswrong.com"
+        "https://blesswrong.com",
+        "https://www.cnbc.com/2026/12/05/nvidia-10-q-delay-investors.html",
+        "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+        "https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade/",
+        "https://the-decoder.com/the-bitter-lesson-lesson-now-applies-to-the-software-that-runs-ai-agents/",
+        "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNVi1zd0tIQktmYUNacXRtcTZLS1YwM2dRVmFvNm8wT1J2NlFOZFJZWmRTMnBwRWdQRFl6OXpacXcxZEpNWlFHb3RFZktIendOV1ZXSVE1UGI5Zk11bUVTYVIzNFd6c0FMNFdiRl94dGkwcTd5Q2Z4SWVjWHFtWkV4X0NiNTFUZklMT0VLRWMxLW1MWl9nTDBET3pzaDlETmNpTHZHcGFzZzBmRTloMGZYM05sdHBBa2RpR0wySHRuQUZMV1ZrYUh1bHpsRTVIUEhXQUE4Q1N5RjZUdU03cGJTVDVhZUZqOWN6M25IVk9ibzZ1Z2MxWnI1eA?oc=5",
+        "https://news.google.com/rss/articles/CBMiXkFVX3lxTE80eVZPY05hbkNrNzVCTW9mVGNycjJDWnlQMWhRSzg2dWJzbUNFbmlsZUVqcDZIblgweWtyUE9wZGVMcjlQV0pTY1BrZU5IMU1nR2Nhc3R5N0x3Z2V1WFE?oc=5",
+        "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+        "https://www.engadget.com/2337128/openai-and-anthropic-confirm-their-models-found-weaknesses-in-the-internets-encryption/",
+        "https://www.anthropic.com/news/joint-statement-cryptography",
+        "https://toolbox.rss.here.now/",
+        "https://dreamstation.systems/personal/dkimdebian.html",
+        "https://mistral.ai/products/vibe/",
+        "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+        "https://forum.crystal-lang.org/t/im-archiving-the-gtk-bindings/9601"
       ],
       "official": [
         "https://huggingface.co/blog/allenai/robotrack",
@@ -837,7 +851,12 @@
         "https://blogs.nvidia.com/blog/grid-data-centers/",
         "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
         "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/",
-        "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/"
+        "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+        "https://openai.com/index/joint-statement-recent-advances-cryptography",
+        "https://bair.berkeley.edu/blog/2026/12/05/fantasticml/",
+        "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1VRklrZDZKYVl6emUzZDdWbFBfSTRVbzUyRWN0dUNZRjJ4WU5PTEViaGlJN0Z5ci11dzFlZjN1QURhZlZNX3BKUGpJMnE2Y29yWnFsZ3ZFaEw?oc=5",
+        "https://bair.berkeley.edu/blog/2026/12/04/bair-at-neurips-2026/",
+        "https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization/"
       ],
       "tools": [
         "https://github.com/elementalsouls/Claude-BugHunter",
@@ -936,7 +955,20 @@
         "https://typepart.com",
         "https://pushqueue.dev/",
         "https://github.com/dvelton/spacetime-split",
-        "https://komu-forum.vercel.app/"
+        "https://komu-forum.vercel.app/",
+        "https://github.com/jundot/omlx",
+        "https://github.com/unslothai/unsloth",
+        "https://github.com/Niko1221/Strata",
+        "https://github.com/ggml-org/llama.cpp",
+        "https://github.com/Alishahryar1/free-claude-code",
+        "https://github.com/anthropics/formal-math",
+        "https://github.com/p-e-w/heretic",
+        "https://github.com/VoltAgent/awesome-design-md",
+        "https://github.com/EdwardLiuyc/kapelle",
+        "https://publishedt.app/",
+        "https://deepak-chauhan-portfolio-flax.vercel.app",
+        "https://github.com/olegantonyan/discfw",
+        "https://gitlab.com/renich/exu"
       ],
       "releases": [
         "https://github.com/langchain-ai/langchain/releases/tag/langchain-qdrant%3D%3D1.2.0",
@@ -966,7 +998,13 @@
         "https://github.com/anthropics/claude-code/releases/tag/v2.1.336",
         "https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic%3D%3D1.8.0",
         "https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.6",
-        "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.0"
+        "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.0",
+        "https://github.com/ollama/ollama/releases/tag/v0.40.22-rc0",
+        "https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.5.3.dev1",
+        "https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.7",
+        "https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic%3D%3D1.9.0",
+        "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.1",
+        "https://github.com/anthropics/claude-code/releases/tag/v2.1.337"
       ],
       "events": [
         "https://gdg.community.dev/events/details/google-gdg-taipei-presents-flutter-meetup-40/",
@@ -1036,7 +1074,9 @@
         "https://huggingface.co/papers/2612.04209",
         "https://huggingface.co/papers/2612.02018",
         "https://huggingface.co/papers/2612.03907",
-        "https://huggingface.co/papers/2612.05654"
+        "https://huggingface.co/papers/2612.05654",
+        "https://huggingface.co/papers/2612.02332",
+        "https://huggingface.co/papers/2612.03411"
       ],
       "tutorials": [
         "https://community.openai.com/t/a-universal-model-that-isnt-allowed-to-be-universal/1419840",
@@ -1158,7 +1198,17 @@
         "https://dev.to/voracompute/opencode-vs-claude-code-models-prices-and-token-test-8n7",
         "https://community.openai.com/t/support-and-preserve-traditional-pashto-orthography-in-chatgpt/1425270",
         "https://community.openai.com/t/account-takeover-email-and-password-changed/1425269",
-        "https://community.openai.com/t/early-stage-proposal-ai-together-day-a-1-2-week-pilot-for-openness-and-multi-ai-exploration/1425266"
+        "https://community.openai.com/t/early-stage-proposal-ai-together-day-a-1-2-week-pilot-for-openness-and-multi-ai-exploration/1425266",
+        "https://community.openai.com/t/gpt-6-models-not-following-conversational-instructions-or-following-subagent-actions/1425925",
+        "https://community.openai.com/t/develop-read-aloud-into-a-proper-long-form-audio-listening-experience/1425923",
+        "https://community.openai.com/t/a-more-human-future-for-ai-a-proposal-for-human-dignity-fairness-and-empathy/1425916",
+        "https://community.openai.com/t/feature-proposal-benefit-aware-exploration-helping-users-discover-questions-they-dont-know-to-ask/1425914",
+        "https://community.openai.com/t/respect-is-a-choice-not-a-response-to-status/1425910",
+        "https://dev.to/renolu/your-coding-agent-can-direct-a-short-film-without-a-video-model-3mj3",
+        "https://community.openai.com/t/feature-request-live-usage-context-capacity-dashboard/1425906",
+        "https://community.openai.com/t/please-let-us-keep-the-models-that-work-for-us-a-request-for-paid-legacy-access/1425905",
+        "https://community.openai.com/t/one-click-promote-a-chat-to-project/1425901",
+        "https://community.openai.com/t/feature-request-make-chatgpt-proactive-let-ai-initiate-conversations-i-would-like-to-suggest-an-improvement-that-could-make-chatgpt-feel-much-more-natural-personal-and-genuinely-intelligent-chatgpt-should-have-the-ability-to-initiate-conversations/1425893"
       ],
       "research": [
         "https://research.google/blog/supercharging-transformer-residual-connections/",
@@ -1246,7 +1296,16 @@
         "https://www.noemamag.com/the-2026-berggruen-philosophy-prize-goes-to-thomas-nagel",
         "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
         "https://www.lesswrong.com/posts/AzcEtpdi5fxuqfdf7/did-ai-synthesize-novel-viruses-not-really",
-        "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/"
+        "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/",
+        "https://machinelearning.apple.com/research/core-contextual-representations",
+        "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+        "https://machinelearning.apple.com/research/informative-point-selection",
+        "https://www.lesswrong.com/posts/ejgo6gdbGiZoyjqQZ/hillclimbing-perplexity-is-bad-for-chain-of-thought",
+        "https://www.lesswrong.com/posts/HdDzazyjGtw9u6nrt/the-seven-virtues-of-informing",
+        "https://www.lesswrong.com/posts/bzQccAwaqDvaTW8f9/current-ais-beat-you-on-benchmarks",
+        "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/",
+        "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/",
+        "https://www.noemamag.com/a-wikipedia-of-alternative-facts"
       ]
     }
   }
