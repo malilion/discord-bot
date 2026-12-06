@@ -259,3 +259,27 @@ test('Codex 重置：解析 API、一般／累積重置、tag 身分組、預設
   assert.deepEqual(q.allowed_mentions, { parse: [] });
   assert.equal(q.thread_name, '🏦 Codex 累積重置（Banked reset）已上線｜2026-11-26');
 });
+
+import { parseAgyResets } from '../src/sources/agy.js';
+
+test('Agy 重置：解析 RSS、已完成／排期已兌現、發到一般文字頻道', () => {
+  const xml = `<rss><channel><title>x</title>
+<item><title>Antigravity 已完成重置</title><link>https://agyreset.com/zh-hk/history/1</link><guid isPermaLink="false">tag:agyreset.com,2026:reset:1</guid><pubDate>Sat, 05 Dec 2026 22:05:13 GMT</pubDate><description>類型: 全局重置; 範圍: 全部套餐; 置信度: 99%</description><dc:creator>Varun Mohan</dc:creator><category>reset_completed</category><category>global</category></item>
+<item><title>Antigravity 重置排期已兌現</title><link>https://agyreset.com/zh-hk/history/2</link><guid>tag:2</guid><pubDate>Mon, 23 Nov 2026 20:49:51 GMT</pubDate><description>d</description><category>reset_scheduled</category></item>
+<item><title>沒日期</title><guid>tag:3</guid></item></channel></rss>`;
+  const items = parseAgyResets(xml);
+  assert.equal(items.length, 2);
+  const [a, b] = items;
+  assert.equal(a.id, 'agy:tag:agyreset.com,2026:reset:1');
+  assert.equal(a.resetType, 'reset_completed');
+  assert.equal(a.publishedAt, '2026-12-05T22:05:13.000Z');
+
+  const p = buildPayload(a, { color: '#4285F4', mentionRoleId: '42' }, { forumChannel: false });
+  assert.equal(p.embeds[0].title, '🔄 Antigravity 已完成重置');
+  assert.equal(p.embeds[0].description, '類型: 全局重置\n範圍: 全部套餐\n置信度: 99%');
+  assert.equal(p.embeds[0].footer.text, '資料來源：agyreset.com');
+  assert.equal(p.content, '<@&42>');
+  assert.equal(p.thread_name, undefined);
+
+  assert.match(buildPayload(b, {}, {}).embeds[0].title, /^📅 /);
+});

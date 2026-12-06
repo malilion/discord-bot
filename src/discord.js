@@ -1,12 +1,13 @@
 import { firstUrl, hexToInt, sleep, splitTitle, truncate } from './util.js';
 import { pickTags } from './tags.js';
 
-const SOURCE_EMOJI = { threads: '🧵', facebook: '📘', rss: '📝', youtube: '🎬', codex: '🔄' };
+const SOURCE_EMOJI = { threads: '🧵', facebook: '📘', rss: '📝', youtube: '🎬', codex: '🔄', agy: '🔄' };
 
 /** 把統一格式的貼文轉成 Discord webhook payload */
 export function buildPayload(item, sourceCfg = {}, discordCfg = {}) {
   if (item.source === 'youtube') return buildVideoPayload(item, discordCfg);
   if (item.source === 'codex') return buildCodexPayload(item, sourceCfg, discordCfg);
+  if (item.source === 'agy') return buildAgyPayload(item, sourceCfg, discordCfg);
   let title = item.title;
   let body = item.text ?? '';
   if (!title) ({ title, body } = splitTitle(body));
@@ -80,6 +81,16 @@ const CODEX_TYPES = {
  */
 function buildCodexPayload(item, sourceCfg = {}, discordCfg = {}) {
   const title = CODEX_TYPES[item.resetType] ?? `🔄 Codex 額度重置（${item.resetType}）`;
+  return buildResetPayload(item, title, 'codex-resets.com', sourceCfg, discordCfg);
+}
+
+/** Agy（Antigravity）額度重置通知，標題沿用 agyreset.com 的事件標題 */
+function buildAgyPayload(item, sourceCfg = {}, discordCfg = {}) {
+  const icon = item.resetType === 'reset_scheduled' ? '📅' : '🔄';
+  return buildResetPayload(item, `${icon} ${item.title || 'Antigravity 額度重置'}`, 'agyreset.com', sourceCfg, discordCfg);
+}
+
+function buildResetPayload(item, title, site, sourceCfg, discordCfg) {
   const role = /^\d+$/.test(String(sourceCfg.mentionRoleId ?? '')) ? String(sourceCfg.mentionRoleId) : null;
   const embed = {
     title,
@@ -87,7 +98,7 @@ function buildCodexPayload(item, sourceCfg = {}, discordCfg = {}) {
     description: item.text ? truncate(item.text, 1500) : undefined,
     color: hexToInt(sourceCfg.color),
     author: item.author ? { name: truncate(item.author, 256) } : undefined,
-    footer: { text: '資料來源：codex-resets.com' },
+    footer: { text: `資料來源：${site}` },
     timestamp: item.publishedAt,
   };
   const payload = {

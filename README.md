@@ -7,7 +7,8 @@
 Threads 貼文＋留言 ─▶ 📰｜綜合資訊（論壇，自動分類標籤，留言放進貼文）
 部落格 RSS        ─▶ 📝｜部落格文章（論壇，自動分類標籤）
 YouTube 頻道      ─▶ 🎬｜影片（論壇，每部影片一篇，可直接播放）
-codex-resets.com  ─▶ Codex 額度重置通知（一般文字頻道，可 tag 身分組）
+codex-resets.com  ─▶ 🔄｜重置雷達（Codex 額度重置通知，一般文字頻道，可 tag 身分組）
+agyreset.com      ─▶ 🔄｜重置雷達（Agy／Antigravity 額度重置通知，和 Codex 同一個頻道）
 Malilion AI Radar ─▶ 📡｜科技雷達（新聞／官方動態／開源工具／版本更新／活動，每類每天一篇）
                   └▶ 🎓｜學習資源（論文／教學實作／研究與深度文章，每類每天一篇）
                        └─ state/seen.json 記錄已發過的內容，不會重複發
@@ -26,7 +27,8 @@ Malilion AI Radar ─▶ 📡｜科技雷達（新聞／官方動態／開源工
 | [Malilion AI Radar](https://malilion.github.io/Malilion-AI-Radar/) | 📡｜科技雷達 | 台北 09:00 後每類一篇：📰 AI 新聞、🏢 官方動態、🛠️ 開源工具、🚀 版本更新、📅 社群活動 |
 | Malilion AI Radar（學習類） | 🎓｜學習資源 | 📄 熱門論文、📘 教學實作（Simon Willison、DEV 等）、🧠 研究與深度文章（各大研究部落格、Latent Space 等） |
 | YouTube 頻道（`sources.youtube.channels` 填頻道 ID） | 🎬｜影片 | 每部影片一篇，內文放影片網址讓 Discord 直接播放；Shorts 標題前加 🩳；RSS 只提供最新 15 部 |
-| [codex-resets.com](https://codex-resets.com/) 公開 API（`/api/v1/resets`） | `DISCORD_CODEX_WEBHOOK_URL` 指定的頻道 | Codex 額度一般重置（🔄）或累積重置（🏦）時發一則通知，附官方貼文連結；首次執行只發最近一次。`sources.codex.mentionRoleId` 填身分組 ID 會順便 tag 該身分組；要發到論壇就把 `forumChannel` 改成 `true`。排程每 30 分鐘一次，所以最多延遲約 30 分鐘 |
+| [codex-resets.com](https://codex-resets.com/) 公開 API（`/api/v1/resets`） | 重置雷達（`DISCORD_CODEX_WEBHOOK_URL` 指定的頻道） | Codex 額度一般重置（🔄）或累積重置（🏦）時發一則通知，附官方貼文連結；首次執行只發最近一次。`sources.codex.mentionRoleId` 填身分組 ID 會順便 tag 該身分組；要發到論壇就把 `forumChannel` 改成 `true`。排程每 30 分鐘一次，所以最多延遲約 30 分鐘 |
+| [agyreset.com](https://agyreset.com/) 公開 RSS（`/rss/reset.xml?lang=zh-HK`） | 重置雷達（和 Codex 共用 `DISCORD_CODEX_WEBHOOK_URL`） | Agy（Antigravity／反重力）額度完成重置（🔄）或排期兌現（📅）時發一則通知，附 agyreset.com 事件連結；首次執行只發最近一次。`sources.agy.mentionRoleId` 可 tag 身分組。走 RSS，不吃它 API 每小時 60 次的限流 |
 | Facebook 粉專 | 📰｜綜合資訊 | 程式已支援，填入 token 才會啟用 |
 
 分類標籤靠關鍵字判斷（`config.json` → `discord.tags.rules`），沒命中任何分類會標「💡 觀點心得」。想調整分類，改關鍵字即可。
@@ -46,7 +48,7 @@ Repo → Settings → Secrets and variables → Actions：
 | `DISCORD_RADAR_WEBHOOK_URL` | 📡｜科技雷達 的 Webhook |
 | `DISCORD_LEARN_WEBHOOK_URL` | 🎓｜學習資源 的 Webhook |
 | `DISCORD_YOUTUBE_WEBHOOK_URL` | 🎬｜影片 的 Webhook |
-| `DISCORD_CODEX_WEBHOOK_URL` | Codex 額度重置通知要發到的頻道 Webhook |
+| `DISCORD_CODEX_WEBHOOK_URL` | 🔄｜重置雷達 的 Webhook（Codex、Agy 額度重置通知共用） |
 | `THREADS_ACCESS_TOKEN` | Threads 長效 token（需要 `threads_basic`、`threads_read_replies`） |
 | `FB_PAGE_ID`、`FB_PAGE_ACCESS_TOKEN` | （選用）Facebook 粉專 |
 
@@ -91,7 +93,7 @@ pbpaste | grep -qE '^https://(ptb\.|canary\.)?discord(app)?\.com/api/webhooks/' 
 | `sources.<來源>.tags` | 這個來源專用的論壇標籤（不同論壇的標籤 ID 不同） |
 | `sources.<來源>.firstRunPostLatest` | 第一次執行要發幾篇，`"all"` 代表搬全部舊文（由舊到新分批發） |
 | `sources.<來源>.forumChannel` | 覆寫 `discord.forumChannel`；Codex 通知預設 `false`（發到一般文字頻道） |
-| `sources.codex.mentionRoleId` | 有新的 Codex 重置時要 tag 的身分組 ID（留空不 tag） |
+| `sources.codex.mentionRoleId`、`sources.agy.mentionRoleId` | 有新的重置時要 tag 的身分組 ID（留空不 tag） |
 | `sources.threads.replies` | 留言同步：`followDays` 追蹤幾天內的貼文、`maxPerRun` 每次最多搬幾則 |
 | `discord.tags` | 📰｜綜合資訊 的來源標籤、分類關鍵字與預設標籤 |
 | `discord.maxPostsPerRun` | 每次最多發幾篇，多的下次再發 |

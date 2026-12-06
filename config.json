@@ -308,6 +308,17 @@
       "forumChannel": false,
       "mentionRoleId": "",
       "firstRunPostLatest": 1
+    },
+    "agy": {
+      "enabled": true,
+      "label": "Agy 額度重置",
+      "color": "#4285F4",
+      "apiBase": "https://agyreset.com",
+      "lang": "zh-HK",
+      "webhookEnv": "DISCORD_CODEX_WEBHOOK_URL",
+      "forumChannel": false,
+      "mentionRoleId": "",
+      "firstRunPostLatest": 1
     }
   },
   "filter": {

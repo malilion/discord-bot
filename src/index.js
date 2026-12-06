@@ -7,6 +7,7 @@ import { fetchFacebook } from './sources/facebook.js';
 import { fetchRss } from './sources/rss.js';
 import { fetchYoutube } from './sources/youtube.js';
 import { fetchCodexResets } from './sources/codex.js';
+import { fetchAgyResets } from './sources/agy.js';
 import { shouldSync, findDuplicate } from './filter.js';
 import { buildPayload, buildReplyPayload, postToDiscord } from './discord.js';
 import { loadState, saveState, sourceState, markSeen } from './state.js';
@@ -14,7 +15,7 @@ import { MissingCredentialsError } from './util.js';
 import { fetchRadarData, pickCategories, buildCategoryPost, shouldPostCategory, taipeiNow, CATEGORIES } from './radar.js';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
-const FETCHERS = { threads: fetchThreads, facebook: fetchFacebook, rss: fetchRss, youtube: fetchYoutube, codex: fetchCodexResets };
+const FETCHERS = { threads: fetchThreads, facebook: fetchFacebook, rss: fetchRss, youtube: fetchYoutube, codex: fetchCodexResets, agy: fetchAgyResets };
 
 const args = process.argv.slice(2);
 const DRY_RUN = args.includes('--dry-run');
