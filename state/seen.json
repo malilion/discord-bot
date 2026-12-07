@@ -649,14 +649,14 @@
   "radar": {
     "lastDate": "2026-11-24",
     "posted": {
-      "news": "2026-12-06",
-      "official": "2026-12-06",
-      "tools": "2026-12-06",
-      "releases": "2026-12-06",
-      "events": "2026-12-06",
-      "papers": "2026-12-06",
-      "tutorials": "2026-12-06",
-      "research": "2026-12-06"
+      "news": "2026-12-07",
+      "official": "2026-12-07",
+      "tools": "2026-12-07",
+      "releases": "2026-12-07",
+      "events": "2026-12-07",
+      "papers": "2026-12-07",
+      "tutorials": "2026-12-07",
+      "research": "2026-12-07"
     },
     "seen": {
       "news": [
@@ -841,7 +841,21 @@
         "https://dreamstation.systems/personal/dkimdebian.html",
         "https://mistral.ai/products/vibe/",
         "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
-        "https://forum.crystal-lang.org/t/im-archiving-the-gtk-bindings/9601"
+        "https://forum.crystal-lang.org/t/im-archiving-the-gtk-bindings/9601",
+        "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+        "https://www.engadget.com/2334483/how-google-maps-uses-ai-for-traffic/",
+        "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+        "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+        "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html",
+        "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+        "https://the-decoder.com/why-you-shouldnt-blindly-trust-ai-predictions-from-silicon-valley/",
+        "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB4SmdkVVI0T2V6LUJJYzY3UnNkeXZreWJsbDJCUFFaNnlPN3pFZS0wRWZreWdQV2pKak5fYXRhNWI0a0JKc2g1eWRmTWRjakVSZU92Qw?oc=5",
+        "https://hy.tencent.ai/research/hymath?langVersion=en",
+        "https://www.dogatekin.com/blog/zurich-cryptogram/",
+        "https://ecdlp.live/",
+        "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+        "https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html",
+        "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb"
       ],
       "official": [
         "https://huggingface.co/blog/allenai/robotrack",
@@ -1022,7 +1036,20 @@
         "https://publishedt.app/",
         "https://deepak-chauhan-portfolio-flax.vercel.app",
         "https://github.com/olegantonyan/discfw",
-        "https://gitlab.com/renich/exu"
+        "https://gitlab.com/renich/exu",
+        "https://github.com/debpalash/VoiceStudio",
+        "https://github.com/RinDig/icm-architect",
+        "https://github.com/stablyai/orca",
+        "https://github.com/kunkundi/crossdesk",
+        "https://github.com/BitterSecurity/Decepticon",
+        "https://github.com/figma/mcp-server-guide",
+        "https://github.com/ashishpatel26/500-AI-Agents-Projects",
+        "https://github.com/karpathy/autoresearch",
+        "https://github.com/seunggabi/jetbrains-window-tabs",
+        "https://viblib.johnnys.page",
+        "https://coidea.co",
+        "https://xraze.ai/accelerators",
+        "https://plannotator.ai/inbox/review/"
       ],
       "releases": [
         "https://github.com/langchain-ai/langchain/releases/tag/langchain-qdrant%3D%3D1.2.0",
@@ -1262,7 +1289,17 @@
         "https://community.openai.com/t/feature-request-live-usage-context-capacity-dashboard/1425906",
         "https://community.openai.com/t/please-let-us-keep-the-models-that-work-for-us-a-request-for-paid-legacy-access/1425905",
         "https://community.openai.com/t/one-click-promote-a-chat-to-project/1425901",
-        "https://community.openai.com/t/feature-request-make-chatgpt-proactive-let-ai-initiate-conversations-i-would-like-to-suggest-an-improvement-that-could-make-chatgpt-feel-much-more-natural-personal-and-genuinely-intelligent-chatgpt-should-have-the-ability-to-initiate-conversations/1425893"
+        "https://community.openai.com/t/feature-request-make-chatgpt-proactive-let-ai-initiate-conversations-i-would-like-to-suggest-an-improvement-that-could-make-chatgpt-feel-much-more-natural-personal-and-genuinely-intelligent-chatgpt-should-have-the-ability-to-initiate-conversations/1425893",
+        "https://community.openai.com/t/feature-request-option-to-buy-resets-instead-of-credits-from-website-not-just-app/1426479",
+        "https://community.openai.com/t/chatgpt-duo-and-family-suggestion/1426475",
+        "https://community.openai.com/t/if-someone-needs-gentle-emotional-support-about-school-work/1426474",
+        "https://simonwillison.net/2026/Dec/6/datasette-apps/",
+        "https://community.openai.com/t/feedback-controls-disappear-with-training-disabled-leaving-memory-summary-failures-without-a-reportable-run-id/1426470",
+        "https://community.openai.com/t/shared-chatgpt-and-codex-usage-limits-even-instant-conversations-are-being-blocked/1426469",
+        "https://community.openai.com/t/accessibility-and-voice-over-for-visual-impaired-users/1426464",
+        "https://dev.to/dawonlee/keep-claude-code-codex-running-with-a-closed-macbook-lid-2026-free-open-source-tools-compared-2oe1",
+        "https://community.openai.com/t/independent-voice-settings-for-chatgpt-and-individual-dots/1426461",
+        "https://community.openai.com/t/chatgpt-sites-cannot-save-a-new-version-artifacts-git-receive-pack-storage-limit/1426457"
       ],
       "research": [
         "https://research.google/blog/supercharging-transformer-residual-connections/",
@@ -1359,7 +1396,12 @@
         "https://www.lesswrong.com/posts/bzQccAwaqDvaTW8f9/current-ais-beat-you-on-benchmarks",
         "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/",
         "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/",
-        "https://www.noemamag.com/a-wikipedia-of-alternative-facts"
+        "https://www.noemamag.com/a-wikipedia-of-alternative-facts",
+        "https://latent.space/p/aisys/",
+        "https://www.lesswrong.com/posts/brxk4E3CpLAdySgvN/a-new-grammar-of-ornament",
+        "https://www.lesswrong.com/posts/h8jvRHDAEYBFwgrgN/monitorability-is-trainable-post-training-for-cot",
+        "https://www.lesswrong.com/posts/TEZthBYD3Qimmb6SK/toward-a-science-of-rl-dynamics",
+        "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/"
       ]
     }
   }
