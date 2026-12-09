@@ -694,14 +694,14 @@
   "radar": {
     "lastDate": "2026-11-24",
     "posted": {
-      "news": "2026-12-08",
-      "official": "2026-12-08",
-      "tools": "2026-12-08",
-      "releases": "2026-12-08",
-      "events": "2026-12-08",
-      "papers": "2026-12-08",
-      "tutorials": "2026-12-08",
-      "research": "2026-12-08"
+      "news": "2026-12-09",
+      "official": "2026-12-09",
+      "tools": "2026-12-09",
+      "releases": "2026-12-09",
+      "events": "2026-12-09",
+      "papers": "2026-12-09",
+      "tutorials": "2026-12-09",
+      "research": "2026-12-09"
     },
     "seen": {
       "news": [
@@ -914,7 +914,21 @@
         "https://takeitapart.app/",
         "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
         "https://news.ycombinator.com/item?id=50795410",
-        "https://kim-em.github.io/blog/2026-12-5-the-smooth-4d-poincar-conjecture-is-apparently-false/"
+        "https://kim-em.github.io/blog/2026-12-5-the-smooth-4d-poincar-conjecture-is-apparently-false/",
+        "https://news.google.com/rss/articles/CBMihgFBVV95cUxNc3J1UWM1QmEzN3B4M3VHMjF1ZDJUMEVpeWtQeWdPdmJMMUt4c3c3ajhMQlY4bGpOX3RuSW9sajZGelA4SVBqNUtmc2FrZHV4M0dFUGtXMEtjUVY4QXN0M0pSTXdrX1RGZ0pPMlppZ1prS3ZJSUdTUUh3V2xlNzhjcW9hUl9XQQ?oc=5",
+        "https://news.google.com/rss/articles/CBMixAFBVV95cUxNelR5dlZIOFJDV3VUSFZGRE9FbFZhc1ViQzhxTXBtSmVCeS12ZkRsMEcxeWZ5UDlnZXhVc3VOZ2IwR0ZHU3ZwT2NPNEoxWWFVZUVNU055SzNQMWdXTEE5bGVualF0NWNFVldtRHo0ajZxdHBDQUxVUkVVNkpnTHlxUkw4MUtoYS03cWNEbTYzNUY4ZlJQdHplRERfcFBka2o1Z2xBa1kyUFdHRy1NRk5Qd1pVUkhKWjQxX09jZHlpbGd2RURQ?oc=5",
+        "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html",
+        "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMU8xSWFSMVphcmlPNXFiU0lIVXByNWN2MXVzS3FaZE9qUk42T0FwVmoyYVBLcTVldlQ4bWc3ZldsMUU5aTVLR3haVVh0Sk5sRDhFbHJyZ2tRTGN0Um5wZzFyVnpMdDFNTDFONEJCMGhXMUh5YURyWno1TWtVM3RFYk5kcHIwRVAxZXRNNg?oc=5",
+        "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
+        "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcDBjckYxN0R2aEo4YXNkcUlaVW9Id0Q0UXhmLWt6Z0VfTEg4WW1NTm9wLUJtUFlUNWN2ekxtUTJySmRUeVRrczI5RHlmU2ZDMTNfRlpYWW81V2d0TWk0Vnp2dGMtTFEzY1RQaEpwY2lOWkRFekItM1lIT0ZYUmJHRVNGMms0LVlWdzlnYjJHbC0?oc=5",
+        "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+        "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUFVTTXViQXJtMlFZdTZOSHpaMFdXRjdkbUpFRmdDVHNEUmJtcXdma2kwcmNTZGFKdjFxbTZKaGlqR3hmQjZCcjJOMWdTVkZrZ1JRZkJoMlF2RUIxRjFXSjJNV3UzQzdMMlh1clhSeUNCOGJqTmN6RGRwTGstWUJmZmpwY1loLXhTdjJ6ZWdfVUU?oc=5",
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+        "https://www.inkl.com/news/19-senators-at-jensen-huangs-nvidia-china-chips-hearing-linked-to-1-2m-in-anthropic-related-donations",
+        "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+        "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+        "https://openrouter.ai/state-of-ai/2026",
+        "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/"
       ],
       "official": [
         "https://huggingface.co/blog/allenai/robotrack",
@@ -990,7 +1004,15 @@
         "https://aws.amazon.com/blogs/machine-learning/how-telia-scales-team-owned-ai-agents-on-amazon-bedrock-agentcore/",
         "https://aws.amazon.com/blogs/machine-learning/how-carbon-arc-builds-data-pipelines-in-hours-with-amazon-bedrock-agentcore/",
         "https://aws.amazon.com/blogs/machine-learning/cross-agent-semantic-memory-with-amazon-bedrock-agentcore/",
-        "https://aws.amazon.com/blogs/machine-learning/how-capital-one-associates-built-agentic-ai-skills-in-the-aws-ai-league/"
+        "https://aws.amazon.com/blogs/machine-learning/how-capital-one-associates-built-agentic-ai-skills-in-the-aws-ai-league/",
+        "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+        "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+        "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
+        "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+        "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+        "https://openai.com/index/millennium-expands-openai-access",
+        "https://claude.com/resources/articles/intuit-quickbooks-in-claude",
+        "https://huggingface.co/blog/ssh-post-quantum"
       ],
       "tools": [
         "https://github.com/elementalsouls/Claude-BugHunter",
@@ -1128,7 +1150,20 @@
         "https://github.com/ccalabro/readyrepo",
         "https://github.com/seunggabi/mac-ops",
         "https://logo.im/",
-        "https://github.com/adfile-dev/adfile"
+        "https://github.com/adfile-dev/adfile",
+        "https://github.com/helm/helm",
+        "https://github.com/ruvnet/ruflo",
+        "https://github.com/prettier/prettier",
+        "https://github.com/fluxcd/flux2",
+        "https://github.com/rohitg00/ai-engineering-from-scratch",
+        "https://github.com/elastic/elasticsearch",
+        "https://github.com/nodejs/node",
+        "https://github.com/vllm-project/vllm",
+        "https://pqshift.dev/scan",
+        "https://atlaspve.com/",
+        "https://factorytou.rs/",
+        "https://yikes.sh",
+        "https://agentic-santa.com/"
       ],
       "releases": [
         "https://github.com/langchain-ai/langchain/releases/tag/langchain-qdrant%3D%3D1.2.0",
@@ -1165,7 +1200,12 @@
         "https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic%3D%3D1.9.0",
         "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.1",
         "https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
-        "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.2"
+        "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.2",
+        "https://github.com/ollama/ollama/releases/tag/v0.40.22-rc1",
+        "https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.5.3.dev2",
+        "https://github.com/open-webui/open-webui/releases/tag/v0.14.0",
+        "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
+        "https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.8"
       ],
       "events": [
         "https://gdg.community.dev/events/details/google-gdg-taipei-presents-flutter-meetup-40/",
@@ -1239,7 +1279,10 @@
         "https://huggingface.co/papers/2612.02332",
         "https://huggingface.co/papers/2612.03411",
         "https://huggingface.co/papers/2610.08699",
-        "https://huggingface.co/papers/2612.03822"
+        "https://huggingface.co/papers/2612.03822",
+        "https://huggingface.co/papers/2612.05429",
+        "https://huggingface.co/papers/2612.10354",
+        "https://huggingface.co/papers/2612.04855"
       ],
       "tutorials": [
         "https://community.openai.com/t/a-universal-model-that-isnt-allowed-to-be-universal/1419840",
@@ -1391,7 +1434,17 @@
         "https://community.openai.com/t/chatgpt-on-android-recorded-40-crashes-on-one-device-who-owns-case-19506601/1426836",
         "https://community.openai.com/t/is-openais-conversation-first-philosophy-becoming-a-product-constraint/1426832",
         "https://community.openai.com/t/feedback-on-december-2026-updates/1426831",
-        "https://dev.to/bgprogramming79/vibe-coding-lesson-6-safe-chatgpt-api-use-and-codex-in-claude-code-5hji"
+        "https://dev.to/bgprogramming79/vibe-coding-lesson-6-safe-chatgpt-api-use-and-codex-in-claude-code-5hji",
+        "https://community.openai.com/t/intelligent-ui-textboxes-lag-and-drop-letters-when-typing-fast-controlled-textarea-stale-value-overwrite/1427686",
+        "https://community.openai.com/t/openai-support-has-stopped-responding-and-blocked-me-from-opening-new-cases/1427682",
+        "https://community.openai.com/t/team-red-openai-s-pricing-model-has-become-commercially-unacceptable/1427680",
+        "https://community.openai.com/t/machacala-ta-tudo-que-saiu-do-trabalho/1427678",
+        "https://community.openai.com/t/severe-regression-since-dec-5-in-chat-quality-and-tool-access-no-answers-here-5-6-6-0-6-2/1427676",
+        "https://community.openai.com/t/please-restore-separate-chat-and-work-tabs-on-my-account/1427675",
+        "https://community.openai.com/t/feature-request-clear-identification-of-chatgpt-codex-work-and-dot-entries-in-the-sidebar/1427668",
+        "https://community.openai.com/t/feature-request-persistent-user-controlled-external-memory-for-chatgpt/1427665",
+        "https://community.openai.com/t/unauthorised-mfa-activation-unauthorised-access-to-my-account/1427641",
+        "https://community.openai.com/t/product-proposal-a-dedicated-ai-companion-ecosystem-hardware-local-intelligence-and-cloud-subscriptions/1427638"
       ],
       "research": [
         "https://research.google/blog/supercharging-transformer-residual-connections/",
@@ -1495,7 +1548,14 @@
         "https://www.lesswrong.com/posts/TEZthBYD3Qimmb6SK/toward-a-science-of-rl-dynamics",
         "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/",
         "https://machinelearning.apple.com/research/rubrics-privileged-information",
-        "https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the"
+        "https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the",
+        "https://www.anthropic.com/research/social-science-rct",
+        "https://www.noemamag.com/noemas-top-10-reads-of-2026",
+        "https://latent.space/p/apify/",
+        "https://latent.space/p/time-travel/",
+        "https://www.lesswrong.com/posts/bf9HcdTYsXCBbhY7w/ablating-emergent-misalignment-via-empirical-neural-tangent",
+        "https://www.lesswrong.com/posts/E9autEXtf8kfaGhg8/toward-a-science-of-rl-dynamics-introducing-trait-selection",
+        "https://www.lesswrong.com/posts/CjSAinoXjz6YtLefr/alignment-might-be-hard-for-us-and-easy-for-them"
       ]
     }
   }
