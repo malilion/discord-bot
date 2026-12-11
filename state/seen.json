@@ -373,7 +373,8 @@
         "threads:18040989659908393",
         "threads:18114103820285883",
         "threads:18427598176156130",
-        "threads:18148145875613372"
+        "threads:18148145875613372",
+        "threads:18108781391550507"
       ],
       "backfilling": false
     },
@@ -763,19 +764,27 @@
         "18215229400374921"
       ],
       "done": true
+    },
+    "threads:18108781391550507": {
+      "threadId": "1580751166717825097",
+      "publishedAt": "2026-12-11T00:40:32+0000",
+      "seen": [
+        "17898054555438696"
+      ],
+      "done": true
     }
   },
   "radar": {
     "lastDate": "2026-11-24",
     "posted": {
-      "news": "2026-12-10",
-      "official": "2026-12-10",
-      "tools": "2026-12-10",
-      "releases": "2026-12-10",
-      "events": "2026-12-10",
-      "papers": "2026-12-10",
-      "tutorials": "2026-12-10",
-      "research": "2026-12-10"
+      "news": "2026-12-11",
+      "official": "2026-12-11",
+      "tools": "2026-12-11",
+      "releases": "2026-12-11",
+      "events": "2026-12-11",
+      "papers": "2026-12-11",
+      "tutorials": "2026-12-11",
+      "research": "2026-12-11"
     },
     "seen": {
       "news": [
@@ -1016,7 +1025,21 @@
         "https://weightspacelabs.ai/theta/",
         "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
         "https://elm-lang.org/news/proofs-for-free",
-        "https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394"
+        "https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394",
+        "https://www.axios.com/2026/12/10/ai-nsa-safety-offices",
+        "https://www.axios.com/2026/12/10/ai-hacking-wave-thousands-cyberattacks",
+        "https://news.google.com/rss/articles/CBMizAFBVV95cUxNR192dGk5M19STnRQYUFmdXlhS1pROTNDSFZqNW5La05qRW13bTlJR282akRmSDVrWnhsazA4MTNhbWxTdEhILWhQMGRBZHhfV0Z0dG1zOHJsdjRHdUZGbWp1VjhOenJYYWhlRDFOa01fekMxZWZqZlV3RFY3d3FNX2hKVTZJbHVCa1lsR24tcjVZLXJ0LUpsU2gzMFRWdTFVVGRLeHg4eEZHNElIcnhmNjFIRHVkUDNsT0M3RnFDU05sOHFpU2I4RzZkTEM?oc=5",
+        "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
+        "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1QTWx2SVFMUXJ0Sm5PR0UtclROLXMxR3Z1dFp4SFBpQllkQTV4RFVoQU9rYXIzUXJ6a1p4ZFlnOG5OWnY2enNqcTdnakhROGhrb3pIWS1Dam5tWDhj?oc=5",
+        "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
+        "https://the-decoder.com/anthropics-unreleased-internal-model-reasoned-about-how-its-answers-would-change-future-training-updates-before-post-training-even-started/",
+        "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdlI3SDhFWlJQVW1VbWRzNFNVX1VJRU0wU05Ud0xRYzgtMG1Tb2RsQjlIMGh3SC00aGJBcGhvS1lOMWpwYUNJLWhRc0dUTWtkeUQ2SmkxOC1DZ0RFSENqTXhnSFZySVVmUnRKR2ctNGdfUkJENGljeHVwT2llUE5WVng1U29MU3pGeks0bzJjQW05VkNBN1ByZWNLM0RJcjJRNWtkY25jSQ?oc=5",
+        "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+        "https://github.com/tiann/iDroid",
+        "https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/",
+        "https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-videos-1235672327/",
+        "https://github.com/facebookresearch/universal-brain",
+        "https://blog.bosscher.ch/posts/linux_memory_hierarchy/"
       ],
       "official": [
         "https://huggingface.co/blog/allenai/robotrack",
@@ -1108,7 +1131,11 @@
         "https://openai.com/index/mazda-openai-automotive-design-astra",
         "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
         "https://claude.com/resources/articles/microsoft-purview-sensitivity-labels",
-        "https://claude.com/resources/articles/explore-artifacts"
+        "https://claude.com/resources/articles/explore-artifacts",
+        "https://huggingface.co/blog/qvac/transcribepsy2",
+        "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+        "https://aws.amazon.com/blogs/machine-learning/enable-safe-agentic-payments-through-your-agent-with-agentcore-payments/",
+        "https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay/"
       ],
       "tools": [
         "https://github.com/elementalsouls/Claude-BugHunter",
@@ -1272,7 +1299,20 @@
         "https://github.com/craftfortress/pixelfps",
         "https://github.com/pofky/asc-mcp",
         "https://github.com/s-stude/diffwood",
-        "https://github.com/conxlgtm/latchmap"
+        "https://github.com/conxlgtm/latchmap",
+        "https://github.com/forcedotcom/sf-skills",
+        "https://github.com/NousResearch/hermes-agent",
+        "https://github.com/XiaomingX/ai-money-maker-handbook",
+        "https://github.com/zed-industries/gpui",
+        "https://github.com/koala73/worldmonitor",
+        "https://github.com/MiniMax-AI/minimax-code",
+        "https://github.com/laravel/rust",
+        "https://github.com/jamiepine/voicebox",
+        "https://decodebox.owasp.org/",
+        "https://github.com/discipulab/LiteMatte",
+        "https://jiffylang.com",
+        "https://github.com/duke-git/lancet",
+        "https://github.com/feedmypixel/pipes"
       ],
       "releases": [
         "https://github.com/langchain-ai/langchain/releases/tag/langchain-qdrant%3D%3D1.2.0",
@@ -1403,7 +1443,10 @@
         "https://huggingface.co/papers/2612.13700",
         "https://huggingface.co/papers/2612.11567",
         "https://huggingface.co/papers/2612.11222",
-        "https://huggingface.co/papers/2612.12838"
+        "https://huggingface.co/papers/2612.12838",
+        "https://huggingface.co/papers/2612.11416",
+        "https://huggingface.co/papers/2612.11715",
+        "https://huggingface.co/papers/2612.11533"
       ],
       "tutorials": [
         "https://community.openai.com/t/a-universal-model-that-isnt-allowed-to-be-universal/1419840",
@@ -1575,7 +1618,17 @@
         "https://community.openai.com/t/gpt-6-sol-medium-reproducible-creative-writing-regressions-instruction-persistence-character-drift-physical-intimacy-de-intensification-and-inconsistent-boundaries/1428500",
         "https://community.openai.com/t/silent-real-time-translation-mode-in-chatgpt/1428498",
         "https://blog.n8n.io/the-key-in-the-screenshot-one-pasted-credential-one-very-long-week/",
-        "https://dev.to/_e9ef596ca7d60cc2f440a/gpt-62-vs-gpt-63-rumors-gpt-saffron-gpt-marigold-codex-5-hour-quota-optimization-relay-3pkl"
+        "https://dev.to/_e9ef596ca7d60cc2f440a/gpt-62-vs-gpt-63-rumors-gpt-saffron-gpt-marigold-codex-5-hour-quota-optimization-relay-3pkl",
+        "https://community.openai.com/t/advance-annual-subscription-renewal-notifications-a-specific-need-for-tunisian-users/1428851",
+        "https://community.openai.com/t/4-urgent-account-hacked-unauthorized-mfa-added-case-21698940/1428847",
+        "https://community.openai.com/t/dot-conversation-missing-from-archived-chats-after-deleting-the-dot/1428842",
+        "https://community.openai.com/t/responses-api-intermittently-returns-empty-reasoning-summaries-despite-nonzero-reasoning-tokens/1428834",
+        "https://community.openai.com/t/feature-proposal-user-controlled-master-profile-and-hierarchical-project-conversations/1428832",
+        "https://community.openai.com/t/error-you-don-t-have-access-to-this-conversation-make-sure-you-re-logged-in-to-the-right-account-or-ask-the-conversation-owner-to-send-you-a-share-link/1428825",
+        "https://community.openai.com/t/human-x-ai-together-we-grow/1428814",
+        "https://community.openai.com/t/chatgpt-memory-repeatedly-restores-revoked-instructions-despite-confirmed-updates/1428813",
+        "https://dev.to/svkravtsov/como-darle-a-claude-code-acceso-a-la-wiki-de-tu-equipo-mcp-paso-a-paso-4n34",
+        "https://dev.to/ohugonnot/-allowedtools-limits-nothing-my-claude-agent-ran-bash-without-asking-the-fix-is-2-flags-5f5d"
       ],
       "research": [
         "https://research.google/blog/supercharging-transformer-residual-connections/",
@@ -1695,7 +1748,12 @@
         "https://www.lesswrong.com/posts/peDTK3DX9ZNkv5HLv/a-meditation-on-wholesomeness",
         "https://www.lesswrong.com/posts/kegZdYeJvivn78cEc/on-blue",
         "https://www.lesswrong.com/posts/vJ3ohbbGSvGsAGT2J/there-is-no-consensus-intro-to-ai-safety-reading-list",
-        "https://www.lesswrong.com/posts/nmL7MPoqATAkBgiGf/survivorship-bias-for-survivors"
+        "https://www.lesswrong.com/posts/nmL7MPoqATAkBgiGf/survivorship-bias-for-survivors",
+        "https://machinelearning.apple.com/research/persistent-awareness-external-memory",
+        "https://www.lesswrong.com/posts/jQj69eHaJqww8Sfvu/analyzing-sb-27-keeping-human-control-of-ai-act",
+        "https://www.lesswrong.com/posts/rJqezTYK52JHw8ZtY/the-stop-ai-now-sain-plan-1",
+        "https://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus/",
+        "https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/"
       ]
     }
   }
