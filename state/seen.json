@@ -795,14 +795,14 @@
   "radar": {
     "lastDate": "2026-11-24",
     "posted": {
-      "news": "2026-12-12",
-      "official": "2026-12-12",
-      "tools": "2026-12-12",
-      "releases": "2026-12-12",
-      "events": "2026-12-12",
-      "papers": "2026-12-12",
-      "tutorials": "2026-12-12",
-      "research": "2026-12-12"
+      "news": "2026-12-13",
+      "official": "2026-12-13",
+      "tools": "2026-12-13",
+      "releases": "2026-12-13",
+      "events": "2026-12-13",
+      "papers": "2026-12-13",
+      "tutorials": "2026-12-13",
+      "research": "2026-12-13"
     },
     "seen": {
       "news": [
@@ -1071,7 +1071,21 @@
         "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
         "https://simedw.com/2026/12/10/skiva-retro-console/",
         "https://jank-lang.org/blog/2026-12-11-clojurenative/",
-        "https://posthog.com/blog/posthog-attack-dec-2026"
+        "https://posthog.com/blog/posthog-attack-dec-2026",
+        "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQ3gxUHhqLU03TUx0cGozbHNvZkZTUUZSTnp1OUdISmQwdFJNOC1BcHNZeFlybm5qaWZLeWhrbjliMnBvNV91S1ZmYXZaeHYwTTRrMHY1QzA3Vm1oa3gzeDdGTWN6NFU0UkVuQnJvazBxdXhUdF9CWGFRZ3ZLSHUtaXFKVWF6ekkwa2FlaQ?oc=5",
+        "https://www.engadget.com/2337907/chatgpt-plus-vs-pro-what-get-with-subscription-plans/",
+        "https://spectrum.ieee.org/ai-model-forensics-chip-origins",
+        "https://www.axios.com/2026/12/12/vance-anti-ai-revolution-ceos-share-gains",
+        "https://www.engadget.com/2337885/how-much-energy-one-ai-question-uses/",
+        "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNXlWQnozUm1UaDFjTl9PVFoxRS0yZU10QUJlZmhZTGxFUHpZODNrZ1NfZl9WTnI5ZFA0TGIxeVl1bEN4SG9CdktIWGpOQ3VwSlpvbDNhaVBJcDhKX3B5OEtPNHhpWDFUeVFZNXBVNmZqRU5zSTBLOUNJV2ZQamY4TVVpdjktaHloNVVlRkJuN29RaW8?oc=5",
+        "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
+        "https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models/",
+        "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups",
+        "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+        "https://www.plainmeaning.com/Articles/Money/14_what-the-old-internet-was-and-why-it-was-better.html",
+        "https://engineersneedart.com/blog/phosphor/phosphor.html",
+        "https://github.com/plainprince/pwb",
+        "https://neilmacintyre.com/posts/trace-act/"
       ],
       "official": [
         "https://huggingface.co/blog/allenai/robotrack",
@@ -1175,7 +1189,8 @@
         "https://huggingface.co/blog/training-swarms-part-2",
         "https://huggingface.co/blog/hf-s3ream",
         "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
-        "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/"
+        "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+        "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/"
       ],
       "tools": [
         "https://github.com/elementalsouls/Claude-BugHunter",
@@ -1365,7 +1380,20 @@
         "https://tureluren.github.io/hinmil/",
         "https://github.com/Kris1225-hash/tack",
         "https://github.com/ninjahawk/china-gpu-tracker",
-        "https://cut-the-grass.pages.dev"
+        "https://cut-the-grass.pages.dev",
+        "https://github.com/BaaRai/ARTEX",
+        "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
+        "https://github.com/CopilotKit/OpenBot",
+        "https://github.com/NVIDIA/Megatron-LM",
+        "https://github.com/datahub-project/datahub",
+        "https://github.com/elder-plinius/OBLITERATUS",
+        "https://github.com/anthropics/claude-quickstarts",
+        "https://github.com/vllm-project/vllm-omni",
+        "https://github.com/thameema/memnos",
+        "https://www.resumemakery.com/",
+        "https://github.com/DogukanK/wrapped-for-claude",
+        "https://github.com/codemasteroy/kirja",
+        "https://wealthcone.com/"
       ],
       "releases": [
         "https://github.com/langchain-ai/langchain/releases/tag/langchain-qdrant%3D%3D1.2.0",
@@ -1422,7 +1450,11 @@
         "https://github.com/langchain-ai/langchain/releases/tag/langchain-mistralai%3D%3D1.2.1",
         "https://github.com/openai/codex/releases/tag/rust-v0.177.1",
         "https://github.com/openai/codex/releases/tag/rust-v0.176.1",
-        "https://github.com/openai/codex/releases/tag/rust-v0.177.0"
+        "https://github.com/openai/codex/releases/tag/rust-v0.177.0",
+        "https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.9",
+        "https://github.com/anthropics/claude-code/releases/tag/v2.1.345",
+        "https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.6.0",
+        "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.4"
       ],
       "events": [
         "https://gdg.community.dev/events/details/google-gdg-taipei-presents-flutter-meetup-40/",
@@ -1515,7 +1547,8 @@
         "https://huggingface.co/papers/2612.01618",
         "https://huggingface.co/papers/2612.15097",
         "https://huggingface.co/papers/2601.23265",
-        "https://huggingface.co/papers/2612.17181"
+        "https://huggingface.co/papers/2612.17181",
+        "https://huggingface.co/papers/2612.05410"
       ],
       "tutorials": [
         "https://community.openai.com/t/a-universal-model-that-isnt-allowed-to-be-universal/1419840",
@@ -1707,7 +1740,17 @@
         "https://community.openai.com/t/title-conversation-branching-with-a-collapsible-tree/1429801",
         "https://community.openai.com/t/gpt-6-2-regression-in-long-horizon-reasoning-goal-retention-and-contextual-coherence/1429794",
         "https://community.openai.com/t/feature-request-an-optional-customizable-chatgpt-avatar-for-voice-conversations/1429793",
-        "https://community.openai.com/t/feature-request-heart-reaction-button-operational-efficiency-and-cost-optimization/1429790"
+        "https://community.openai.com/t/feature-request-heart-reaction-button-operational-efficiency-and-cost-optimization/1429790",
+        "https://dev.to/taberfin/why-your-claude-code-sessionstart-hook-gets-cut-off-and-how-to-keep-memory-hooks-small-4lfd",
+        "https://community.openai.com/t/openai-model-accounting-system-all-good-or-teething-issues/1430127",
+        "https://community.openai.com/t/chatgpt-s-feedback-pop-up-asks-two-questions-but-gives-me-one-vote/1430125",
+        "https://dev.to/nightjarkitrgb/running-claude-code-headless-from-windows-task-scheduler-7-things-to-get-right-3o7l",
+        "https://community.openai.com/t/customizable-reading-experience-and-visual-comfort/1430116",
+        "https://community.openai.com/t/innovation-does-not-require-amnesia-a-request-for-meaningful-legacy-model-access/1430114",
+        "https://community.openai.com/t/bring-back-standard-and-advanced-voices/1430113",
+        "https://community.openai.com/t/macos-cmd-w-closes-the-chat-window-instead-of-dismissing-the-image-viewer/1430111",
+        "https://community.openai.com/t/one-drive-integration-request/1430110",
+        "https://community.openai.com/t/please-help-chatgpt-plus-keeps-failing-even-chatgpt-itself-recommended-claude/1430107"
       ],
       "research": [
         "https://research.google/blog/supercharging-transformer-residual-connections/",
@@ -1844,7 +1887,12 @@
         "https://www.lesswrong.com/posts/eG9usfcFGtC8okkrS/ambitious-mechanistic-estimation",
         "https://www.lesswrong.com/posts/HWzvs8FEXFE4Nvoug/an-essay-containing-my-contempt",
         "https://www.lesswrong.com/posts/HEDCE4bbWJymkg4yv/are-alibaba-s-b300s-in-china",
-        "https://latent.space/p/lovable/"
+        "https://latent.space/p/lovable/",
+        "https://machinelearning.apple.com/research/astra-bench",
+        "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
+        "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/",
+        "https://www.noemamag.com/noemas-top-artwork-of-2026",
+        "https://latent.space/p/decision-models-security/"
       ]
     }
   }
