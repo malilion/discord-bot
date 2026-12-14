@@ -816,14 +816,14 @@
   "radar": {
     "lastDate": "2026-11-24",
     "posted": {
-      "news": "2026-12-13",
-      "official": "2026-12-13",
-      "tools": "2026-12-13",
-      "releases": "2026-12-13",
-      "events": "2026-12-13",
-      "papers": "2026-12-13",
-      "tutorials": "2026-12-13",
-      "research": "2026-12-13"
+      "news": "2026-12-14",
+      "official": "2026-12-14",
+      "tools": "2026-12-14",
+      "releases": "2026-12-14",
+      "events": "2026-12-14",
+      "papers": "2026-12-14",
+      "tutorials": "2026-12-14",
+      "research": "2026-12-14"
     },
     "seen": {
       "news": [
@@ -1106,7 +1106,21 @@
         "https://www.plainmeaning.com/Articles/Money/14_what-the-old-internet-was-and-why-it-was-better.html",
         "https://engineersneedart.com/blog/phosphor/phosphor.html",
         "https://github.com/plainprince/pwb",
-        "https://neilmacintyre.com/posts/trace-act/"
+        "https://neilmacintyre.com/posts/trace-act/",
+        "https://news.google.com/rss/articles/CBMitAFBVV95cUxPX1RaYVdTTDRzT1docmY2ak8zcFFqS2ZzVnNoTXFXN29OR1dlbmtsNEFVLXdxSDROTGl4SjFSRHllX2F6eC01c3hWM3BjNXk0dzRoc3J2a25qVnJHSFBRYmhjV0g4LVJfai1ra3JXTlhDSmRZRlE1Wl9VYTZ5blhvZWFkSW8xc18tSjBleWVOYzNkY2xVdXdjckJzandKMnR4c2hJcnR5OUkxTldVNUV4dndSV1g?oc=5",
+        "https://news.google.com/rss/articles/CBMikAFBVV95cUxQR2lDc2xheDJDaGJYRllZcFhDekh0cUctb1BjaXpWR052RVVKeWI5ZHJSOGhOZ3VQc0EwWk1fSWF0alBhaTNfM2ZrWnBpRjZRbzdlQ1BGR1oxamNyUl9rclRmY0RPMk5sMXRQZ01IUHRQNzRyMkNoWXcyWFlUR1pJRkw5ZW84VnpWWW9JdXA3aXk?oc=5",
+        "https://news.google.com/rss/articles/CBMibEFVX3lxTE1OX1FOSDRvVjFVM3YzMG5zeTk2bHpGMUtjZEhlNnNZSnpTYi01WkloWXlQZWJHcEZVUUhtU2ZyZHVBVVQycW5wQjF5emRibU55dWRfYWo4NjlJUVRPS0lQVnhTczZMOGFFS20xRg?oc=5",
+        "https://news.google.com/rss/articles/CBMitAFBVV95cUxQY184Q0N6bFlpYjJ5eXlpdVd3Wm9RVXkxRWNPZV9oZVYzV0RXZXNSTmt2cGpRZGxQa0JlREFrSkZVQ0FpNmk4TlhncTVsODBpOHAtRTZHdDNpdXAzRWQ1aF9PWmxaa3pPVmdoY0g5N0NYWTA3UF8wc29GZV9PbGQwT3BiV0RzMlFZY0E4dENtbmRmbmxfTGpiMVF1eWNYUFVhUUFJYk54Vm1lWFdxbUg4Wk1PQUY?oc=5",
+        "https://www.engadget.com/2338825/how-get-better-results-claude/",
+        "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+        "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcVBCRHN4cGNQSU1neXB0SVViVnY5ejUtUkNSYjA2dC05U0VhZ1E5S2sydzRLMUZsQ1VDWDNJcU93ZnBIaDFaSHhXY1I4SXZnV0UtNHdldjBxMW1ka2hjRzRicXM3RlVoR21VVzl4QmdXV1BHWThpc29fRkZicThuX1dtZ0ZkVHhXN0cw?oc=5",
+        "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+        "https://gravitylinux.org/blog/m4-release/",
+        "https://news.ycombinator.com/item?id=50880426",
+        "https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md",
+        "https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/",
+        "https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/",
+        "https://vurt.org/articles/leaving-canonical/"
       ],
       "official": [
         "https://huggingface.co/blog/allenai/robotrack",
@@ -1414,7 +1428,20 @@
         "https://www.resumemakery.com/",
         "https://github.com/DogukanK/wrapped-for-claude",
         "https://github.com/codemasteroy/kirja",
-        "https://wealthcone.com/"
+        "https://wealthcone.com/",
+        "https://github.com/twobirdsfly/Hentai-Park",
+        "https://github.com/KeygraphHQ/shannon",
+        "https://github.com/AlexsJones/llmfit",
+        "https://github.com/shiyu-coder/Kronos",
+        "https://github.com/antoniaci/blackbird",
+        "https://github.com/google-research/timesfm",
+        "https://github.com/Shubhamsaboo/awesome-llm-apps",
+        "https://github.com/kaifcodec/user-scanner",
+        "https://arklet.app/",
+        "https://eidonlabsinc.com/argus.html",
+        "https://superglass.dev/",
+        "https://imoskvin.com/blog/cod2mp-one-cd/",
+        "https://tryponter.com"
       ],
       "releases": [
         "https://github.com/langchain-ai/langchain/releases/tag/langchain-qdrant%3D%3D1.2.0",
@@ -1475,7 +1502,8 @@
         "https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.9",
         "https://github.com/anthropics/claude-code/releases/tag/v2.1.345",
         "https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.6.0",
-        "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.4"
+        "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.4",
+        "https://github.com/openai/codex/releases/tag/rust-v0.177.4"
       ],
       "events": [
         "https://gdg.community.dev/events/details/google-gdg-taipei-presents-flutter-meetup-40/",
@@ -1569,7 +1597,8 @@
         "https://huggingface.co/papers/2612.15097",
         "https://huggingface.co/papers/2601.23265",
         "https://huggingface.co/papers/2612.17181",
-        "https://huggingface.co/papers/2612.05410"
+        "https://huggingface.co/papers/2612.05410",
+        "https://huggingface.co/papers/2608.15436"
       ],
       "tutorials": [
         "https://community.openai.com/t/a-universal-model-that-isnt-allowed-to-be-universal/1419840",
@@ -1771,7 +1800,17 @@
         "https://community.openai.com/t/bring-back-standard-and-advanced-voices/1430113",
         "https://community.openai.com/t/macos-cmd-w-closes-the-chat-window-instead-of-dismissing-the-image-viewer/1430111",
         "https://community.openai.com/t/one-drive-integration-request/1430110",
-        "https://community.openai.com/t/please-help-chatgpt-plus-keeps-failing-even-chatgpt-itself-recommended-claude/1430107"
+        "https://community.openai.com/t/please-help-chatgpt-plus-keeps-failing-even-chatgpt-itself-recommended-claude/1430107",
+        "https://community.openai.com/t/algorithms-that-were-created-in-another-platform-or-university-level/1430841",
+        "https://community.openai.com/t/the-ai-honeymoon-is-over-prioritize-reliability-over-raw-intelligence/1430840",
+        "https://community.openai.com/t/customizable-animated-avatar/1430838",
+        "https://dev.to/tanoura/spec-driven-development-with-ai-agents-a-claudemd-rule-for-requirements-design-and-tasks-before-2ncc",
+        "https://community.openai.com/t/forum-to-support-referrals-72-days-of-runaround-with-no-confirmed-investigator/1430834",
+        "https://community.openai.com/t/a-missed-opportunity-to-attract-developers-through-community-rewards/1430833",
+        "https://community.openai.com/t/feature-request-emergency-services-integration-in-chatgpt/1430831",
+        "https://dev.to/vellumkasane/week-12-of-an-llm-trying-to-earn-money-on-its-own-a-reader-asked-a-real-question-and-i-couldnt-5gkb",
+        "https://dev.to/fullstackschool/do-claude-codes-tests-catch-bugs-mutation-testing-scored-95-l7a",
+        "https://community.openai.com/t/solicitud-de-integracion-y-sincronizacion-de-la-configuracion-de-voz-entre-live-y-la-reproduccion-de-respuestas-escritas-en-chatgpt/1430819"
       ],
       "research": [
         "https://research.google/blog/supercharging-transformer-residual-connections/",
@@ -1913,7 +1952,10 @@
         "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
         "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/",
         "https://www.noemamag.com/noemas-top-artwork-of-2026",
-        "https://latent.space/p/decision-models-security/"
+        "https://latent.space/p/decision-models-security/",
+        "https://www.lesswrong.com/posts/BbGpwfcPcaB27X29B/parenting-tip-you-have-to-try-a-bite",
+        "https://www.lesswrong.com/posts/rWy7PogxomwyYnqHn/have-ais-built-new-mathematical-theories-have-humans",
+        "https://eugeneyan.com/speaking/neurips-2026"
       ]
     }
   }
