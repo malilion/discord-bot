@@ -810,14 +810,14 @@
   "radar": {
     "lastDate": "2026-11-24",
     "posted": {
-      "news": "2026-12-14",
-      "official": "2026-12-14",
-      "tools": "2026-12-14",
-      "releases": "2026-12-14",
-      "events": "2026-12-14",
-      "papers": "2026-12-14",
-      "tutorials": "2026-12-14",
-      "research": "2026-12-14"
+      "news": "2026-12-15",
+      "official": "2026-12-15",
+      "tools": "2026-12-15",
+      "releases": "2026-12-15",
+      "events": "2026-12-15",
+      "papers": "2026-12-15",
+      "tutorials": "2026-12-15",
+      "research": "2026-12-15"
     },
     "seen": {
       "news": [
@@ -1114,7 +1114,21 @@
         "https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md",
         "https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/",
         "https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/",
-        "https://vurt.org/articles/leaving-canonical/"
+        "https://vurt.org/articles/leaving-canonical/",
+        "https://news.google.com/rss/articles/CBMif0FVX3lxTFA4Rzh0RTlpV3pfZXdPdWpiRmNQWk1SN3Q3NU9hV3MtU3VGVV9XWFRfdl9LZGRmc2QtVFh4NE5Mcnp6c2lDNHN3cHp1LUFMQ3VSRVJlbzdqR0ZjYVlTalNibHh1SDJZR3JzQ1Nfd054aU9iQk5FWGlDQXlZbjlhUGc?oc=5",
+        "https://the-decoder.com/south-korea-launches-free-government-backed-ai-service-to-rival-chatgpt/",
+        "https://www.cnbc.com/2026/12/14/asml-match-act-g20-nvidia.html",
+        "https://the-decoder.com/how-metas-secret-ai-book-project-made-scanners-the-next-hardware-casualty-after-gpus-and-memory/",
+        "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNSXQxR19WN1NmTEdjUlFKbjUxODNIOEpKNkp1RW9SQkF2TFQ4cS1UblZhVW9LVTBKSl9jZkxraFR4aDdHTGdfWkp5TUN3VnBvdV9WRzhVcFgxT3FOaVItOWoyY0hiRF91UjhNVHRPOGdkVTczV2pvckdhR1c3WHotbjZzUkc3N0RXVGhhUndJaEVNb01BU1ROV3hJdDQ4YmxTQVgxYW1vVnpKUjd3dlBKY1dnRW5IUDVtckE2MnpjaXFSMGliUGlISEtycy1lTTlXUGhBUGU1bw?oc=5",
+        "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZnZ2T19Ndm50TW5yT1Jxc2VnclNtV2EzR0lZd01YLTZBR2w0VHFQcGVHSWRROEEtcHVWTkZjRXRlajBVUGgyd2xsenkzcV9TdzNiQy1PSTRra0dvUFFwNDBKWUJvaU5MR2ZGTnQ4Sk5VSDdqTjFQN3FCZ2RvV0dCRFkxekVjRGQ5WHZDR2dYOS1wMTJjdkNmTXdvVU44RkVvZEQwM1RoV3Jmd211VElSUTJ2YVZROG9YZG1na2pjRWl1dzRCVmNJbUdpZnFRU3BWajF4WFdR?oc=5",
+        "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVDZQR3NjcXRQS1EtcFoyaEFaazdFcmg0U1NBY1pSbG1XWTI3NjJPXzdDTGp3Yl9Ub2preWptSXRMVXFCdXZreERNdzBtMW1xcWFjLVdNSzlEcS1lU3Z1ZDJNbDVMVzlVZzc3UXIxOV9VLUNRaklvSmRBZGVmeUtQSWdyNV9PMEZPZmhFYzc4bTZpYk03bUN0SjZyV0Q?oc=5",
+        "https://news.google.com/rss/articles/CBMigwFBVV95cUxQME1wMUtqN2tUTkdnN1N3VjRCbG5wU2xwWkFRQmhxWUVFVTd4TnFjbjVXMDRpRGkyLUJtY0gyR1lDUndMLW1nVVFicF9Zd1dPanVXZmZVNnJjUXdLNXNycjA3a1Z4ZF96TUt3Zm12cFBEclpKWTR6bzVlZlludGRGcUlhdw?oc=5",
+        "https://api-docs.deepseek.com/zh-cn/updates/",
+        "https://tadhglewis.dev/github-sponsors-not-paid/",
+        "https://status.hashicorp.com",
+        "https://github.com/google-antigravity/antigravity-cli/issues/1641",
+        "https://github.com/RoelN/Font-Falsehoods",
+        "https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html"
       ],
       "official": [
         "https://huggingface.co/blog/allenai/robotrack",
@@ -1435,7 +1449,20 @@
         "https://eidonlabsinc.com/argus.html",
         "https://superglass.dev/",
         "https://imoskvin.com/blog/cod2mp-one-cd/",
-        "https://tryponter.com"
+        "https://tryponter.com",
+        "https://github.com/heygen-com/hyperframes",
+        "https://github.com/abhinavxd/libredesk",
+        "https://github.com/horizon-rust/horizon",
+        "https://github.com/openai/skills",
+        "https://github.com/k2-fsa/OmniVoice",
+        "https://github.com/baidu/Unlimited-OCR",
+        "https://github.com/Anjok07/ultimatevocalremovergui",
+        "https://github.com/Jakeschincariol/youtube-agent-skill",
+        "https://forum.cursor.com/t/ready-check-email-screening-for-ai-agents-with-25-free-checks-to-try/180683",
+        "https://forum.cursor.com/t/made-a-sticky-clipboard-history-extension-for-cursor/180623",
+        "https://forum.cursor.com/t/mcp-server-for-drafting-release-posts-from-cursor-with-human-approval-before-publishing/180613",
+        "https://forum.cursor.com/t/local-stdio-mcp-server-for-conflicting-quant-signals-mu-5-5-buy-vs-vix-29-91-crisis/180608",
+        "https://forum.cursor.com/t/muse-core-router-cloud-mcp-that-wakes-ten-core-skills-on-demand-0-9k-resident-vs-43-9k-loaded/180601"
       ],
       "releases": [
         "https://github.com/langchain-ai/langchain/releases/tag/langchain-qdrant%3D%3D1.2.0",
@@ -1592,7 +1619,8 @@
         "https://huggingface.co/papers/2601.23265",
         "https://huggingface.co/papers/2612.17181",
         "https://huggingface.co/papers/2612.05410",
-        "https://huggingface.co/papers/2608.15436"
+        "https://huggingface.co/papers/2608.15436",
+        "https://huggingface.co/papers/2603.23509"
       ],
       "tutorials": [
         "https://community.openai.com/t/a-universal-model-that-isnt-allowed-to-be-universal/1419840",
@@ -1804,7 +1832,17 @@
         "https://community.openai.com/t/feature-request-emergency-services-integration-in-chatgpt/1430831",
         "https://dev.to/vellumkasane/week-12-of-an-llm-trying-to-earn-money-on-its-own-a-reader-asked-a-real-question-and-i-couldnt-5gkb",
         "https://dev.to/fullstackschool/do-claude-codes-tests-catch-bugs-mutation-testing-scored-95-l7a",
-        "https://community.openai.com/t/solicitud-de-integracion-y-sincronizacion-de-la-configuracion-de-voz-entre-live-y-la-reproduccion-de-respuestas-escritas-en-chatgpt/1430819"
+        "https://community.openai.com/t/solicitud-de-integracion-y-sincronizacion-de-la-configuracion-de-voz-entre-live-y-la-reproduccion-de-respuestas-escritas-en-chatgpt/1430819",
+        "https://community.openai.com/t/possible-gpt-6-2-narrative-regression-semantic-attenuation-character-autonomy-and-overcautious-handling-of-non-explicit-intimacy/1431136",
+        "https://community.openai.com/t/please-add-upi-payment-support-for-openai-a/1431134",
+        "https://community.openai.com/t/chatgpt-sites-how-can-we-safely-publish-a-pending-update-when-owner-write-access-returns-http-400/1431133",
+        "https://dev.to/hediem/hookguard-v050-non-blocking-compact-context-advisories-mcp-payload-guards-and-posttooluse-1nla",
+        "https://community.openai.com/t/astra-6-3-quality-drop-a-day-after-launch-and-new-guardrails/1431121",
+        "https://community.openai.com/t/please-bring-back-standard-voice-and-the-original-cove-voice-give-users-a-choice/1431118",
+        "https://community.openai.com/t/chat-reactions-in-chatgpt/1431116",
+        "https://dev.to/recca0120/ai-written-tests-took-ci-from-9-minutes-to-never-finishing-three-weeks-rebuilt-from-git-history-lko",
+        "https://dev.to/fxdgif/vibedesk-21-my-claude-code-sessions-are-lights-across-the-street-now-2dbl",
+        "https://community.openai.com/t/unusual-usage-with-codex-5-hour-weekly-limits/1431107"
       ],
       "research": [
         "https://research.google/blog/supercharging-transformer-residual-connections/",
@@ -1949,7 +1987,10 @@
         "https://latent.space/p/decision-models-security/",
         "https://www.lesswrong.com/posts/BbGpwfcPcaB27X29B/parenting-tip-you-have-to-try-a-bite",
         "https://www.lesswrong.com/posts/rWy7PogxomwyYnqHn/have-ais-built-new-mathematical-theories-have-humans",
-        "https://eugeneyan.com/speaking/neurips-2026"
+        "https://eugeneyan.com/speaking/neurips-2026",
+        "https://www.lesswrong.com/posts/2SnqGyvJdbsEt87DD/a-somewhat-optimistic-outlook-on-ai",
+        "https://www.lesswrong.com/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+        "https://www.lesswrong.com/posts/T9eCXfFLJxgp7Q98a/reproducing-28-blacklight-pseudorandom-data-findings"
       ]
     }
   }
