@@ -828,14 +828,14 @@
   "radar": {
     "lastDate": "2026-11-24",
     "posted": {
-      "news": "2026-12-15",
-      "official": "2026-12-15",
-      "tools": "2026-12-15",
-      "releases": "2026-12-15",
-      "events": "2026-12-15",
-      "papers": "2026-12-15",
-      "tutorials": "2026-12-15",
-      "research": "2026-12-15"
+      "news": "2026-12-16",
+      "official": "2026-12-16",
+      "tools": "2026-12-16",
+      "releases": "2026-12-16",
+      "events": "2026-12-16",
+      "papers": "2026-12-16",
+      "tutorials": "2026-12-16",
+      "research": "2026-12-16"
     },
     "seen": {
       "news": [
@@ -1146,7 +1146,21 @@
         "https://status.hashicorp.com",
         "https://github.com/google-antigravity/antigravity-cli/issues/1641",
         "https://github.com/RoelN/Font-Falsehoods",
-        "https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html"
+        "https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html",
+        "https://news.google.com/rss/articles/CBMidEFVX3lxTE5oV0stY3FNN01PbDdlQXpjYVU2RFBTUm5WWFlPZkhuUVZQVEYzSmdwYTVNUElSS0RTcUxsbmtjZlhaVDMzV2FWOE9fOEowSGJJMmtJZWtrMlRBVldHY1pLbnFCREJMUXE3QlhBa2VfQ1hWNldY?oc=5",
+        "https://spectrum.ieee.org/tiny-ai-models-china-startup",
+        "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+        "https://www.marktechpost.com/2026/12/15/genmo-mochi-2-world-model-robot-control/",
+        "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+        "https://the-decoder.com/claudes-new-widgets-hint-at-a-future-where-you-prompt-your-own-phone-os/",
+        "https://the-decoder.com/nvidia-halts-shipments-of-four-us-compliant-ai-chips-to-china/",
+        "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
+        "https://jonathannen.com/principles-of-loop-engineering/",
+        "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+        "https://openai.com/index/meet-skydive/",
+        "https://apnews.com/article/albatross-oldest-bird-hawaiian-islands-646731ead82f0d3abb03ade0481284b4",
+        "https://sslboard.com/blog/p384-certificates-lets-encrypt.md/",
+        "https://rfd.shared.oxide.computer/rfd/0801"
       ],
       "official": [
         "https://huggingface.co/blog/allenai/robotrack",
@@ -1251,7 +1265,15 @@
         "https://huggingface.co/blog/hf-s3ream",
         "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
         "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
-        "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/"
+        "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/",
+        "https://huggingface.co/blog/ibm-research/programmatic-inference",
+        "https://openai.com/index/norad-tracks-santa-2026",
+        "https://openai.com/index/meet-skydive",
+        "https://openai.com/index/is-insurance-the-answer",
+        "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
+        "https://openai.com/index/preserving-human-understanding",
+        "https://bair.berkeley.edu/blog/2026/12/14/bair-at-cdc-2026/",
+        "https://bair.berkeley.edu/blog/2026/12/14/rosetta-neuron-scaling/"
       ],
       "tools": [
         "https://github.com/elementalsouls/Claude-BugHunter",
@@ -1480,7 +1502,14 @@
         "https://forum.cursor.com/t/made-a-sticky-clipboard-history-extension-for-cursor/180623",
         "https://forum.cursor.com/t/mcp-server-for-drafting-release-posts-from-cursor-with-human-approval-before-publishing/180613",
         "https://forum.cursor.com/t/local-stdio-mcp-server-for-conflicting-quant-signals-mu-5-5-buy-vs-vix-29-91-crisis/180608",
-        "https://forum.cursor.com/t/muse-core-router-cloud-mcp-that-wakes-ten-core-skills-on-demand-0-9k-resident-vs-43-9k-loaded/180601"
+        "https://forum.cursor.com/t/muse-core-router-cloud-mcp-that-wakes-ten-core-skills-on-demand-0-9k-resident-vs-43-9k-loaded/180601",
+        "https://github.com/danieldaeschle/rusty-teams",
+        "https://github.com/anthropics/claude-plugins-official",
+        "https://data.charitysense.com/causes",
+        "https://github.com/koihq/koi",
+        "https://playdarkagents.com/",
+        "https://gradereform.org/?s=hn-show",
+        "https://github.com/momentmaker/ehlo"
       ],
       "releases": [
         "https://github.com/langchain-ai/langchain/releases/tag/langchain-qdrant%3D%3D1.2.0",
@@ -1542,7 +1571,12 @@
         "https://github.com/anthropics/claude-code/releases/tag/v2.1.345",
         "https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.6.0",
         "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.4",
-        "https://github.com/openai/codex/releases/tag/rust-v0.177.4"
+        "https://github.com/openai/codex/releases/tag/rust-v0.177.4",
+        "https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.7.0",
+        "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.5",
+        "https://github.com/ollama/ollama/releases/tag/v0.40.23-rc0",
+        "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
+        "https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.10"
       ],
       "events": [
         "https://gdg.community.dev/events/details/google-gdg-taipei-presents-flutter-meetup-40/",
@@ -1638,7 +1672,10 @@
         "https://huggingface.co/papers/2612.17181",
         "https://huggingface.co/papers/2612.05410",
         "https://huggingface.co/papers/2608.15436",
-        "https://huggingface.co/papers/2603.23509"
+        "https://huggingface.co/papers/2603.23509",
+        "https://huggingface.co/papers/2611.12304",
+        "https://huggingface.co/papers/2612.12697",
+        "https://huggingface.co/papers/2607.26056"
       ],
       "tutorials": [
         "https://community.openai.com/t/a-universal-model-that-isnt-allowed-to-be-universal/1419840",
@@ -1860,7 +1897,17 @@
         "https://community.openai.com/t/chat-reactions-in-chatgpt/1431116",
         "https://dev.to/recca0120/ai-written-tests-took-ci-from-9-minutes-to-never-finishing-three-weeks-rebuilt-from-git-history-lko",
         "https://dev.to/fxdgif/vibedesk-21-my-claude-code-sessions-are-lights-across-the-street-now-2dbl",
-        "https://community.openai.com/t/unusual-usage-with-codex-5-hour-weekly-limits/1431107"
+        "https://community.openai.com/t/unusual-usage-with-codex-5-hour-weekly-limits/1431107",
+        "https://dev.to/macswarm/hosted-mac-for-claude-code-a-setup-guide-for-ios-teams-2h75",
+        "https://community.openai.com/t/default-temporary-chat-and-have-save-chat-button/1431821",
+        "https://dev.to/graphify/how-to-give-codex-a-map-of-your-repo-over-mcp-1h8n",
+        "https://community.openai.com/t/urgent-pro-200-codex-unusable-for-6-days-capacity-and-authorization-errors-case-22480162/1431820",
+        "https://dev.to/gustavodsf/six-claude-code-habits-from-a-50-tip-video-and-the-limit-i-set-on-my-agents-4pje",
+        "https://community.openai.com/t/one-human-one-trusted-ai-a-proposal-for-cross-platform-ai-agent-collaboration/1431816",
+        "https://community.openai.com/t/project-synapse-a-human-controlled-neural-ai-assistance-concept/1431813",
+        "https://dev.to/aniqui/add-an-admin-panel-to-a-vibe-coded-app-with-claude-code-2026-2gb0",
+        "https://dev.to/nuclr/git-worktrees-for-parallel-ai-agents-with-claude-code-and-codex-3fen",
+        "https://dev.to/quickrouter/how-to-fix-requires-responses-for-tool-calls-this-account-only-supports-chat-completions-5h9e"
       ],
       "research": [
         "https://research.google/blog/supercharging-transformer-residual-connections/",
@@ -2008,7 +2055,15 @@
         "https://eugeneyan.com/speaking/neurips-2026",
         "https://www.lesswrong.com/posts/2SnqGyvJdbsEt87DD/a-somewhat-optimistic-outlook-on-ai",
         "https://www.lesswrong.com/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
-        "https://www.lesswrong.com/posts/T9eCXfFLJxgp7Q98a/reproducing-28-blacklight-pseudorandom-data-findings"
+        "https://www.lesswrong.com/posts/T9eCXfFLJxgp7Q98a/reproducing-28-blacklight-pseudorandom-data-findings",
+        "https://www.anthropic.com/research/economic-index-december-2026-report",
+        "https://www.anthropic.com/research/economic-index-data-release-december-2026",
+        "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
+        "https://www.lesswrong.com/posts/4rhgwcagJwQGnEhhq/elasticity-of-substitution-an-extremely-underrated-concept",
+        "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/",
+        "https://www.lesswrong.com/posts/3ookadcvsjDFvo5rb/basic-properties-of-distillation-seem-under-researched-in-ai",
+        "https://www.lesswrong.com/posts/wezFEHrvETKMPpzYP/adult-human-intelligence-amplification-research-agenda",
+        "https://www.noemamag.com/2027-is-our-last-chance-to-control-ai"
       ]
     }
   }
