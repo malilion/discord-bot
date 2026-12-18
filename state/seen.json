@@ -391,7 +391,8 @@
         "threads:18105148523548297",
         "threads:18052121513831717",
         "threads:18130638035480586",
-        "threads:17975758379995290"
+        "threads:17975758379995290",
+        "threads:17970262143248706"
       ],
       "backfilling": false
     },
@@ -443,7 +444,11 @@
         "rss:https://www.malilion.com/articles/2026-12-17/free-ai-courses-2026",
         "rss:https://www.malilion.com/articles/2026-12-17/deeplearning-ai-free-agent-courses",
         "rss:https://www.malilion.com/articles/2026-12-17/llm-ui-smells",
-        "rss:https://www.malilion.com/articles/2026-12-17/free-ai-badges-certificates"
+        "rss:https://www.malilion.com/articles/2026-12-17/free-ai-badges-certificates",
+        "rss:https://www.malilion.com/articles/2026-12-16/ai-certification-updates-2026-12",
+        "rss:https://www.malilion.com/articles/2026-12-16/free-ai-courses-2026",
+        "rss:https://www.malilion.com/articles/2026-12-16/free-ai-badges-certificates",
+        "rss:https://www.malilion.com/articles/2026-12-18/gemini-titanium"
       ],
       "backfilling": false
     },
@@ -517,12 +522,6 @@
     }
   },
   "replies": {
-    "threads:18179666128457521": {
-      "threadId": "1578312575534370910",
-      "publishedAt": "2026-12-04T07:20:08+0000",
-      "seen": [],
-      "done": true
-    },
     "threads:17887716981526348": {
       "threadId": "1578320143765995541",
       "publishedAt": "2026-12-04T07:54:12+0000",
@@ -870,6 +869,14 @@
         "18084827498401831",
         "18141798853657949",
         "18148233502721263"
+      ],
+      "done": true
+    },
+    "threads:17970262143248706": {
+      "threadId": "1583386020043431967",
+      "publishedAt": "2026-12-18T07:15:59+0000",
+      "seen": [
+        "17979397331942815"
       ],
       "done": true
     }
