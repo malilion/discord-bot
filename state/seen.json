@@ -449,7 +449,9 @@
         "rss:https://www.malilion.com/articles/2026-12-16/free-ai-courses-2026",
         "rss:https://www.malilion.com/articles/2026-12-16/free-ai-badges-certificates",
         "rss:https://www.malilion.com/articles/2026-12-18/gemini-titanium",
-        "rss:https://www.malilion.com/articles/2026-12-18/claude-code-best-practice-repo"
+        "rss:https://www.malilion.com/articles/2026-12-18/claude-code-best-practice-repo",
+        "rss:https://www.malilion.com/articles/2026-12-18/langchain-lcae-free-courses",
+        "rss:https://www.malilion.com/articles/2026-12-18/image-to-3d-colab-benchmark"
       ],
       "backfilling": false
     },
