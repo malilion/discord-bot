@@ -448,7 +448,8 @@
         "rss:https://www.malilion.com/articles/2026-12-16/ai-certification-updates-2026-12",
         "rss:https://www.malilion.com/articles/2026-12-16/free-ai-courses-2026",
         "rss:https://www.malilion.com/articles/2026-12-16/free-ai-badges-certificates",
-        "rss:https://www.malilion.com/articles/2026-12-18/gemini-titanium"
+        "rss:https://www.malilion.com/articles/2026-12-18/gemini-titanium",
+        "rss:https://www.malilion.com/articles/2026-12-18/claude-code-best-practice-repo"
       ],
       "backfilling": false
     },
@@ -522,14 +523,6 @@
     }
   },
   "replies": {
-    "threads:17887716981526348": {
-      "threadId": "1578320143765995541",
-      "publishedAt": "2026-12-04T07:54:12+0000",
-      "seen": [
-        "18108289346033340"
-      ],
-      "done": true
-    },
     "threads:18040804490853682": {
       "threadId": "1578576821820071988",
       "publishedAt": "2026-12-05T00:49:36+0000",
