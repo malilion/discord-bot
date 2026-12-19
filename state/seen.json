@@ -527,15 +527,6 @@
     }
   },
   "replies": {
-    "threads:18040804490853682": {
-      "threadId": "1578576821820071988",
-      "publishedAt": "2026-12-05T00:49:36+0000",
-      "seen": [
-        "18345617515263377",
-        "18032129276927002"
-      ],
-      "done": true
-    },
     "threads:17946258318101013": {
       "threadId": "1578697622607233095",
       "publishedAt": "2026-12-05T08:52:44+0000",
@@ -897,14 +888,14 @@
   "radar": {
     "lastDate": "2026-11-24",
     "posted": {
-      "news": "2026-12-18",
-      "official": "2026-12-18",
-      "tools": "2026-12-18",
-      "releases": "2026-12-18",
-      "events": "2026-12-18",
-      "papers": "2026-12-18",
-      "tutorials": "2026-12-18",
-      "research": "2026-12-18"
+      "news": "2026-12-19",
+      "official": "2026-12-19",
+      "tools": "2026-12-19",
+      "releases": "2026-12-19",
+      "events": "2026-12-19",
+      "papers": "2026-12-19",
+      "tutorials": "2026-12-19",
+      "research": "2026-12-19"
     },
     "seen": {
       "news": [
@@ -1257,7 +1248,21 @@
         "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
         "https://opencode.ai/changelog/v2.6.0",
         "https://www.pangram.com/blog/false-positive-bounty-update-2026",
-        "https://www.anthropic.com/conjectures"
+        "https://www.anthropic.com/conjectures",
+        "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9YZGdmckwwb2pjODJmeHdfWV8yNEYxa2dtZ0VIN1l3bHpGTmRycDVwU2hSb2hUeEFBc0VvMGVZRDBKeUVsaV9UWF9mNnRnT0dFQThvallRZnNua0FmR0RtVA?oc=5",
+        "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZ0l0ejBfa3ZGUUhJS201c0w1S2YzWDZsWmZZOUFCa2hoa203Q1ZsUDdBYWxrQmtDdldnT0NLTmJzWWs3ZnpYSWNBcjhVQ2tIQUpyQ3I1YTJ4Tjg3YjJYaWhMVGM1enk3YWtJbEM4aW4zOURiaERJdDlaTlNtM2Qtakk0UVFPUDVr?oc=5",
+        "https://www.engadget.com/2351172/fender-changes-its-online-stores-instructions-for-ai-shopping-assistants-after-accusations-of-prompt-injection/",
+        "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+        "https://news.google.com/rss/articles/CBMib0FVX3lxTE5TOGxCcnJiZldNSHczaE9faEhucEQyN00xNlV5TEdkczNTSzlyaHBpcWNWX1lESmVKM0wzVnVKQmV6VUd5RGdQUGVWQlZzbEF1M1ItbWF4cjlfRjZlSk9CMHFlMHRobU9oXzVET2JYSQ?oc=5",
+        "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcmdBdTctSFdZaUZZb2s4UThsRlpicnE3MVhKU1pYTGUzbFBwaWl6VEVXNjZnWkVRUEZwSThCT3RBTUZ2U21OV0RQRXNOMm13amR3SlZTNUJvTGthMFBrLUpBSXNvbEZUQjNLdThYQkR4MEdpVXZjNkxCVUdSX296REI4ZFVGLUROaDRfNWNpSnh1c3JFU2plMl9zOVBQbFpBU3IxN3BMNmZ6d2hGV0x1M3NXN2U?oc=5",
+        "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+        "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
+        "https://project-elyx.github.io/ATor/",
+        "https://dev.meta.ai/models/muse-glimmer",
+        "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+        "https://github.com/V3sr/chonk.cpp",
+        "https://www.cockroachlabs.com/blog/source-code-protection/",
+        "https://github.com/emberian/swarmholler"
       ],
       "official": [
         "https://huggingface.co/blog/allenai/robotrack",
@@ -1386,7 +1391,15 @@
         "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
         "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
         "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
-        "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/"
+        "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+        "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+        "https://openai.com/index/human-oversight-of-ai-research",
+        "https://openai.com/index/how-we-built-intelligent-ui",
+        "https://openai.com/index/introducing-gpt-live-1-2",
+        "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+        "https://openai.com/index/faster-inference-with-etched",
+        "https://openai.com/index/market-beyond-your-means",
+        "https://claude.com/resources/articles/seven-security-projects-defenders-start-now"
       ],
       "tools": [
         "https://github.com/elementalsouls/Claude-BugHunter",
@@ -1647,7 +1660,20 @@
         "https://remitlocal.com/",
         "https://shane98c.github.io/wiki-geoparquet/",
         "https://github.com/emirflux/ornitorank",
-        "https://dotplane.ai/app"
+        "https://dotplane.ai/app",
+        "https://github.com/Leonxlnx/cinetic",
+        "https://github.com/php/php-src",
+        "https://github.com/unitycatalog/unitycatalog",
+        "https://github.com/fastrepl/anarlog",
+        "https://github.com/Ray-lea/Argus",
+        "https://github.com/NVIDIA/physicsnemo",
+        "https://github.com/BerriAI/litellm",
+        "https://github.com/HKUDS/Vibe-Trading",
+        "https://github.com/rustyardorg/rustyard",
+        "https://github.com/moutasemalakkad/context-lift",
+        "https://go-foresee.com/blog/autoinsurancebench",
+        "https://telosplatforms.com/products/distribution-factory",
+        "https://github.com/RayenMlayeh/google-past-page-3"
       ],
       "releases": [
         "https://github.com/langchain-ai/langchain/releases/tag/langchain-qdrant%3D%3D1.2.0",
@@ -1726,7 +1752,13 @@
         "https://github.com/anthropics/claude-code/releases/tag/v2.1.352",
         "https://github.com/open-webui/open-webui/releases/tag/v0.14.1",
         "https://github.com/ollama/ollama/releases/tag/v0.40.23",
-        "https://github.com/anthropics/claude-code/releases/tag/v2.1.351"
+        "https://github.com/anthropics/claude-code/releases/tag/v2.1.351",
+        "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
+        "https://github.com/open-webui/open-webui/releases/tag/v0.14.3",
+        "https://github.com/langchain-ai/langchain/releases/tag/langchain-fireworks%3D%3D1.8.2",
+        "https://github.com/ollama/ollama/releases/tag/v0.40.24",
+        "https://github.com/open-webui/open-webui/releases/tag/v0.14.2",
+        "https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.11"
       ],
       "events": [
         "https://gdg.community.dev/events/details/google-gdg-taipei-presents-flutter-meetup-40/",
@@ -1832,7 +1864,12 @@
         "https://huggingface.co/papers/2610.11287",
         "https://huggingface.co/papers/2612.11568",
         "https://huggingface.co/papers/2612.26709",
-        "https://huggingface.co/papers/2612.26075"
+        "https://huggingface.co/papers/2612.26075",
+        "https://huggingface.co/papers/2612.27220",
+        "https://huggingface.co/papers/2607.23687",
+        "https://huggingface.co/papers/2612.29072",
+        "https://huggingface.co/papers/2612.29408",
+        "https://huggingface.co/papers/2612.29132"
       ],
       "tutorials": [
         "https://community.openai.com/t/a-universal-model-that-isnt-allowed-to-be-universal/1419840",
@@ -2084,7 +2121,17 @@
         "https://community.openai.com/t/macos-app-regression-intelligent-ui-buttons-missing-after-december-17-update/1437686",
         "https://dev.to/adamsebti/even-with-web-search-on-coding-agents-still-ship-2024-advice-6-recorded-claude-code-runs-4n7",
         "https://community.openai.com/t/feature-extension-voice-controlled-navigation-with-third-party-map-integration/1437677",
-        "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/"
+        "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/",
+        "https://community.openai.com/t/persistent-image-generation-failures-wasted-usage-allowances-and-ai-accountability/1440390",
+        "https://dev.to/nuclr/control-claude-code-from-your-phone-52o4",
+        "https://community.openai.com/t/chatgpt-dot-conserva-instrucciones-en-el-chat-pero-no-las-aplica-al-entregar/1440386",
+        "https://community.openai.com/t/transferring-memory-and-projects-to-gemini/1440383",
+        "https://dev.to/germey/gpt-63-astra-jules-shutting-down-and-why-your-coding-agent-setup-shouldnt-depend-on-one-vendor-22lb",
+        "https://community.openai.com/t/dear-openai-product-engineering-research-and-leadership-teams/1440366",
+        "https://community.openai.com/t/building-a-global-collective-knowledge-system-turning-humanitys-scattered-information-into-shared-intelligence/1440364",
+        "https://community.openai.com/t/instant-mode-is-consuming-quota-and-credits-despite-openai-s-stated-policy/1440356",
+        "https://community.openai.com/t/instant-has-usage-limits-after-only-1-prompt/1440355",
+        "https://community.openai.com/t/n-charm-a-dedicated-wearable-ai-device-hardware-software-and-business-model-proposal/1440346"
       ],
       "research": [
         "https://research.google/blog/supercharging-transformer-residual-connections/",
@@ -2257,7 +2304,18 @@
         "https://www.lesswrong.com/posts/hCgg7Zzwx2PHPNEax/why-i-like-input-controls-for-pacing-ai-development",
         "https://www.lesswrong.com/posts/AsoyBQdaTz6nFNFQN/advantage-hacking-group-relative-rl-may-reinforce-sabotage",
         "https://www.noemamag.com/the-end-of-empathy",
-        "https://latent.space/p/top-5-ai-dev-trends-2026/"
+        "https://latent.space/p/top-5-ai-dev-trends-2026/",
+        "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
+        "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
+        "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
+        "https://machinelearning.apple.com/research/scaling-laws-speech-models",
+        "https://www.anthropic.com/research/progress-on-flashprove",
+        "https://latent.space/p/databricks-unity-ontology/",
+        "https://latent.space/p/atlassian/",
+        "https://www.lesswrong.com/posts/79sqCfrPT9BDne4SC/plumbers-in-peril",
+        "https://latent.space/p/ainews-claude-conjectures/",
+        "https://www.lesswrong.com/posts/WqSGsBJs6KCbtbKYz/fixing-recreational-math-s-most-disappointing-formula",
+        "https://latent.space/p/langchain-agents/"
       ]
     }
   }
