@@ -232,7 +232,7 @@ test('YouTube：解析影片、Shorts、Discord 內文只預覽影片', () => {
   assert.equal(buildPayload(s, {}, { forumChannel: true }).thread_name, '🩳 一分鐘小技巧');
 });
 
-import { parseCodexResets } from '../src/sources/codex.js';
+import { parseCodexResets, parseCodexScheduled, parseCodexWatch } from '../src/sources/codex.js';
 
 test('Codex 重置：解析 API、一般／累積重置、tag 身分組、預設非論壇', () => {
   const items = parseCodexResets({ data: [
@@ -260,7 +260,68 @@ test('Codex 重置：解析 API、一般／累積重置、tag 身分組、預設
   assert.equal(q.thread_name, '🏦 Codex 累積重置（Banked reset）已上線｜2026-11-26');
 });
 
-import { parseAgyResets } from '../src/sources/agy.js';
+test('Codex 排程重置：讀 /status、時間換成台灣時間、過期不發', () => {
+  const status = { data: { scheduled_reset: {
+    id: '99', status: 'scheduled', reset_type: 'regular', announced_at: '2026-12-19T05:41:43.000Z',
+    scheduled_for: '2026-12-20T00:00:00.000Z', text: 'Reset landing tomorrow by 4pm PST.',
+    source: { type: 'x_post', author: 'thsottiaux', url: 'https://x.com/t/99' },
+  } } };
+  const before = new Date('2026-12-19T13:00:00Z');
+  const [it] = parseCodexScheduled(status, before);
+  assert.equal(it.id, 'codex:scheduled:99');
+  assert.equal(it.resetType, 'scheduled');
+  assert.equal(it.scheduledFor, '2026-12-20T00:00:00.000Z');
+
+  const p = buildPayload(it, { mentionRoleId: '42' }, { forumChannel: false });
+  assert.equal(p.embeds[0].title, '📅 Codex 重置已排程');
+  assert.equal(p.embeds[0].fields[0].name, '⏰ 預計重置時間');
+  assert.match(p.embeds[0].fields[0].value, /2026\/12\/20（日）08:00（台灣時間）/);
+  assert.match(p.embeds[0].fields[0].value, /<t:1797724800:R>/);
+  assert.equal(p.content, '<@&42>');
+
+  // 預計時間已過、沒有預告、或狀態不是 scheduled 都不發
+  assert.deepEqual(parseCodexScheduled(status, new Date('2026-12-20T00:00:01Z')), []);
+  assert.deepEqual(parseCodexScheduled({ data: { scheduled_reset: null } }), []);
+  assert.deepEqual(parseCodexScheduled({ data: { scheduled_reset: { ...status.data.scheduled_reset, status: 'landed' } } }, before), []);
+
+  // 沒給時間：照發，註明尚未確定
+  const [noTime] = parseCodexScheduled({ data: { scheduled_reset: { ...status.data.scheduled_reset, scheduled_for: null } } }, before);
+  assert.match(buildPayload(noTime).embeds[0].fields[0].value, /尚未給出確切時間/);
+});
+
+test('Codex Reset Watch：解析 active_watch、台灣時間、升級再發、過期不發', () => {
+  const watch = {
+    level: 'elevated', reset_chance_percent: 60, forecast_window: 'next 24 hours',
+    observed_at: '2026-12-19T05:00:00.000Z', expires_at: '2026-12-20T04:00:00.000Z', text: 'maybe soon',
+    source: { type: 'x_post', author: 'thsottiaux', url: 'https://x.com/thsottiaux/status/123' },
+  };
+  const now = new Date('2026-12-19T13:00:00Z');
+  const [a] = parseCodexWatch({ data: { active_watch: watch } }, now);
+  assert.equal(a.id, 'codex:watch:123:elevated');
+  assert.equal(a.chance, 60);
+
+  const p = buildPayload(a, {}, { forumChannel: false });
+  assert.equal(p.embeds[0].title, '👀 Codex Reset Watch：可能快要重置了');
+  const f = Object.fromEntries(p.embeds[0].fields.map((x) => [x.name, x.value]));
+  assert.equal(f['🎯 重置機率'], '60%');
+  assert.match(f['⏰ 可能重置時間'], /2026\/12\/20（日）12:00 前（台灣時間）/);
+  assert.match(f['⏰ 可能重置時間'], /官方說法：next 24 hours/);
+  assert.match(p.embeds[0].description, /不代表一定會重置/);
+
+  // 升到 strong：id 不同，會再發一次
+  const [b] = parseCodexWatch({ data: { active_watch: { ...watch, level: 'strong', reset_chance_percent: null } } }, now);
+  assert.equal(b.id, 'codex:watch:123:strong');
+  assert.equal(b.chance, undefined);
+  const q = buildPayload(b);
+  assert.equal(q.embeds[0].title, '👀 Codex Reset Watch：很可能即將重置');
+  assert.ok(!q.embeds[0].fields.some((x) => x.name === '🎯 重置機率'));
+
+  // 過期、沒有 watch 都不發
+  assert.deepEqual(parseCodexWatch({ data: { active_watch: watch } }, new Date('2026-12-20T04:00:01Z')), []);
+  assert.deepEqual(parseCodexWatch({ data: { active_watch: null } }), []);
+});
+
+import { parseAgyResets, parseAgyWatch } from '../src/sources/agy.js';
 
 test('Agy 重置：解析 RSS、已完成／排期已兌現、發到一般文字頻道', () => {
   const xml = `<rss><channel><title>x</title>
@@ -282,4 +343,38 @@ test('Agy 重置：解析 RSS、已完成／排期已兌現、發到一般文字
   assert.equal(p.thread_name, undefined);
 
   assert.match(buildPayload(b, {}, {}).embeds[0].title, /^📅 /);
+});
+
+test('Agy 重置預警：解析 agyresets.com active_watch、台灣時間、升級再發、過期不發', () => {
+  const watch = {
+    level: 'elevated', reason: 'model_launch', reset_chance_percent: null,
+    observed_at: '2026-12-18T17:44:19Z', expires_at: '2026-12-22T17:44:19Z', rule: 'r', track_record: 't',
+    track_record_counts: { since: '2026-05-01T00:00:00Z', watches: 8, with_reset: 7, median_hours_to_reset: 29.1, only_watch_at: null },
+    text: 'Gemini Helium is now available @everyone',
+    source: { type: 'x_post', author: '_mohansolo', url: 'https://x.com/_mohansolo/status/2133981701261189459' },
+  };
+  const now = new Date('2026-12-19T13:00:00Z');
+  const [a] = parseAgyWatch({ data: { active_watch: watch } }, now);
+  assert.equal(a.id, 'agy:watch:2133981701261189459:elevated');
+  assert.equal(a.source, 'agy');
+
+  const p = buildPayload(a, { mentionRoleId: '7' }, { forumChannel: false });
+  const e = p.embeds[0];
+  assert.equal(e.title, '👀 Antigravity 重置預警：可能快要重置了');
+  assert.equal(e.footer.text, '資料來源：agyresets.com');
+  assert.match(e.description, /\[AGY Resets\]\(https:\/\/agyresets\.com\/zh-TW\)/);
+  const f = Object.fromEntries(e.fields.map((x) => [x.name, x.value]));
+  assert.equal(f['💡 原因'], '新模型上線，但發布貼文沒有宣布重置');
+  assert.equal(f['📊 過去紀錄'], '自 2026 年 5 月以來，先前 8 次同類預警中有 7 次出現重置，從預警開始到重置的中位數約 29 小時');
+  assert.match(f['⏰ 預警結束時間'], /2026\/12\/23（三）01:44（台灣時間）/);
+  assert.deepEqual(p.allowed_mentions, { parse: [], roles: ['7'] });
+
+  const [b] = parseAgyWatch({ data: { active_watch: { ...watch, level: 'strong', track_record_counts: { watches: 0 } } } }, now);
+  assert.equal(b.id, 'agy:watch:2133981701261189459:strong');
+  const q = buildPayload(b);
+  assert.equal(q.embeds[0].title, '👀 Antigravity 重置預警：很可能即將重置');
+  assert.ok(!q.embeds[0].fields.some((x) => x.name === '📊 過去紀錄'));
+
+  assert.deepEqual(parseAgyWatch({ data: { active_watch: watch } }, new Date('2026-12-22T17:44:20Z')), []);
+  assert.deepEqual(parseAgyWatch({ data: { active_watch: null } }), []);
 });

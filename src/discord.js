@@ -73,21 +73,90 @@ function buildVideoPayload(item, discordCfg = {}) {
 const CODEX_TYPES = {
   regular: '🔄 Codex 額度已重置',
   banked: '🏦 Codex 累積重置（Banked reset）已上線',
+  scheduled: '📅 Codex 重置已排程',
+  watch: '👀 Codex Reset Watch：可能快要重置了',
 };
+
+const WATCH_LEVEL = { elevated: '🟡 有跡象（elevated）', strong: '🟠 跡象明確（strong）' };
+
+const discordTime = (iso, style) => `<t:${Math.floor(Date.parse(iso) / 1000)}:${style}>`;
+
+const TW_WEEKDAY = ['日', '一', '二', '三', '四', '五', '六'];
+
+/** ISO 時間 → 「2026/12/20（日）08:00」台灣時間（UTC+8，無夏令時間） */
+export function formatTaiwanTime(iso) {
+  const t = new Date(Date.parse(iso) + 8 * 3600 * 1000);
+  const p = (n) => String(n).padStart(2, '0');
+  return `${t.getUTCFullYear()}/${p(t.getUTCMonth() + 1)}/${p(t.getUTCDate())}（${TW_WEEKDAY[t.getUTCDay()]}）${p(t.getUTCHours())}:${p(t.getUTCMinutes())}`;
+}
 
 /**
  * Codex 額度重置通知：一則訊息一個 embed；可設定 mentionRoleId 讓指定身分組收到通知
  * 預設發到一般文字頻道，sources.codex.forumChannel: true 時改開論壇貼文
  */
 function buildCodexPayload(item, sourceCfg = {}, discordCfg = {}) {
-  const title = CODEX_TYPES[item.resetType] ?? `🔄 Codex 額度重置（${item.resetType}）`;
-  return buildResetPayload(item, title, 'codex-resets.com', sourceCfg, discordCfg);
+  let title = CODEX_TYPES[item.resetType] ?? `🔄 Codex 額度重置（${item.resetType}）`;
+  if (item.resetType === 'scheduled' && item.scheduledResetType === 'banked') title = '📅 Codex 累積重置（Banked reset）已排程';
+  if (item.resetType === 'watch' && item.watchLevel === 'strong') title = '👀 Codex Reset Watch：很可能即將重置';
+  const payload = buildResetPayload(item, title, 'codex-resets.com', sourceCfg, discordCfg);
+  if (item.resetType === 'scheduled') {
+    const when = item.scheduledFor
+      ? `**${formatTaiwanTime(item.scheduledFor)}（台灣時間）**\n${discordTime(item.scheduledFor, 'R')}`
+      : '官方尚未給出確切時間';
+    payload.embeds[0].fields = [{ name: '⏰ 預計重置時間', value: when }];
+  }
+  if (item.resetType === 'watch') {
+    const fields = [{ name: '📶 訊號強度', value: WATCH_LEVEL[item.watchLevel] ?? item.watchLevel, inline: true }];
+    if (item.chance !== undefined) fields.push({ name: '🎯 重置機率', value: `${item.chance}%`, inline: true });
+    const by = item.expiresAt
+      ? `**${formatTaiwanTime(item.expiresAt)} 前（台灣時間）**\n${discordTime(item.expiresAt, 'R')}`
+      : '尚未確定';
+    fields.push({ name: '⏰ 可能重置時間', value: item.forecastWindow ? `${by}\n官方說法：${truncate(item.forecastWindow, 200)}` : by });
+    payload.embeds[0].fields = fields;
+    payload.embeds[0].description = [payload.embeds[0].description, '_這只是官方暗示，不代表一定會重置；真的重置時會再通知。_'].filter(Boolean).join('\n\n');
+  }
+  return payload;
 }
 
-/** Agy（Antigravity）額度重置通知，標題沿用 agyreset.com 的事件標題 */
+const AGY_WATCH_REASON = {
+  model_launch: '新模型上線，但發布貼文沒有宣布重置',
+  load: '服務負載過高',
+  incident: '服務出現事故',
+  promise: '官方暗示會重置',
+};
+
+/** Agy（Antigravity）額度重置通知，標題沿用 agyreset.com 的事件標題；預警來自 agyresets.com */
 function buildAgyPayload(item, sourceCfg = {}, discordCfg = {}) {
+  if (item.resetType === 'watch') return buildAgyWatchPayload(item, sourceCfg, discordCfg);
   const icon = item.resetType === 'reset_scheduled' ? '📅' : '🔄';
   return buildResetPayload(item, `${icon} ${item.title || 'Antigravity 額度重置'}`, 'agyreset.com', sourceCfg, discordCfg);
+}
+
+function buildAgyWatchPayload(item, sourceCfg, discordCfg) {
+  const title = item.watchLevel === 'strong' ? '👀 Antigravity 重置預警：很可能即將重置' : '👀 Antigravity 重置預警：可能快要重置了';
+  const payload = buildResetPayload(item, title, 'agyresets.com', sourceCfg, discordCfg);
+  const embed = payload.embeds[0];
+  const fields = [{ name: '📶 訊號強度', value: WATCH_LEVEL[item.watchLevel] ?? item.watchLevel, inline: true }];
+  if (item.watchReason) fields.push({ name: '💡 原因', value: AGY_WATCH_REASON[item.watchReason] ?? item.watchReason, inline: true });
+  const tr = item.trackRecord;
+  if (tr) {
+    const t = tr.since ? new Date(Date.parse(tr.since) + 8 * 3600 * 1000) : null;
+    const since = t && !Number.isNaN(t.getTime()) ? `自 ${t.getUTCFullYear()} 年 ${t.getUTCMonth() + 1} 月以來，` : '';
+    const median = tr.medianHours != null ? `，從預警開始到重置的中位數約 ${Math.round(tr.medianHours)} 小時` : '';
+    fields.push({ name: '📊 過去紀錄', value: `${since}先前 ${tr.watches} 次同類預警中有 ${tr.withReset} 次出現重置${median}` });
+  }
+  fields.push({
+    name: '⏰ 預警結束時間',
+    value: item.expiresAt
+      ? `**${formatTaiwanTime(item.expiresAt)}（台灣時間）**\n${discordTime(item.expiresAt, 'R')}，或發生重置時提前結束`
+      : '尚未確定',
+  });
+  embed.fields = fields;
+  embed.description = [
+    embed.description,
+    '_這個訊號只是根據經驗做的判斷，不提供機率；真的重置時會再通知。_\n資料來源：[AGY Resets](https://agyresets.com/zh-TW)',
+  ].filter(Boolean).join('\n\n');
+  return payload;
 }
 
 function buildResetPayload(item, title, site, sourceCfg, discordCfg) {

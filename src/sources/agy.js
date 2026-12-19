@@ -1,4 +1,4 @@
-import { decodeEntities, stripHtml } from '../util.js';
+import { decodeEntities, stripHtml, fetchJson } from '../util.js';
 
 /**
  * Agy（Antigravity／反重力）額度重置通知：agyreset.com 的公開 RSS（不需要 key、不吃 API 限流額度）
@@ -11,7 +11,49 @@ export async function fetchAgyResets(cfg = {}) {
     headers: { 'User-Agent': 'discord-resource-sync/1.0' },
   });
   if (!res.ok) throw new Error(`agyreset RSS 回傳 HTTP ${res.status}`);
-  return parseAgyResets(await res.text());
+  const items = parseAgyResets(await res.text());
+  if (cfg.watch === false) return items;
+  // 重置預警只有另一個網站 agyresets.com（多一個 s）有；已完成／排程重置仍以 agyreset.com 為準，避免重複
+  const watchBase = (cfg.watchApiBase || 'https://agyresets.com').replace(/\/+$/, '');
+  try {
+    items.push(...parseAgyWatch(await fetchJson(`${watchBase}/api/v1/status`)));
+  } catch (err) {
+    console.warn(`! agy: 讀取 agyresets.com 重置預警失敗（${err.message}）`);
+  }
+  return items;
+}
+
+/**
+ * agyresets.com 的重置預警（active_watch）：依經驗規則判斷「可能快重置了」，不提供機率
+ * { level: elevated|strong, reason: model_launch|load|incident|promise, observed_at, expires_at,
+ *   track_record_counts: { since, watches, with_reset, median_hours_to_reset }, text, source }
+ * 沒有 id：用來源貼文 id 加等級當 id，升到 strong 會再發一次；已結束的不發
+ */
+export function parseAgyWatch(json, now = new Date()) {
+  const w = json?.data?.active_watch;
+  const observed = new Date(w?.observed_at);
+  if (!w || Number.isNaN(observed.getTime())) return [];
+  const exp = new Date(w.expires_at);
+  const expiresAt = Number.isNaN(exp.getTime()) ? undefined : exp.toISOString();
+  if (expiresAt && exp.getTime() <= now.getTime()) return [];
+  const level = w.level === 'strong' ? 'strong' : 'elevated';
+  const key = w.source?.url?.match(/status\/(\d+)/)?.[1] || observed.toISOString();
+  const tr = w.track_record_counts;
+  return [{
+    id: `agy:watch:${key}:${level}`,
+    source: 'agy',
+    resetType: 'watch',
+    watchLevel: level,
+    watchReason: w.reason,
+    trackRecord: Number.isInteger(tr?.watches) && tr.watches > 0
+      ? { since: tr.since, watches: tr.watches, withReset: tr.with_reset, medianHours: tr.median_hours_to_reset ?? undefined }
+      : undefined,
+    expiresAt,
+    text: (w.text || '').trim(),
+    url: w.source?.url || 'https://agyresets.com/zh-TW',
+    author: w.source?.author ? `@${w.source.author}` : undefined,
+    publishedAt: observed.toISOString(),
+  }];
 }
 
 function tag(xml, name) {
