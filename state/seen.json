@@ -396,7 +396,8 @@
         "threads:17881182102582273",
         "threads:18121668430818894",
         "threads:18041841425894534",
-        "threads:18079086446487168"
+        "threads:18079086446487168",
+        "threads:18103614914460833"
       ],
       "backfilling": false
     },
@@ -455,7 +456,8 @@
         "rss:https://www.malilion.com/articles/2026-12-18/gemini-titanium",
         "rss:https://www.malilion.com/articles/2026-12-18/claude-code-best-practice-repo",
         "rss:https://www.malilion.com/articles/2026-12-18/langchain-lcae-free-courses",
-        "rss:https://www.malilion.com/articles/2026-12-18/image-to-3d-colab-benchmark"
+        "rss:https://www.malilion.com/articles/2026-12-18/image-to-3d-colab-benchmark",
+        "rss:https://www.malilion.com/articles/2026-12-19/neo4j-genai-certification"
       ],
       "backfilling": false
     },
@@ -881,6 +883,14 @@
         "18123603832769510",
         "18173407828472560",
         "18348387331276347"
+      ],
+      "done": true
+    },
+    "threads:18103614914460833": {
+      "threadId": "1583831495905247356",
+      "publishedAt": "2026-12-19T12:59:03+0000",
+      "seen": [
+        "17961400491287405"
       ],
       "done": true
     }
