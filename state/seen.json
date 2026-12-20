@@ -898,14 +898,14 @@
   "radar": {
     "lastDate": "2026-11-24",
     "posted": {
-      "news": "2026-12-19",
-      "official": "2026-12-19",
-      "tools": "2026-12-19",
-      "releases": "2026-12-19",
-      "events": "2026-12-19",
-      "papers": "2026-12-19",
-      "tutorials": "2026-12-19",
-      "research": "2026-12-19"
+      "news": "2026-12-20",
+      "official": "2026-12-20",
+      "tools": "2026-12-20",
+      "releases": "2026-12-20",
+      "events": "2026-12-20",
+      "papers": "2026-12-20",
+      "tutorials": "2026-12-20",
+      "research": "2026-12-20"
     },
     "seen": {
       "news": [
@@ -1272,7 +1272,21 @@
         "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
         "https://github.com/V3sr/chonk.cpp",
         "https://www.cockroachlabs.com/blog/source-code-protection/",
-        "https://github.com/emberian/swarmholler"
+        "https://github.com/emberian/swarmholler",
+        "https://news.google.com/rss/articles/CBMijAFBVV95cUxPektGV2FPYlZhdk9vZmZnaFQyQUo0OVBYVDdEMnpnT1dua29WTm1HZWI0UFMycElNLTBRR25FMVdhMjNhcFhfeF9lVkR1ckp6VWpEaEZnT09RNHktLTdGOENEUzJWQU9VcWQ0X0ZRbFZKVzlwUVhnNkFuZDlqanhiY3I3VUZjVGlwV1hBRQ?oc=5",
+        "https://news.google.com/rss/articles/CBMihgFBVV95cUxQSEZMV0k4amN4b1VvZklyR1ZoQk5uZkRHZUM4ZEQyN2otRDZqVTR0UC1nWUJyaXBSVzRDZFlvOWMwc2ZJSi14T0lidmp2bEZ0ZEcyYWVzYkllX3VSQk5GdTRRQ0hCdzY2LVUtMkdYNzlTbHN6bkxoNnRoZkZ3Z0FPNUN3UzJaZw?oc=5",
+        "https://news.google.com/rss/articles/CBMid0FVX3lxTE9fMzF2SWU4U2xmMkl6TzZzNklVQXVhTU53ZlkyZ3lCai1aVVBETE9OalVFbXc5Y3dJQmp4cE96ZmVOUVZHY2hfSWREZWZkY3o2MmlnSF9zX09fMHh5N1dKSExmZ1UtYlh6SXY4VjBWRXZlNkpjd3Vz?oc=5",
+        "https://www.engadget.com/2345312/how-ai-solved-200-year-old-art-mystery/",
+        "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+        "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+        "https://www.engadget.com/2351398/google-released-gemini-decision-2-whats-new-better/",
+        "https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs/",
+        "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+        "https://news.ycombinator.com/item?id=50968353",
+        "https://quin.fyi/posts/what-code-looks-like.html",
+        "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
+        "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
+        "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm"
       ],
       "official": [
         "https://huggingface.co/blog/allenai/robotrack",
@@ -1409,7 +1423,11 @@
         "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
         "https://openai.com/index/faster-inference-with-etched",
         "https://openai.com/index/market-beyond-your-means",
-        "https://claude.com/resources/articles/seven-security-projects-defenders-start-now"
+        "https://claude.com/resources/articles/seven-security-projects-defenders-start-now",
+        "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdjg2N3RUSFJhMjVkeFBhZW5zY282UW5XMmUzS2pHa0ltUVVFeGhvc2ZwTlNwNzJLZmlIREstbTRxaW80WUNqaDJLZ3g1OVBIT3NycUtZRjlkaTFhakotY3dwOUtoVWtFMHJFaktKRUhHQmktN1lKU3lTTEF2MVdKVnBFczJQX0xvVUoxSktqdF9ySzFfZTJXUnpIWnlSd0lKQWdoV1FaZ055RFU?oc=5",
+        "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/",
+        "https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/",
+        "https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/"
       ],
       "tools": [
         "https://github.com/elementalsouls/Claude-BugHunter",
@@ -1683,7 +1701,20 @@
         "https://github.com/moutasemalakkad/context-lift",
         "https://go-foresee.com/blog/autoinsurancebench",
         "https://telosplatforms.com/products/distribution-factory",
-        "https://github.com/RayenMlayeh/google-past-page-3"
+        "https://github.com/RayenMlayeh/google-past-page-3",
+        "https://github.com/google/GNM",
+        "https://github.com/sickn33/agentic-awesome-skills",
+        "https://github.com/HiveForensics-AI/knolo-core",
+        "https://github.com/antirez/ds4",
+        "https://github.com/0x4m4/hexstrike-ai",
+        "https://github.com/FlashML-org/FreeToken",
+        "https://github.com/openbq-org/OpenBB",
+        "https://github.com/Anil-matcha/open-skydive",
+        "https://github.com/aLexzzz430/lsbmt-miner",
+        "https://github.com/kingofalldevs/Google-Drive-Semantic",
+        "https://github.com/odtboun/app-harness",
+        "https://douwe.com/projects/llm_mapping",
+        "https://github.com/GavinRay97/cargo-antt"
       ],
       "releases": [
         "https://github.com/langchain-ai/langchain/releases/tag/langchain-qdrant%3D%3D1.2.0",
@@ -1768,7 +1799,9 @@
         "https://github.com/langchain-ai/langchain/releases/tag/langchain-fireworks%3D%3D1.8.2",
         "https://github.com/ollama/ollama/releases/tag/v0.40.24",
         "https://github.com/open-webui/open-webui/releases/tag/v0.14.2",
-        "https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.11"
+        "https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.11",
+        "https://github.com/ollama/ollama/releases/tag/v0.40.25",
+        "https://github.com/ollama/ollama/releases/tag/v0.40.25-rc0"
       ],
       "events": [
         "https://gdg.community.dev/events/details/google-gdg-taipei-presents-flutter-meetup-40/",
@@ -1879,7 +1912,8 @@
         "https://huggingface.co/papers/2607.23687",
         "https://huggingface.co/papers/2612.29072",
         "https://huggingface.co/papers/2612.29408",
-        "https://huggingface.co/papers/2612.29132"
+        "https://huggingface.co/papers/2612.29132",
+        "https://huggingface.co/papers/2612.22573"
       ],
       "tutorials": [
         "https://community.openai.com/t/a-universal-model-that-isnt-allowed-to-be-universal/1419840",
@@ -2141,7 +2175,17 @@
         "https://community.openai.com/t/building-a-global-collective-knowledge-system-turning-humanitys-scattered-information-into-shared-intelligence/1440364",
         "https://community.openai.com/t/instant-mode-is-consuming-quota-and-credits-despite-openai-s-stated-policy/1440356",
         "https://community.openai.com/t/instant-has-usage-limits-after-only-1-prompt/1440355",
-        "https://community.openai.com/t/n-charm-a-dedicated-wearable-ai-device-hardware-software-and-business-model-proposal/1440346"
+        "https://community.openai.com/t/n-charm-a-dedicated-wearable-ai-device-hardware-software-and-business-model-proposal/1440346",
+        "https://community.openai.com/t/feature-request-chatgpt-messenger-cross-account-private-messaging/1442494",
+        "https://community.openai.com/t/blocking-existing-chats-after-usage-limit-makes-chatgpt-plus-no-longer-worth-paying-for/1442492",
+        "https://community.openai.com/t/emergency-emotional-support-mode-preventing-chatgpt-from-ending-conversations-during-critical-mental-health-situations/1442490",
+        "https://community.openai.com/t/resetting-usage-limits-is-not-a-solution/1442468",
+        "https://simonwillison.net/2026/Dec/19/datasette-io/",
+        "https://dev.to/llmfork/what-happens-when-an-ai-agent-key-dies-at-005-live-402-proof-in-place-extend-16p4",
+        "https://dev.to/sungwoo_lee_e0f26be4a29fd/claudemd-vs-memory-vs-rules-3-places-claude-code-skips-d41",
+        "https://community.openai.com/t/feature-suggestion-idea-for-discussions/1442343",
+        "https://community.openai.com/t/dessymind-ai-driven-innovation-development-system/1442341",
+        "https://community.openai.com/t/openai-what-message-does-the-skydive-launch-send-to-your-paying-customers/1442340"
       ],
       "research": [
         "https://research.google/blog/supercharging-transformer-residual-connections/",
@@ -2325,7 +2369,13 @@
         "https://www.lesswrong.com/posts/79sqCfrPT9BDne4SC/plumbers-in-peril",
         "https://latent.space/p/ainews-claude-conjectures/",
         "https://www.lesswrong.com/posts/WqSGsBJs6KCbtbKYz/fixing-recreational-math-s-most-disappointing-formula",
-        "https://latent.space/p/langchain-agents/"
+        "https://latent.space/p/langchain-agents/",
+        "https://www.lesswrong.com/posts/EzZCxpbJdTWobnwzd/fear-and-hate-impair-truth-seeking-in-ai-discourse",
+        "https://www.lesswrong.com/posts/mSw9yjbExw2LeJiCn/don-t-starve-yourself-to-stop-ai",
+        "https://www.lesswrong.com/posts/Aod6dBzumotLZGqaf/to-fool-a-judge-fool-yourself-cot-and-white-box-monitors-can",
+        "https://latent.space/p/ainews-gpt-live-1-2/",
+        "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+        "https://www.lesswrong.com/posts/CGBJmXgwWpiDqNvGB/control-evals-are-pretty-cursed"
       ]
     }
   }
