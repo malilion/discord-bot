@@ -905,14 +905,14 @@
   "radar": {
     "lastDate": "2026-11-24",
     "posted": {
-      "news": "2026-12-20",
-      "official": "2026-12-20",
-      "tools": "2026-12-20",
-      "releases": "2026-12-20",
-      "events": "2026-12-20",
-      "papers": "2026-12-20",
-      "tutorials": "2026-12-20",
-      "research": "2026-12-20"
+      "news": "2026-12-21",
+      "official": "2026-12-21",
+      "tools": "2026-12-21",
+      "releases": "2026-12-21",
+      "events": "2026-12-21",
+      "papers": "2026-12-21",
+      "tutorials": "2026-12-21",
+      "research": "2026-12-21"
     },
     "seen": {
       "news": [
@@ -1293,7 +1293,21 @@
         "https://quin.fyi/posts/what-code-looks-like.html",
         "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
         "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
-        "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm"
+        "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm",
+        "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeU9Ba1RpU2lIZ2JzTEJ4S2d4VE1hNDJUTFdZS0dIR0tmYW11dzJjbVQwb3VjaEdHQzVVT3Y1UTBXU01HN2FkS3N0SUp4ald6czcwVUlHekJ5cC1CSHVHYUNlUXFzbGZmeEJFZng3cXFfS3A2eGdsUWVnZDV3OE0xREkzSDd0Zmc1dzhYbVdsOFRCQTFkZDQyV2QxQjgxVHYxalBuMjY2SDlkc0RWUmhTYVZRZ3R0QQ?oc=5",
+        "https://news.google.com/rss/articles/CBMidkFVX3lxTE1iMnBlbzNUc3FjQmg4MUp5VUtVM1FNT2ZpUG9hcW02NlI1SGNWZ3QycXZyRG1lQWRfRXQtS01tc3JhaHh6RE1TdU9lM3FRbzJVUTZCRy15cWg1RmFOYmpVM05KbjlqaklsOU5vek1ROGJTYWVOYlE?oc=5",
+        "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQREpMTThBYkVZWVdncjVfNlJyQzFab3Y2LV9GUDQxbHBBQXpmTG9MMHhCNnhiTlAyMUFkM3M4V2xNMHRPbGs0cGhISkJ1ZWVLMEpXN0dudEozcDFWdXBVQVlsRmZaalp1cXhHN1gxTXdmd3hlQXNCUlZsSFNoM3NrOXFZR1FtSl9KQ3RLeWk2ME1WZHBsOUF5b3JsQ0RPSGRRaDkySFFPbjlLQml5SUVCZXUwX0pNUHNDVndMTHllWHNpVC1QNGdhQWRtdUdXN1U4MkE?oc=5",
+        "https://www.engadget.com/2345278/why-ios-27-hides-invisible-watermark-ai-photos/",
+        "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+        "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+        "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+        "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+        "https://paul.koeck.dev/writeups/gemini-chat-titles",
+        "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+        "https://news.ycombinator.com/item?id=50977627",
+        "https://www.core77.com/posts/145995/The-Load-Choker-An-Australian-Invention-That-Makes-Tie-Down-Faster-and-Safer",
+        "https://github.com/wojfil/iskierka",
+        "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug"
       ],
       "official": [
         "https://huggingface.co/blog/allenai/robotrack",
@@ -1721,7 +1735,18 @@
         "https://github.com/kingofalldevs/Google-Drive-Semantic",
         "https://github.com/odtboun/app-harness",
         "https://douwe.com/projects/llm_mapping",
-        "https://github.com/GavinRay97/cargo-antt"
+        "https://github.com/GavinRay97/cargo-antt",
+        "https://github.com/1jehuang/jcode",
+        "https://github.com/SnailSploit/Claude-Red",
+        "https://github.com/kalil0321/reverse-api-engineer",
+        "https://github.com/livekit/agents",
+        "https://github.com/pytest-dev/pytest",
+        "https://github.com/mistralai/mistral-vibe",
+        "https://github.com/simoneamico-ux-dev/allowance",
+        "https://github.com/jpoehnelt/isitsafeguarded",
+        "https://github.com/abdulbadii/elkirtasse-Qt6",
+        "https://github.com/tchekov/bonsai-mac",
+        "https://github.com/anthropics/rattle/issues/1445"
       ],
       "releases": [
         "https://github.com/langchain-ai/langchain/releases/tag/langchain-qdrant%3D%3D1.2.0",
@@ -1813,7 +1838,8 @@
       "events": [
         "https://gdg.community.dev/events/details/google-gdg-taipei-presents-flutter-meetup-40/",
         "https://gdg.community.dev/events/details/google-gdg-taipei-presents-devfest-taipei-2026/",
-        "https://gdg.community.dev/events/details/google-gdg-taipei-presents-gdg-2026-12-yue-hui-mobile-app-security-under-the-hoodappzi-an-gong-fang-mian-mian-guan/"
+        "https://gdg.community.dev/events/details/google-gdg-taipei-presents-gdg-2026-12-yue-hui-mobile-app-security-under-the-hoodappzi-an-gong-fang-mian-mian-guan/",
+        "https://gdg.community.dev/events/details/google-gdg-taipei-presents-flutter-meetup-41/"
       ],
       "papers": [
         "https://huggingface.co/papers/2604.05018",
@@ -2192,7 +2218,17 @@
         "https://dev.to/sungwoo_lee_e0f26be4a29fd/claudemd-vs-memory-vs-rules-3-places-claude-code-skips-d41",
         "https://community.openai.com/t/feature-suggestion-idea-for-discussions/1442343",
         "https://community.openai.com/t/dessymind-ai-driven-innovation-development-system/1442341",
-        "https://community.openai.com/t/openai-what-message-does-the-skydive-launch-send-to-your-paying-customers/1442340"
+        "https://community.openai.com/t/openai-what-message-does-the-skydive-launch-send-to-your-paying-customers/1442340",
+        "https://community.openai.com/t/chatgpt-ios-ux-feedback-request/1443952",
+        "https://community.openai.com/t/feature-proposal-on-feedback-to-developers-from-the-model/1443950",
+        "https://community.openai.com/t/using-ai-as-a-bridge-to-human-support-suggestions-for-strengthening-mental-health-safety-in-chatgpt/1443947",
+        "https://community.openai.com/t/ask-chatgpt-acts-inline-but-isnt/1443946",
+        "https://community.openai.com/t/better-signposting-for-real-world-support/1443944",
+        "https://community.openai.com/t/understanding-should-be-bidirectional-a-missing-dimension-in-long-term-human-ai-interaction/1443942",
+        "https://community.openai.com/t/continued-loss-of-editing-and-regeneration-functionality-bug-or-product-direction/1443938",
+        "https://dev.to/armin_amrollahian_bee5b38/i-tested-my-ai-tutor-with-fake-students-and-an-ai-judge-heres-what-broke-26ec",
+        "https://community.openai.com/t/feature-request-built-in-print-and-download-pdf-buttons/1443935",
+        "https://dev.to/acedatacloud123_b5a181490/your-dev-server-just-became-an-ai-credential-target-heres-how-to-lock-down-codex-and-claude-code-26l3"
       ],
       "research": [
         "https://research.google/blog/supercharging-transformer-residual-connections/",
@@ -2382,7 +2418,10 @@
         "https://www.lesswrong.com/posts/Aod6dBzumotLZGqaf/to-fool-a-judge-fool-yourself-cot-and-white-box-monitors-can",
         "https://latent.space/p/ainews-gpt-live-1-2/",
         "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
-        "https://www.lesswrong.com/posts/CGBJmXgwWpiDqNvGB/control-evals-are-pretty-cursed"
+        "https://www.lesswrong.com/posts/CGBJmXgwWpiDqNvGB/control-evals-are-pretty-cursed",
+        "https://www.lesswrong.com/posts/kMyLMyLrKZCWPwcAf/introduction-to-microclimate",
+        "https://www.lesswrong.com/posts/vhtTJ6XqwqzaKsFEj/towards-scalable-weight-sparse-models",
+        "https://www.lesswrong.com/posts/7QCxReTkKiZNRs4xr/collaboration-in-ai-safety-research-ought-to-be-a-solved"
       ]
     }
   }
