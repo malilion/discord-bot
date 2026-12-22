@@ -899,14 +899,14 @@
   "radar": {
     "lastDate": "2026-11-24",
     "posted": {
-      "news": "2026-12-21",
-      "official": "2026-12-21",
-      "tools": "2026-12-21",
-      "releases": "2026-12-21",
-      "events": "2026-12-21",
-      "papers": "2026-12-21",
-      "tutorials": "2026-12-21",
-      "research": "2026-12-21"
+      "news": "2026-12-22",
+      "official": "2026-12-22",
+      "tools": "2026-12-22",
+      "releases": "2026-12-22",
+      "events": "2026-12-22",
+      "papers": "2026-12-22",
+      "tutorials": "2026-12-22",
+      "research": "2026-12-22"
     },
     "seen": {
       "news": [
@@ -1301,7 +1301,21 @@
         "https://news.ycombinator.com/item?id=50977627",
         "https://www.core77.com/posts/145995/The-Load-Choker-An-Australian-Invention-That-Makes-Tie-Down-Faster-and-Safer",
         "https://github.com/wojfil/iskierka",
-        "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug"
+        "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
+        "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNnZmeEpDQ0RhaGhPU25hTXZQYWxTajhRTEdOM3RwX0RldVBBakdvMGlGS0ZkM0ZCZGdIbURMd2VDaWc0eXJuNDlnNHhuZXo2U1BsUmV5OXBzVDkzNEJfcnZrcTZDanA0Y0lhcTRoQndOQ0h1bmRwbDhZVFNGU3hxdTE0SnJrS0NlMkJfVGg1WjhnMURNYnFvVV9BaUVSZDQtb2RjZkdxMDJNaHdhVzN0bjctcXcxQnRHbFFJY1ljVk9GLTZt?oc=5",
+        "https://news.google.com/rss/articles/CBMingFBVV95cUxOMGFxQW1EZEdYZXoxZzhlTHFBUDFZcmZaaXAyU1JERjc4UE1zTG9CVFNDQ0hXcHZvYWtHVzY5SEpYdk1QWWk1ZXpfWms2cUhWVkk3QVJEVEhzTWhkODBNVnhuRlM2aEZIck5rMmxEaGt3M2k0ZVFPUXZfQlpFOTZoWVFXWlZ3TW9FVEtacmo0TGEyUWZNX2tpTEdDMjNSUQ?oc=5",
+        "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+        "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
+        "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQdEpfMTh5VHptN0JSd2FfaHJDRl9rWGNlakI5NnJrNEZZMFFIZTVqdkVOb3o2OWo2SXhFUDVoWl9UUTJnR0NPZXktcHYyY0NoSlpTVzg2WHI5aEQ2Q1pxMW5JaUZpa0h4ajJINUU1NTFIYk5zbEdPRUZacmZpZEthaVdFS191OHRxNFdETkJrb2hYTmh0dk9WTFNIVGRUY1hJaVhPanRTM1gzdEZmSEpWTFBUcUtWUzBRZnhCMF9aa0o0NHZoY1pVTFFIajJUNFMzMUZZQ1pLYlh4V2YwM29V?oc=5",
+        "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html",
+        "https://www.cnbc.com/2026/12/21/microsoft-nadella-ai-cyberattack-defense-costs.html",
+        "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+        "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+        "https://www.jonat.li/writing/share-your-traces",
+        "https://commontraces.org/",
+        "https://pi.dev/roam",
+        "https://www.cgd.pt/",
+        "https://www.spacex.com/launches/starship-flight-16"
       ],
       "official": [
         "https://huggingface.co/blog/allenai/robotrack",
@@ -1442,7 +1456,15 @@
         "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdjg2N3RUSFJhMjVkeFBhZW5zY282UW5XMmUzS2pHa0ltUVVFeGhvc2ZwTlNwNzJLZmlIREstbTRxaW80WUNqaDJLZ3g1OVBIT3NycUtZRjlkaTFhakotY3dwOUtoVWtFMHJFaktKRUhHQmktN1lKU3lTTEF2MVdKVnBFczJQX0xvVUoxSktqdF9ySzFfZTJXUnpIWnlSd0lKQWdoV1FaZ055RFU?oc=5",
         "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/",
         "https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/",
-        "https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/"
+        "https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/",
+        "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
+        "https://bair.berkeley.edu/blog/2026/12/21/population-serving/",
+        "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+        "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+        "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+        "https://openai.com/index/voyager",
+        "https://openai.com/index/gpt-ada-physics",
+        "https://openai.com/index/next-generation-game-development"
       ],
       "tools": [
         "https://github.com/elementalsouls/Claude-BugHunter",
@@ -1740,7 +1762,20 @@
         "https://github.com/jpoehnelt/isitsafeguarded",
         "https://github.com/abdulbadii/elkirtasse-Qt6",
         "https://github.com/tchekov/bonsai-mac",
-        "https://github.com/anthropics/rattle/issues/1445"
+        "https://github.com/anthropics/rattle/issues/1445",
+        "https://github.com/openhackai/OpenHack",
+        "https://github.com/NVIDIA/garak",
+        "https://github.com/scenario-labs/skills",
+        "https://github.com/affaan-m/ECC",
+        "https://github.com/deepseek-ai/3FS",
+        "https://github.com/ZhuLinsen/daily_stock_analysis",
+        "https://github.com/lcy362/agnes-video-generator",
+        "https://github.com/wilsonfreitas/awesome-quant",
+        "https://github.com/anton-kirilchuk/shoji",
+        "https://github.com/n1ckoates/agent-minecraft",
+        "https://the2050capsule.com/map",
+        "https://github.com/reshaped/kodachi",
+        "https://nftech.github.io/Atelier-primordial/joueur/"
       ],
       "releases": [
         "https://github.com/langchain-ai/langchain/releases/tag/langchain-qdrant%3D%3D1.2.0",
@@ -1827,7 +1862,13 @@
         "https://github.com/open-webui/open-webui/releases/tag/v0.14.2",
         "https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.11",
         "https://github.com/ollama/ollama/releases/tag/v0.40.25",
-        "https://github.com/ollama/ollama/releases/tag/v0.40.25-rc0"
+        "https://github.com/ollama/ollama/releases/tag/v0.40.25-rc0",
+        "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
+        "https://github.com/langchain-ai/langchain/releases/tag/langchain-openrouter%3D%3D0.3.1",
+        "https://github.com/langchain-ai/langchain/releases/tag/langchain-fireworks%3D%3D1.8.3",
+        "https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic%3D%3D1.9.2",
+        "https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.7.1",
+        "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.6"
       ],
       "events": [
         "https://gdg.community.dev/events/details/google-gdg-taipei-presents-flutter-meetup-40/",
@@ -1940,7 +1981,9 @@
         "https://huggingface.co/papers/2612.29072",
         "https://huggingface.co/papers/2612.29408",
         "https://huggingface.co/papers/2612.29132",
-        "https://huggingface.co/papers/2612.22573"
+        "https://huggingface.co/papers/2612.22573",
+        "https://huggingface.co/papers/2612.29558",
+        "https://huggingface.co/papers/2612.20556"
       ],
       "tutorials": [
         "https://community.openai.com/t/a-universal-model-that-isnt-allowed-to-be-universal/1419840",
@@ -2222,7 +2265,17 @@
         "https://community.openai.com/t/continued-loss-of-editing-and-regeneration-functionality-bug-or-product-direction/1443938",
         "https://dev.to/armin_amrollahian_bee5b38/i-tested-my-ai-tutor-with-fake-students-and-an-ai-judge-heres-what-broke-26ec",
         "https://community.openai.com/t/feature-request-built-in-print-and-download-pdf-buttons/1443935",
-        "https://dev.to/acedatacloud123_b5a181490/your-dev-server-just-became-an-ai-credential-target-heres-how-to-lock-down-codex-and-claude-code-26l3"
+        "https://dev.to/acedatacloud123_b5a181490/your-dev-server-just-became-an-ai-credential-target-heres-how-to-lock-down-codex-and-claude-code-26l3",
+        "https://community.openai.com/t/title-suggestion-make-notices-for-hidden-posts-clearer-for-community-members/1445039",
+        "https://community.openai.com/t/chatgpt-limist-bug-business-standard-plan-single-seat/1445034",
+        "https://dev.to/olshen/how-i-pass-work-from-claude-code-to-codex-without-sharing-their-memory-1p3b",
+        "https://community.openai.com/t/the-conny-phenomenon-when-chatgpt-stops-applying-settled-instructions/1445032",
+        "https://community.openai.com/t/chatgpt-business-free-trial-is-the-distinction-between-free-standard-seats-and-paid-premium-seats-clear-enough/1445027",
+        "https://community.openai.com/t/same-output-20-more-weekly-allowance-used-please-show-a-per-task-breakdown/1445025",
+        "https://community.openai.com/t/feature-request-chatgpt-habitat-shared-ai-conversations-accessible-interaction-and-persistent-virtual-spaces/1445014",
+        "https://community.openai.com/t/image-generation-in-codex-struggles-with-anatomy-when-posing-a-recurring-character/1445009",
+        "https://community.openai.com/t/developing-initiative-in-ai-from-reactive-assistance-to-proactive-intelligence/1445007",
+        "https://community.openai.com/t/a-complete-loss-of-trust-in-openai-and-their-disregard-for-thousands-of-dissatisfied-users/1445003"
       ],
       "research": [
         "https://research.google/blog/supercharging-transformer-residual-connections/",
@@ -2415,7 +2468,13 @@
         "https://www.lesswrong.com/posts/CGBJmXgwWpiDqNvGB/control-evals-are-pretty-cursed",
         "https://www.lesswrong.com/posts/kMyLMyLrKZCWPwcAf/introduction-to-microclimate",
         "https://www.lesswrong.com/posts/vhtTJ6XqwqzaKsFEj/towards-scalable-weight-sparse-models",
-        "https://www.lesswrong.com/posts/7QCxReTkKiZNRs4xr/collaboration-in-ai-safety-research-ought-to-be-a-solved"
+        "https://www.lesswrong.com/posts/7QCxReTkKiZNRs4xr/collaboration-in-ai-safety-research-ought-to-be-a-solved",
+        "https://www.anthropic.com/research/aligning-claude",
+        "https://www.lesswrong.com/posts/e7kDXH6aEWqE39yhw/no-claude-ghr-ko-11c-is-not-the-longest-living-mouse-on",
+        "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/",
+        "https://www.lesswrong.com/posts/CndpDrs4xamSCnkKx/the-eim1-incident-what-openai-and-other-labs-should-do-now",
+        "https://latent.space/p/yc-ai/",
+        "https://www.lesswrong.com/posts/Hm3Cxz4XRJuDrQofR/markets-prefer-extinction-to-bankruptcy"
       ]
     }
   }
