@@ -404,7 +404,8 @@
         "threads:17972918145218224",
         "threads:18141026458741504",
         "threads:17963034924017108",
-        "threads:18122651231469192"
+        "threads:18122651231469192",
+        "threads:18097115756201985"
       ],
       "backfilling": false
     },
@@ -905,19 +906,27 @@
         "17999818289844814"
       ],
       "done": true
+    },
+    "threads:18097115756201985": {
+      "threadId": "1585099851803136044",
+      "publishedAt": "2026-12-23T00:45:05+0000",
+      "seen": [
+        "17910470388355188"
+      ],
+      "done": true
     }
   },
   "radar": {
     "lastDate": "2026-11-24",
     "posted": {
-      "news": "2026-12-22",
-      "official": "2026-12-22",
-      "tools": "2026-12-22",
-      "releases": "2026-12-22",
-      "events": "2026-12-22",
-      "papers": "2026-12-22",
-      "tutorials": "2026-12-22",
-      "research": "2026-12-22"
+      "news": "2026-12-23",
+      "official": "2026-12-23",
+      "tools": "2026-12-23",
+      "releases": "2026-12-23",
+      "events": "2026-12-23",
+      "papers": "2026-12-23",
+      "tutorials": "2026-12-23",
+      "research": "2026-12-23"
     },
     "seen": {
       "news": [
@@ -1326,7 +1335,21 @@
         "https://commontraces.org/",
         "https://pi.dev/roam",
         "https://www.cgd.pt/",
-        "https://www.spacex.com/launches/starship-flight-16"
+        "https://www.spacex.com/launches/starship-flight-16",
+        "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ubXVIci1LNXQ4bjFuVkFyaUd1QW1hRjZzYTYxejFlUFFValA2UlI3WXhmMWt3eWtxZ0NZUUtORzUyYU0wZjFvVV9ETDA1LU1QQ2ZCdzJOMnlyc24tRW1JZi1MUi1ENVFaYVZJ?oc=5",
+        "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
+        "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBhamhyd3FhYnJiREJ4OHlXSnBoVjFKeGNfNTlnaGZCQ1N1dEtoTWtFM1V0N1ZlMVJlOFVUbXE3NUpEc0FJRkNVX3lYbk5kZmU4cU0tTW94VQ?oc=5",
+        "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+        "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+        "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+        "https://the-decoder.com/european-banks-are-getting-hit-with-twice-as-many-cyber-incidents-in-2026-ecb-reports/",
+        "https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work/",
+        "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+        "https://openrouter.ai/blog/announcements/verified-zdr/",
+        "https://mistral.ai/news/mistral-discovery/",
+        "https://news.ycombinator.com/item?id=51008888",
+        "https://skepticalscience.com/ai-worse-for-climate.html",
+        "https://github.com/anomalyco/blood"
       ],
       "official": [
         "https://huggingface.co/blog/allenai/robotrack",
@@ -1475,7 +1498,15 @@
         "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
         "https://openai.com/index/voyager",
         "https://openai.com/index/gpt-ada-physics",
-        "https://openai.com/index/next-generation-game-development"
+        "https://openai.com/index/next-generation-game-development",
+        "https://openai.com/index/chatgpt-financial-services-updates",
+        "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+        "https://openai.com/index/openai-safety-cases-update",
+        "https://mistral.ai/news/mistral-discovery/",
+        "https://openai.com/index/opening-an-openai-office-in-canada",
+        "https://aws.amazon.com/blogs/machine-learning/author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore/",
+        "https://aws.amazon.com/blogs/machine-learning/how-sap-post-trained-amazon-nova-for-abap-and-proprietary-enterprise-code-with-amazon-nova-forge/",
+        "https://aws.amazon.com/blogs/machine-learning/build-agentic-workflows-for-in-house-legal-teams-with-aws-quick-and-harvey/"
       ],
       "tools": [
         "https://github.com/elementalsouls/Claude-BugHunter",
@@ -1786,7 +1817,19 @@
         "https://github.com/n1ckoates/agent-minecraft",
         "https://the2050capsule.com/map",
         "https://github.com/reshaped/kodachi",
-        "https://nftech.github.io/Atelier-primordial/joueur/"
+        "https://nftech.github.io/Atelier-primordial/joueur/",
+        "https://github.com/NVIDIA/NOCA",
+        "https://github.com/google/skills",
+        "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+        "https://github.com/hacksider/Deep-Live-Cam",
+        "https://github.com/sirkirby/unifi-mcp",
+        "https://github.com/NVIDIA/TensorRT-LLM",
+        "https://github.com/QwenLM/Qwen3-TTS",
+        "https://try.haxy.net/",
+        "https://skillrabbit.ai/",
+        "https://frontpagescience.com/",
+        "https://www.ampup.ai/blog/claude-code-wrapped",
+        "https://github.com/yaotsakpo/barth"
       ],
       "releases": [
         "https://github.com/langchain-ai/langchain/releases/tag/langchain-qdrant%3D%3D1.2.0",
@@ -1879,7 +1922,10 @@
         "https://github.com/langchain-ai/langchain/releases/tag/langchain-fireworks%3D%3D1.8.3",
         "https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic%3D%3D1.9.2",
         "https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.7.1",
-        "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.6"
+        "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.6",
+        "https://github.com/anthropics/claude-code/releases/tag/v2.1.356",
+        "https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic%3D%3D1.9.3",
+        "https://github.com/anthropics/claude-code/releases/tag/v2.1.355"
       ],
       "events": [
         "https://gdg.community.dev/events/details/google-gdg-taipei-presents-flutter-meetup-40/",
@@ -1994,7 +2040,8 @@
         "https://huggingface.co/papers/2612.29132",
         "https://huggingface.co/papers/2612.22573",
         "https://huggingface.co/papers/2612.29558",
-        "https://huggingface.co/papers/2612.20556"
+        "https://huggingface.co/papers/2612.20556",
+        "https://huggingface.co/papers/2612.35234"
       ],
       "tutorials": [
         "https://community.openai.com/t/a-universal-model-that-isnt-allowed-to-be-universal/1419840",
@@ -2286,7 +2333,17 @@
         "https://community.openai.com/t/feature-request-chatgpt-habitat-shared-ai-conversations-accessible-interaction-and-persistent-virtual-spaces/1445014",
         "https://community.openai.com/t/image-generation-in-codex-struggles-with-anatomy-when-posing-a-recurring-character/1445009",
         "https://community.openai.com/t/developing-initiative-in-ai-from-reactive-assistance-to-proactive-intelligence/1445007",
-        "https://community.openai.com/t/a-complete-loss-of-trust-in-openai-and-their-disregard-for-thousands-of-dissatisfied-users/1445003"
+        "https://community.openai.com/t/a-complete-loss-of-trust-in-openai-and-their-disregard-for-thousands-of-dissatisfied-users/1445003",
+        "https://community.openai.com/t/feature-request-collapsible-and-expandable-messages-in-chatgpt-conversations/1445984",
+        "https://community.openai.com/t/feature-request-follow-up-a-connected-chatgpt-ecosystem-beyond-the-smartphone/1445983",
+        "https://community.openai.com/t/feature-request-change-chatgpts-official-name-to-orion/1445980",
+        "https://community.openai.com/t/chatgpt-should-understand-its-own-application-native-application-awareness-and-intelligent-settings-management/1445977",
+        "https://community.openai.com/t/please-let-us-keep-the-original-cove-voice-as-a-permanent-option/1445975",
+        "https://community.openai.com/t/proposal-architecture-construction-mode-for-chatgpt-github-architecture-construction-repositories/1445972",
+        "https://community.openai.com/t/does-the-forum-s-ai-rule-allow-me-to-use-my-communication-support/1445967",
+        "https://community.openai.com/t/contextual-inertia-an-exploratory-paper/1445965",
+        "https://community.openai.com/t/excessive-usage-consumption-due-to-repetitive-responses/1445947",
+        "https://dev.to/jimclydegm/gpt-63-astra-what-changed-and-what-the-benchmarks-show-1fn3"
       ],
       "research": [
         "https://research.google/blog/supercharging-transformer-residual-connections/",
@@ -2485,7 +2542,15 @@
         "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/",
         "https://www.lesswrong.com/posts/CndpDrs4xamSCnkKx/the-eim1-incident-what-openai-and-other-labs-should-do-now",
         "https://latent.space/p/yc-ai/",
-        "https://www.lesswrong.com/posts/Hm3Cxz4XRJuDrQofR/markets-prefer-extinction-to-bankruptcy"
+        "https://www.lesswrong.com/posts/Hm3Cxz4XRJuDrQofR/markets-prefer-extinction-to-bankruptcy",
+        "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/",
+        "https://www.anthropic.com/research/will-claude-discover-dark-matter",
+        "https://machinelearning.apple.com/research/co-evolving-generative-retriever",
+        "https://www.anthropic.com/research/ai-changing-ai-research",
+        "https://www.lesswrong.com/posts/hbyZ4enqC9PpBwPuz/shut-it-all-down-is-currently-the-best-option-for-an",
+        "https://www.lesswrong.com/posts/LBnfBtwxRPBwWMKFR/a-dialogue-on-agi-timelines",
+        "https://www.lesswrong.com/posts/WxgfGePAhoFvYJjEb/a-pause-can-only-buy-us-time",
+        "https://latent.space/p/ainews-claude-opus-sonnet-5-6/"
       ]
     }
   }
