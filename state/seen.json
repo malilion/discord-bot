@@ -942,14 +942,14 @@
   "radar": {
     "lastDate": "2026-11-24",
     "posted": {
-      "news": "2026-12-23",
-      "official": "2026-12-23",
-      "tools": "2026-12-23",
-      "releases": "2026-12-23",
-      "events": "2026-12-23",
-      "papers": "2026-12-23",
-      "tutorials": "2026-12-23",
-      "research": "2026-12-23"
+      "news": "2026-12-24",
+      "official": "2026-12-24",
+      "tools": "2026-12-24",
+      "releases": "2026-12-24",
+      "events": "2026-12-24",
+      "papers": "2026-12-24",
+      "tutorials": "2026-12-24",
+      "research": "2026-12-24"
     },
     "seen": {
       "news": [
@@ -1372,7 +1372,21 @@
         "https://mistral.ai/news/mistral-discovery/",
         "https://news.ycombinator.com/item?id=51008888",
         "https://skepticalscience.com/ai-worse-for-climate.html",
-        "https://github.com/anomalyco/blood"
+        "https://github.com/anomalyco/blood",
+        "https://news.google.com/rss/articles/CBMixwFBVV95cUxNa1RORXJTNVVaZklEYzFBZmNYSF9lZDVOS29nN1pKTmg0ZzUwMGgyeXozR2d2VTJvb3hqODlyUUhLazl1b09TYTc0c1Q1RThOMlI0TFFKdG5RZnNEcWp2bFplMHVOendySTk1RkZNaWM4eVVLV3FHTFVzZ2JTUkdLcHg3SDBDdUZsNDRSbzBuQlhDd0JfRUNIbEk5MlhhdDVhUURMaWpzMTFlZjJGUGNsVmZ3TXlIdC1kRmRFdUMyd3ZrUkp3MllV?oc=5",
+        "https://www.ithome.com.tw/news/181617",
+        "https://www.ithome.com.tw/news/181585",
+        "https://www.ithome.com.tw/news/181537",
+        "https://www.cnbc.com/2026/12/24/inside-india-meta-openai-children-restriction.html",
+        "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQb3YzWkVoOWZ0V05CR3VsOWFLcHRIbjJaUG9DQ0wtTmtYai12ZjZIdnRpYk50S2MtekRpYmNrUGhrbzEwWHZEN3pYTk96ZVc0T2hhamFUZzVkaXBOenVYZG9JeV9xSXFoT1d6R3NUV29jNnBLTGt5ZTR0RUVhUGFvNmFjVUM5MmFMSzlVbFZ6WXlCUk5VellVcDZ2Szd5dC1iaTZHeVJDT3N4TzdDRUtEMDhwaW55SUVyWUM0LU83bXJMeVA2WG9mSA?oc=5",
+        "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+        "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
+        "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+        "https://eieio.games/shellvetica/",
+        "https://micjm.com/blog/opus-5.6-most-condescending/",
+        "https://www.adriankrebs.ch/hn-lab-sentiment/",
+        "https://devin.ai/blog/neon-vs-opus",
+        "https://lithowar.com/stand-with-asml/"
       ],
       "official": [
         "https://huggingface.co/blog/allenai/robotrack",
@@ -1529,7 +1543,14 @@
         "https://openai.com/index/opening-an-openai-office-in-canada",
         "https://aws.amazon.com/blogs/machine-learning/author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore/",
         "https://aws.amazon.com/blogs/machine-learning/how-sap-post-trained-amazon-nova-for-abap-and-proprietary-enterprise-code-with-amazon-nova-forge/",
-        "https://aws.amazon.com/blogs/machine-learning/build-agentic-workflows-for-in-house-legal-teams-with-aws-quick-and-harvey/"
+        "https://aws.amazon.com/blogs/machine-learning/build-agentic-workflows-for-in-house-legal-teams-with-aws-quick-and-harvey/",
+        "https://openai.com/index/animating-worlds",
+        "https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick/",
+        "https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai/",
+        "https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration/",
+        "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/",
+        "https://aws.amazon.com/blogs/machine-learning/from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedrock/",
+        "https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock/"
       ],
       "tools": [
         "https://github.com/elementalsouls/Claude-BugHunter",
@@ -1852,7 +1873,20 @@
         "https://skillrabbit.ai/",
         "https://frontpagescience.com/",
         "https://www.ampup.ai/blog/claude-code-wrapped",
-        "https://github.com/yaotsakpo/barth"
+        "https://github.com/yaotsakpo/barth",
+        "https://github.com/mlflow/mlflow",
+        "https://github.com/pydantic/pydantic",
+        "https://github.com/apache/kafka",
+        "https://github.com/solidjs/solid",
+        "https://github.com/sveltejs/svelte",
+        "https://github.com/golang/go",
+        "https://github.com/dmlc/xgboost",
+        "https://github.com/n8n-io/n8n",
+        "https://github.com/robbyyy21/platformexecutive-mcp",
+        "https://testflight.apple.com/join/bfpJ8c6R",
+        "https://diting.aginx.net/blog/v0184-en.html",
+        "https://halflight.zindex.co.uk/?from=hn",
+        "https://prieco.net/cse"
       ],
       "releases": [
         "https://github.com/langchain-ai/langchain/releases/tag/langchain-qdrant%3D%3D1.2.0",
@@ -1948,7 +1982,9 @@
         "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.6",
         "https://github.com/anthropics/claude-code/releases/tag/v2.1.356",
         "https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic%3D%3D1.9.3",
-        "https://github.com/anthropics/claude-code/releases/tag/v2.1.355"
+        "https://github.com/anthropics/claude-code/releases/tag/v2.1.355",
+        "https://github.com/anthropics/claude-code/releases/tag/v2.1.357",
+        "https://github.com/openai/codex/releases/tag/rust-v0.180.0"
       ],
       "events": [
         "https://gdg.community.dev/events/details/google-gdg-taipei-presents-flutter-meetup-40/",
@@ -2064,7 +2100,13 @@
         "https://huggingface.co/papers/2612.22573",
         "https://huggingface.co/papers/2612.29558",
         "https://huggingface.co/papers/2612.20556",
-        "https://huggingface.co/papers/2612.35234"
+        "https://huggingface.co/papers/2612.35234",
+        "https://huggingface.co/papers/2612.35593",
+        "https://huggingface.co/papers/2612.36899",
+        "https://huggingface.co/papers/2612.35410",
+        "https://huggingface.co/papers/2602.15989",
+        "https://huggingface.co/papers/2612.37744",
+        "https://huggingface.co/papers/2612.35038"
       ],
       "tutorials": [
         "https://community.openai.com/t/a-universal-model-that-isnt-allowed-to-be-universal/1419840",
@@ -2366,7 +2408,17 @@
         "https://community.openai.com/t/does-the-forum-s-ai-rule-allow-me-to-use-my-communication-support/1445967",
         "https://community.openai.com/t/contextual-inertia-an-exploratory-paper/1445965",
         "https://community.openai.com/t/excessive-usage-consumption-due-to-repetitive-responses/1445947",
-        "https://dev.to/jimclydegm/gpt-63-astra-what-changed-and-what-the-benchmarks-show-1fn3"
+        "https://dev.to/jimclydegm/gpt-63-astra-what-changed-and-what-the-benchmarks-show-1fn3",
+        "https://community.openai.com/t/unexpected-contextual-suggestions-interrupting-voice-dictation-on-chatgpt-for-ios/1446934",
+        "https://community.openai.com/t/a-technique-to-disable-automatic-opening-of-the-summary-sidebar/1446930",
+        "https://community.openai.com/t/meaningful-conversation-icons/1446925",
+        "https://dev.to/omomoha/tips-on-utilizing-cc-33kj",
+        "https://community.openai.com/t/telling-open-ai-my-interest-in-working-for-them/1446916",
+        "https://community.openai.com/t/how-do-you-coordinate-multiple-codex-agents-and-verify-that-they-actually-complete-their-tasks/1446914",
+        "https://community.openai.com/t/gpt-6-as-a-continuous-ai-tester-and-model-improvement-assistant/1446904",
+        "https://simonwillison.net/2026/Dec/23/datasette-edit/",
+        "https://community.openai.com/t/feature-request-smart-bookmarks-and-key-decision-pinning-within-long-chatgpt-conversations/1446901",
+        "https://community.openai.com/t/when-the-model-fails-to-read-project-files-astra-6-3/1446895"
       ],
       "research": [
         "https://research.google/blog/supercharging-transformer-residual-connections/",
@@ -2573,7 +2625,16 @@
         "https://www.lesswrong.com/posts/hbyZ4enqC9PpBwPuz/shut-it-all-down-is-currently-the-best-option-for-an",
         "https://www.lesswrong.com/posts/LBnfBtwxRPBwWMKFR/a-dialogue-on-agi-timelines",
         "https://www.lesswrong.com/posts/WxgfGePAhoFvYJjEb/a-pause-can-only-buy-us-time",
-        "https://latent.space/p/ainews-claude-opus-sonnet-5-6/"
+        "https://latent.space/p/ainews-claude-opus-sonnet-5-6/",
+        "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
+        "https://www.anthropic.com/research/tools-for-a-golden-library",
+        "https://www.anthropic.com/research/oss-scanner-dec-2026",
+        "https://www.lesswrong.com/posts/AwcyR5TEF4xHRZRNa/dec-20-23-2026-business-as-usual",
+        "https://latent.space/p/openai-agentic-modes/",
+        "https://latent.space/p/ainews-openhands-micro1/",
+        "https://www.lesswrong.com/posts/AnvmGuy4iK5TRSnvr/read-history-of-software-methodologies-backwards-1",
+        "https://www.lesswrong.com/posts/bn2tAgg5SH6ghbygM/my-personal-takes-on-metr-s-alignment-assessment-of",
+        "https://www.lesswrong.com/posts/FGdMJgonhrwewLJne/independent-assessment-of-plausible-worst-case-misalignment"
       ]
     }
   }
