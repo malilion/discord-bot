@@ -497,7 +497,8 @@
         "rss:https://www.malilion.com/articles/2026-12-23/cloudflare-search-for-agents",
         "rss:https://www.malilion.com/articles/2026-12-25/google-70-ai-tips-2026",
         "rss:https://www.malilion.com/articles/2026-12-25/google-70-ai-tips-full-list",
-        "rss:https://www.malilion.com/articles/2026-12-25/openai-eim-1-agent-wedding"
+        "rss:https://www.malilion.com/articles/2026-12-25/openai-eim-1-agent-wedding",
+        "rss:https://www.malilion.com/articles/2026-12-26/career-essentials-generative-ai-free-certificate"
       ],
       "backfilling": false
     },
@@ -1069,7 +1070,8 @@
       "threadId": "1586179423818879118",
       "publishedAt": "2026-12-26T00:24:17+0000",
       "seen": [
-        "18435751474149704"
+        "18435751474149704",
+        "18122227637276916"
       ],
       "done": true
     }
@@ -1077,14 +1079,14 @@
   "radar": {
     "lastDate": "2026-11-24",
     "posted": {
-      "news": "2026-12-25",
-      "official": "2026-12-25",
-      "tools": "2026-12-25",
-      "releases": "2026-12-25",
-      "events": "2026-12-25",
-      "papers": "2026-12-25",
-      "tutorials": "2026-12-25",
-      "research": "2026-12-25"
+      "news": "2026-12-26",
+      "official": "2026-12-26",
+      "tools": "2026-12-26",
+      "releases": "2026-12-26",
+      "events": "2026-12-26",
+      "papers": "2026-12-26",
+      "tutorials": "2026-12-26",
+      "research": "2026-12-26"
     },
     "seen": {
       "news": [
@@ -1535,7 +1537,21 @@
         "https://www.openwall.com/lists/oss-security/2026/12/24/12",
         "https://calif.io/research/airdrop",
         "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
-        "https://github.com/ombrine/ombrine"
+        "https://github.com/ombrine/ombrine",
+        "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+        "https://news.google.com/rss/articles/CBMiowFBVV95cUxQS1RHa1hwTGk1V3lzcjhFOGNZbG95RVd0VTFKbFRfaHBlSU1ndF9uQ3VQYVlwaEYwOFdGZUFmMzA1OXpQZmRtaFpQUEEwM0p5dmhjeDZxMkhVdkp5MWpRUlB1b3AxbmxWZ3h1YzBydS1rV3I0dGg5R2s5NDUxenh4TWNJTk1mTUNKNjRENkpOa3llOUdlcU43UE9yZElVbHJvRTQw?oc=5",
+        "https://news.google.com/rss/articles/CBMifkFVX3lxTE5HdWlPN2MwZU4tWFZQLXNQT2dWZm1MMlF3MzlUaVNlZF9tYmZIUzFwWkZPMHdQRlY5QzkzNHlBSHczRm54a2tRZmd6dHJLY3U4ZnJia19pcXhjbGtHNF84cThHOWU2LTBmcHd0cG1oSWVWRklGdHRQMUVaRXRmdw?oc=5",
+        "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/",
+        "https://news.google.com/rss/articles/CBMif0FVX3lxTE94M2IteVk0OW9IYTNTc2pOeExweDJ3d2xVRWVocHFUTlY0TE1IMXBPejVqOGpETkRrQWNFdU00Um1PZnp0X3V2b04wbFBsNEJ1UXQ1UjZNdW1tR2VqR3FFYkhJMXNtSDBnTloweDZYckk5MnUwZ09MVDdQRThHMEE?oc=5",
+        "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/",
+        "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTHJuVHRiR1daLXdMQ1AwTWthS1FDVDBkMGN2bks5SDRuT192M1ltZXUxSlo1aTlYVEhGUWMzVVFkVElSWTlTVHpSb3F1bC1xX3ZVS2tsQ1ZqZGV3a0MtWUFoQmR6bTFRUktSRTlFRWRkdlF4LTUxZGhxajZwVXBxVURMc29qcmdmY3R2LUpUTXJGcXA5ZWc?oc=5",
+        "https://news.google.com/rss/articles/CBMinwFBVV95cUxONTJJMnhJZ3NlbmNxMmdpZG52Unh2S1g0end0VDVHd1g3c2Y5ZGd6T3QwazBhYlJicEJLR2xGMGNNeVphQy1yRGVlNVdNNHpfLUVSUFk0VHI4ZVVYTTBPSXFwbGpQLVBFNmJJd1FzaXdiR2pKd1YxZktjV2VtZEUwZTk1MjVKNEhCSkotdVpVS1IxbjVYSE93LVY0N3NzODA?oc=5",
+        "https://freenet.org/about/news/freenet-1-0/",
+        "https://spectrum.ieee.org/ieee-150-years-telephone",
+        "https://news.ycombinator.com/item?id=51053147",
+        "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
+        "https://docs.inference.coop/",
+        "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/"
       ],
       "official": [
         "https://huggingface.co/blog/allenai/robotrack",
@@ -2049,7 +2065,20 @@
         "https://cryptomarkets.cc/developers",
         "https://youcanevalthat.ai/",
         "https://github.com/Callix-Tools/callix",
-        "https://onemoretrap.com/"
+        "https://onemoretrap.com/",
+        "https://github.com/ccch1mneyyy/dsh-Go",
+        "https://github.com/Gamer92000/echo-dot-assist",
+        "https://github.com/ccch1mneyyy/dsh-TUI",
+        "https://github.com/pydantic/monty",
+        "https://github.com/immich-app/immich",
+        "https://github.com/anomalyco/rune",
+        "https://github.com/0x0funky/agent-sprite-forge",
+        "https://github.com/googlecolab/google-colab-cli",
+        "https://xrpc.sh/",
+        "https://github.com/blaneart/chatporteur",
+        "https://github.com/linuxgirltech/mouser_rs",
+        "https://flynote.io/",
+        "https://headbop-maker.net/"
       ],
       "releases": [
         "https://github.com/langchain-ai/langchain/releases/tag/langchain-qdrant%3D%3D1.2.0",
@@ -2275,7 +2304,10 @@
         "https://huggingface.co/papers/2612.35038",
         "https://huggingface.co/papers/2612.35478",
         "https://huggingface.co/papers/2612.06318",
-        "https://huggingface.co/papers/2512.10685"
+        "https://huggingface.co/papers/2512.10685",
+        "https://huggingface.co/papers/2612.41443",
+        "https://huggingface.co/papers/2612.39353",
+        "https://huggingface.co/papers/2612.31967"
       ],
       "tutorials": [
         "https://community.openai.com/t/a-universal-model-that-isnt-allowed-to-be-universal/1419840",
@@ -2597,7 +2629,17 @@
         "https://dev.to/xi_zhu/chatgpt-and-codex-can-now-generate-layered-sound-heres-how-to-take-ai-audio-into-production-2gei",
         "https://community.openai.com/t/feature-request-christmas-token-reset/1447666",
         "https://simonwillison.net/2026/Dec/24/dbshare-town/",
-        "https://community.openai.com/t/scheduling-software-for-employers-free-text-integration-with-epic/1447662"
+        "https://community.openai.com/t/scheduling-software-for-employers-free-text-integration-with-epic/1447662",
+        "https://community.openai.com/t/please-do-not-change-the-german-cove-voice/1448357",
+        "https://community.openai.com/t/request-for-independent-administrator-review-of-christmas-day-moderation-decisions/1448356",
+        "https://community.openai.com/t/i-paid-for-pro-openai-wiped-my-remaining-usage-happy-holidays-i-guess/1448353",
+        "https://dev.to/bestaitools-id/apakah-cukup-menyalin-claude-dan-codex-ke-mac-baru-2kd1",
+        "https://dev.to/bbt-id/apa-sebenarnya-yang-berbeda-antara-claude-code-dan-codex-cli-saat-dijalankan-oleh-osfoundry-2bc1",
+        "https://community.openai.com/t/blindsided-by-hidden-usage-limits-not-a-good-business-model-for-paying-customers/1448349",
+        "https://dev.to/cloud_acedata/85077-ai-vulnerability-reports-later-here-is-how-to-actually-wire-claude-code-into-your-security-11hn",
+        "https://community.openai.com/t/almost-4-years-with-chatgpt-two-paid-subscriptions-and-i-still-can-t-finish-my-work/1448348",
+        "https://dev.to/ji_ai/claude-code-structuredoutput-errors-4-of-90-agents-never-recovered-6oc",
+        "https://community.openai.com/t/ai-initiated-and-bidirectional-conversation-branching/1448346"
       ],
       "research": [
         "https://research.google/blog/supercharging-transformer-residual-connections/",
@@ -2819,7 +2861,11 @@
         "https://www.lesswrong.com/posts/BLZZKpMcn6qkahrtx/a-pledge-for-cooperative-alignment",
         "https://www.lesswrong.com/posts/efN4a9C534NToQoTg/shallow-review-of-technical-ai-safety-2026-1",
         "https://latent.space/p/ainews-agent-oversight/",
-        "https://www.lesswrong.com/posts/wgLszjfwGG9WLFNhw/everyone-s-asking-for-ai-guardrails-most-ai-guardrails-won-t"
+        "https://www.lesswrong.com/posts/wgLszjfwGG9WLFNhw/everyone-s-asking-for-ai-guardrails-most-ai-guardrails-won-t",
+        "https://www.lesswrong.com/posts/g7Ep3EtiSQtKgMjBb/the-spirit-of-winter-2022",
+        "https://www.lesswrong.com/posts/vzgzshpHBKximEwku/genoa-a-bank-with-an-army",
+        "https://www.lesswrong.com/posts/beLsNgEetWX6zfxGm/better-verification-tech-is-not-the-current-bottleneck",
+        "https://www.lesswrong.com/posts/n25RZmfkxpcEHiNGj/rl-can-update-models-verbalised-beliefs-about-graders-two"
       ]
     }
   }
