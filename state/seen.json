@@ -432,7 +432,8 @@
         "threads:17909316408609048",
         "threads:18393622993233816",
         "threads:18131394929475898",
-        "threads:18120784535631648"
+        "threads:18120784535631648",
+        "threads:18083940941729243"
       ],
       "backfilling": false
     },
@@ -504,7 +505,8 @@
         "rss:https://www.malilion.com/articles/2026-12-25/google-70-ai-tips-2026",
         "rss:https://www.malilion.com/articles/2026-12-25/google-70-ai-tips-full-list",
         "rss:https://www.malilion.com/articles/2026-12-25/openai-eim-1-agent-wedding",
-        "rss:https://www.malilion.com/articles/2026-12-26/career-essentials-generative-ai-free-certificate"
+        "rss:https://www.malilion.com/articles/2026-12-26/career-essentials-generative-ai-free-certificate",
+        "rss:https://www.malilion.com/articles/2026-12-27/boris-cherny-claude-code-workflow"
       ],
       "backfilling": false
     },
@@ -1092,7 +1094,9 @@
         "18138034711780278",
         "18018273327005127",
         "18053251172833121",
-        "18125270089749276"
+        "18125270089749276",
+        "18192864562411844",
+        "17943309819403515"
       ],
       "done": true
     },
@@ -1166,6 +1170,14 @@
         "18663602833020113",
         "17961810711324131",
         "18148938511610548"
+      ],
+      "done": true
+    },
+    "threads:18083940941729243": {
+      "threadId": "1586428603053121587",
+      "publishedAt": "2026-12-26T16:31:46+0000",
+      "seen": [
+        "17918594439604418"
       ],
       "done": true
     }
