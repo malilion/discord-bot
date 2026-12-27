@@ -1183,14 +1183,14 @@
   "radar": {
     "lastDate": "2026-11-24",
     "posted": {
-      "news": "2026-12-26",
-      "official": "2026-12-26",
-      "tools": "2026-12-26",
-      "releases": "2026-12-26",
-      "events": "2026-12-26",
-      "papers": "2026-12-26",
-      "tutorials": "2026-12-26",
-      "research": "2026-12-26"
+      "news": "2026-12-27",
+      "official": "2026-12-27",
+      "tools": "2026-12-27",
+      "releases": "2026-12-27",
+      "events": "2026-12-27",
+      "papers": "2026-12-27",
+      "tutorials": "2026-12-27",
+      "research": "2026-12-27"
     },
     "seen": {
       "news": [
@@ -1655,7 +1655,21 @@
         "https://news.ycombinator.com/item?id=51053147",
         "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
         "https://docs.inference.coop/",
-        "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/"
+        "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
+        "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+        "https://www.engadget.com/2352575/using-chatgpt-in-carplay-great-but-limited/",
+        "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbmJJNzJzeVdfQlJHSzZBek40Rk82dkF0dzIySmlqOTVFWENldDhxN21XRFZ2YXFTLU5COUhoajNtZ3hiUVBHQldZZlBqM3ktMkpsT3NlQnZMRjlQMVNZYVJ6WFZOZFh6MDZnY0dsQkF4RUlDYVpGeEJuVjRXUUZ4SVlrM1FadjEtOTdQT0txRmdHNjQ?oc=5",
+        "https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/",
+        "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+        "https://spectrum.ieee.org/analog-ai-chips",
+        "https://the-decoder.com/mistral-5-nano-jumps-11-points-in-coding-agent-test-after-vibe-update/",
+        "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZWEwU0ZzTkJkLV81M3BkMVZlZGZ5MWJEcXdPTDhnM0VKUEF1WmszV2VkNm5xVHltMjRJNmlWdWRsSkNGMUllenN6UnE2SXNUWXFZekFUMzY3VFk1bF9iRjViazRoM2dvUzVlV1JPWjRLUzZpYWJNaE8tQko0RmhqLWdPaDhpMEVHN0N3bzFtVUlWX3dsR01BeFhmQUhWV3M4UlhoQjFLZlJ1QkZDUC1jc1p2M2NvM1BMOUZPeFR0WFBqVjNocXE2TWdsZw?oc=5",
+        "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+        "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
+        "https://ukpirateradio.co.uk/",
+        "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
+        "https://news.ycombinator.com/item?id=51061881",
+        "https://rysana.com/ftlc"
       ],
       "official": [
         "https://huggingface.co/blog/allenai/robotrack",
@@ -2182,7 +2196,20 @@
         "https://github.com/blaneart/chatporteur",
         "https://github.com/linuxgirltech/mouser_rs",
         "https://flynote.io/",
-        "https://headbop-maker.net/"
+        "https://headbop-maker.net/",
+        "https://github.com/google/or-tools",
+        "https://github.com/anthropics/claude-code-action",
+        "https://github.com/future-agi/future-agi",
+        "https://github.com/sergebulaev/linkedin-skills",
+        "https://github.com/opendatalab/MinerU",
+        "https://github.com/mattprusak/autoresearch-genealogy",
+        "https://github.com/UKGovernmentBEIS/inspect_ai",
+        "https://github.com/PrefectHQ/fastmcp",
+        "https://www.youtube.com/watch?v=Vg79WQUg7zs",
+        "https://polymervcs.com/",
+        "https://compactagenda.com/",
+        "https://github.com/nxvr443/Aetheria",
+        "https://write.aroice.in/"
       ],
       "releases": [
         "https://github.com/langchain-ai/langchain/releases/tag/langchain-qdrant%3D%3D1.2.0",
@@ -2283,7 +2310,8 @@
         "https://github.com/openai/codex/releases/tag/rust-v0.180.0",
         "https://github.com/ollama/ollama/releases/tag/v0.40.26",
         "https://github.com/ollama/ollama/releases/tag/v0.40.26-rc1",
-        "https://github.com/anthropics/claude-code/releases/tag/v2.1.358"
+        "https://github.com/anthropics/claude-code/releases/tag/v2.1.358",
+        "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.7"
       ],
       "events": [
         "https://gdg.community.dev/events/details/google-gdg-taipei-presents-flutter-meetup-40/",
@@ -2743,7 +2771,17 @@
         "https://dev.to/cloud_acedata/85077-ai-vulnerability-reports-later-here-is-how-to-actually-wire-claude-code-into-your-security-11hn",
         "https://community.openai.com/t/almost-4-years-with-chatgpt-two-paid-subscriptions-and-i-still-can-t-finish-my-work/1448348",
         "https://dev.to/ji_ai/claude-code-structuredoutput-errors-4-of-90-agents-never-recovered-6oc",
-        "https://community.openai.com/t/ai-initiated-and-bidirectional-conversation-branching/1448346"
+        "https://community.openai.com/t/ai-initiated-and-bidirectional-conversation-branching/1448346",
+        "https://community.openai.com/t/openai-has-crippled-daybreak-for-authorized-bug-bounty-research/1448970",
+        "https://community.openai.com/t/bug-unable-to-upgrade-to-chatgpt-pro-100/1448967",
+        "https://dev.to/cloud_acedata/openais-voyager-program-uses-codex-to-squeeze-30-more-throughput-out-of-gpus-heres-how-to-run-3egm",
+        "https://dev.to/xi_zhu/deepseek-just-added-image-search-to-its-search-api-heres-how-to-wire-live-web-and-visual-search-575l",
+        "https://community.openai.com/t/propuesta-para-implementar-una-funcion-de-hashtags-en-chatgpt/1448963",
+        "https://community.openai.com/t/stop-the-4o-4-1-erasure/1448961",
+        "https://community.openai.com/t/the-oliverse-a-use-case-in-provider-independent-episodic-journaling/1448960",
+        "https://community.openai.com/t/openai-please-stop-making-your-customers-manage-your-ai-the-december-14-merger-has-changed-everything/1448959",
+        "https://dev.to/recca0120/is-112-million-output-tokens-a-week-wasteful-it-depends-on-who-verifies-the-output-5ejj",
+        "https://community.openai.com/t/will-still-subscribe-even-at-10x-the-price/1448955"
       ],
       "research": [
         "https://research.google/blog/supercharging-transformer-residual-connections/",
@@ -2969,7 +3007,9 @@
         "https://www.lesswrong.com/posts/g7Ep3EtiSQtKgMjBb/the-spirit-of-winter-2022",
         "https://www.lesswrong.com/posts/vzgzshpHBKximEwku/genoa-a-bank-with-an-army",
         "https://www.lesswrong.com/posts/beLsNgEetWX6zfxGm/better-verification-tech-is-not-the-current-bottleneck",
-        "https://www.lesswrong.com/posts/n25RZmfkxpcEHiNGj/rl-can-update-models-verbalised-beliefs-about-graders-two"
+        "https://www.lesswrong.com/posts/n25RZmfkxpcEHiNGj/rl-can-update-models-verbalised-beliefs-about-graders-two",
+        "https://www.lesswrong.com/posts/GfghcWRpJjxdaPGkK/o-my-god",
+        "https://eugeneyan.com/writing/2026-review"
       ]
     }
   }
