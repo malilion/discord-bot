@@ -511,7 +511,8 @@
         "rss:https://www.malilion.com/articles/2026-12-25/google-70-ai-tips-full-list",
         "rss:https://www.malilion.com/articles/2026-12-25/openai-eim-1-agent-wedding",
         "rss:https://www.malilion.com/articles/2026-12-26/career-essentials-generative-ai-free-certificate",
-        "rss:https://www.malilion.com/articles/2026-12-27/boris-cherny-claude-code-workflow"
+        "rss:https://www.malilion.com/articles/2026-12-27/boris-cherny-claude-code-workflow",
+        "rss:https://www.malilion.com/articles/2026-12-27/antigravity-virtual-fireplace"
       ],
       "backfilling": false
     },
@@ -1206,7 +1207,9 @@
       "threadId": "1586707921058660405",
       "publishedAt": "2026-12-27T11:14:41+0000",
       "seen": [
-        "18126404131977030"
+        "18126404131977030",
+        "18087303665411856",
+        "18658679884062894"
       ],
       "done": true
     }
