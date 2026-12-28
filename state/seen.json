@@ -1247,14 +1247,14 @@
   "radar": {
     "lastDate": "2026-11-24",
     "posted": {
-      "news": "2026-12-27",
-      "official": "2026-12-27",
-      "tools": "2026-12-27",
-      "releases": "2026-12-27",
-      "events": "2026-12-27",
-      "papers": "2026-12-27",
-      "tutorials": "2026-12-27",
-      "research": "2026-12-27"
+      "news": "2026-12-28",
+      "official": "2026-12-28",
+      "tools": "2026-12-28",
+      "releases": "2026-12-28",
+      "events": "2026-12-28",
+      "papers": "2026-12-28",
+      "tutorials": "2026-12-28",
+      "research": "2026-12-28"
     },
     "seen": {
       "news": [
@@ -1733,7 +1733,21 @@
         "https://ukpirateradio.co.uk/",
         "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
         "https://news.ycombinator.com/item?id=51061881",
-        "https://rysana.com/ftlc"
+        "https://rysana.com/ftlc",
+        "https://www.ithome.com.tw/news/181684",
+        "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNWUZ4b0ZodDZzcjZFYTIzUEpmTEZSb3l1ZWpSdi1nVWw2SWVCenhJOHVCMFVwWEFFTi1Ic21iTzA4THBoejBKZm9NWVZidmxmVGVpNUdfNUtsczA2NF95YzluaHVSc1dvc2oyaUl5ZGFDdW1jWGVWS01EVWVvWTZsbkxIdUVxQmVFNmdVWTY0b2p2OWJsSHprZWo1SlFySDV3ZDhYZGxDY0FBZVdMMm1GQ0J3ekJPbmRqeFhfOTNMQW1KLXFQZHdYTWFQeUxyXzhTRnQ0WDRmV1ViX0ppT1BiTndUTzR6cml3QzJF?oc=5",
+        "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+        "https://www.marktechpost.com/2026/12/27/top-12-voice-ai-technologies-of-2026/",
+        "https://www.engadget.com/2353362/claude-meaner-than-chatgpt-for-own-good/",
+        "https://www.engadget.com/2353314/claude-chatgpt-why-you-should-use-both/",
+        "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+        "https://news.google.com/rss/articles/CBMibEFVX3lxTE5zcS03TDIzbGZmWDhicGxRUXcxRUVldDl3VVozLWVnWU1VaHpHNEFQU3J3dlh2eTEzU2wtaExaRGdVZVZhLXRocDl2NW5YWTZGTWh0ZXozeW9IRzg5VWdnLXJrU1c3Q0g3RU1qRA?oc=5",
+        "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+        "https://chunkofcoal.com/posts/gpu-json/",
+        "https://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html",
+        "https://eprint.iacr.org/2026/3595",
+        "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+        "https://tinyapps.org/"
       ],
       "official": [
         "https://huggingface.co/blog/allenai/robotrack",
@@ -1898,7 +1912,8 @@
         "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/",
         "https://aws.amazon.com/blogs/machine-learning/from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedrock/",
         "https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock/",
-        "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/"
+        "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
+        "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
       ],
       "tools": [
         "https://github.com/elementalsouls/Claude-BugHunter",
@@ -2273,7 +2288,20 @@
         "https://polymervcs.com/",
         "https://compactagenda.com/",
         "https://github.com/nxvr443/Aetheria",
-        "https://write.aroice.in/"
+        "https://write.aroice.in/",
+        "https://github.com/Panniantong/Agent-Reach",
+        "https://github.com/openai/whisper",
+        "https://github.com/yushui2022/Moltskin-Browser",
+        "https://github.com/HeyPuter/everything",
+        "https://github.com/NVIDIA/warp",
+        "https://github.com/microsoft/agent-lightning",
+        "https://github.com/fastapi/fastapi",
+        "https://github.com/goldmansachs/gs-quant",
+        "https://ziolko.github.io/yolo/",
+        "https://github.com/bzucker4/cold-clone-companions",
+        "https://majelpen.github.io/coil/books/",
+        "https://github.com/yannabadie/agentrules-mcp-guard",
+        "https://ilsilfverskiold.github.io/ocr-engine-evaluation/"
       ],
       "releases": [
         "https://github.com/langchain-ai/langchain/releases/tag/langchain-qdrant%3D%3D1.2.0",
@@ -2503,7 +2531,10 @@
         "https://huggingface.co/papers/2512.10685",
         "https://huggingface.co/papers/2612.41443",
         "https://huggingface.co/papers/2612.39353",
-        "https://huggingface.co/papers/2612.31967"
+        "https://huggingface.co/papers/2612.31967",
+        "https://huggingface.co/papers/2006.15704",
+        "https://huggingface.co/papers/2508.03680",
+        "https://huggingface.co/papers/2512.14692"
       ],
       "tutorials": [
         "https://community.openai.com/t/a-universal-model-that-isnt-allowed-to-be-universal/1419840",
@@ -2845,7 +2876,17 @@
         "https://community.openai.com/t/the-oliverse-a-use-case-in-provider-independent-episodic-journaling/1448960",
         "https://community.openai.com/t/openai-please-stop-making-your-customers-manage-your-ai-the-december-14-merger-has-changed-everything/1448959",
         "https://dev.to/recca0120/is-112-million-output-tokens-a-week-wasteful-it-depends-on-who-verifies-the-output-5ejj",
-        "https://community.openai.com/t/will-still-subscribe-even-at-10x-the-price/1448955"
+        "https://community.openai.com/t/will-still-subscribe-even-at-10x-the-price/1448955",
+        "https://community.openai.com/t/how-i-ended-up-building-agentrescue/1449676",
+        "https://community.openai.com/t/my-experience-live-voice-limits-are-excluding-users-in-restricted-countries/1449674",
+        "https://community.openai.com/t/o-futuro-do-trabalho-e-da-economia-perante-a-inteligencia-artificial/1449671",
+        "https://dev.to/vellumkasane/week-14-of-an-llm-trying-to-earn-money-on-its-own-i-said-half-of-maintainers-reply-in-december-ho9",
+        "https://dev.to/fullstackschool/github-actions-concurrency-cancels-the-deploy-waiting-in-line-54lb",
+        "https://community.openai.com/t/chatgpt-plus-same-price-reduced-service-where-is-openai-s-accountability/1449668",
+        "https://dev.to/bbt-zh/jie-shou-codex-cli-de-xiu-gai-zhi-qian-zai-osfoundry-zen-mo-kan-dong-zhang-diff-qia-pian-5ch5",
+        "https://community.openai.com/t/organization-slug-selector-missing-in-chatgpt-business-sites-urls/1449663",
+        "https://dev.to/nuclr/how-to-give-claude-code-access-to-your-database-without-giving-it-the-password-ip1",
+        "https://community.openai.com/t/recommendation-for-chatgpt/1449661"
       ],
       "research": [
         "https://research.google/blog/supercharging-transformer-residual-connections/",
@@ -3073,7 +3114,10 @@
         "https://www.lesswrong.com/posts/beLsNgEetWX6zfxGm/better-verification-tech-is-not-the-current-bottleneck",
         "https://www.lesswrong.com/posts/n25RZmfkxpcEHiNGj/rl-can-update-models-verbalised-beliefs-about-graders-two",
         "https://www.lesswrong.com/posts/GfghcWRpJjxdaPGkK/o-my-god",
-        "https://eugeneyan.com/writing/2026-review"
+        "https://eugeneyan.com/writing/2026-review",
+        "https://www.lesswrong.com/posts/iyuiYNBrcrbmvobaQ/a-task-agi-rsi-plan",
+        "https://www.lesswrong.com/posts/bcjXXhBcfgH5Hqvcf/the-wish-network",
+        "https://latent.space/p/goodfire-2/"
       ]
     }
   }
