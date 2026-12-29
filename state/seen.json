@@ -582,7 +582,8 @@
         "codex:2136995593327456383",
         "codex:scheduled:2136995950824673692",
         "codex:2137338978378641753",
-        "codex:scheduled:2137685978311720999"
+        "codex:scheduled:2137685978311720999",
+        "codex:scheduled:2137714741552595054"
       ],
       "backfilling": false
     },
@@ -1325,7 +1326,8 @@
         "18019935275991970",
         "17998735536073524",
         "18148842589744356",
-        "18399137245226773"
+        "18399137245226773",
+        "18115021496321359"
       ],
       "done": true
     },
@@ -1362,14 +1364,14 @@
   "radar": {
     "lastDate": "2026-11-24",
     "posted": {
-      "news": "2026-12-28",
-      "official": "2026-12-28",
-      "tools": "2026-12-28",
-      "releases": "2026-12-28",
-      "events": "2026-12-28",
-      "papers": "2026-12-28",
-      "tutorials": "2026-12-28",
-      "research": "2026-12-28"
+      "news": "2026-12-29",
+      "official": "2026-12-29",
+      "tools": "2026-12-29",
+      "releases": "2026-12-29",
+      "events": "2026-12-29",
+      "papers": "2026-12-29",
+      "tutorials": "2026-12-29",
+      "research": "2026-12-29"
     },
     "seen": {
       "news": [
@@ -1862,7 +1864,21 @@
         "https://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html",
         "https://eprint.iacr.org/2026/3595",
         "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-        "https://tinyapps.org/"
+        "https://tinyapps.org/",
+        "https://www.ithome.com.tw/news/181694",
+        "https://www.ithome.com.tw/news/181683",
+        "https://www.ithome.com.tw/news/181650",
+        "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOUHBuT0s1Z0JfQ0dSTVFlbVB6MTB5eWd6S3BSSW5SYXU5cFpQMVZYNFpVQ3l0eExYNTcxQVJhNHctT2JMeGpENENIZHBiOGRhZmFxYTNyU2Z5VnBVUzZsTUw4b2huUGxtMUhBb2RaZmJSWl9lNkNJY3hYd2RCX2oyYng1VjA1bGMwY1ZnbXVZMmpPVGFwNGUzSzdzckpiRk1EMDFaN25aTkRxMEhTUV9rYTZnak8weDhoR3JnWkZxNUlWbV9LVHZueXR3Sk1RMDliSFl6SFBwTGhsQ2NOaEZzei1iVGg1c2R4WktlcjhCSlc?oc=5",
+        "https://news.google.com/rss/articles/CBMiigFBVV95cUxON0E3RTZ2M1BFNGQyaUlXdWFRejNKOXlPem5JTFIzd0pOb3paVUF1RF9CeklCNjJ1ZVRfN3QzZEdVOUJOeGRIcHMtbTQxN0hxd2phZHhCWmJMX1Q5dTR4VzVzbmFtMWZkeml1NzlIU3dyc1JNd2JZVUg0SnNacW9wU3RmZEhybk1ZM3c?oc=5",
+        "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+        "https://news.google.com/rss/articles/CBMijgFBVV95cUxPREF5T2JSZG9FZ2xON3NtazFHQktweHBqVkFxNEFDX0NwVG9DY1VUNkRISnFxRGhqYV9VTWIxTVJBcmg2OEVmUWFUVzlfelZ3VkQyNWJBblV5emdXYjVIYXJlRlNHMmw1SDh3elFWZVFQTkxnV3NFMEwxb0Z2X3p6d24wSWZBOWdhcjdONFVB?oc=5",
+        "https://www.marktechpost.com/2026/12/28/what-is-a-token-factory/",
+        "https://de-claude.net/",
+        "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+        "https://github.com/LayoutXML/Umber-Finch-check",
+        "https://www.petervijeh.com/projects/cuba-strike",
+        "https://edison-land.github.io/fraude/?lang=en",
+        "https://github.com/fournarin/claymation"
       ],
       "official": [
         "https://huggingface.co/blog/allenai/robotrack",
@@ -2028,7 +2044,11 @@
         "https://aws.amazon.com/blogs/machine-learning/from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedrock/",
         "https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock/",
         "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
-        "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+        "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+        "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+        "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/",
+        "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+        "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/"
       ],
       "tools": [
         "https://github.com/elementalsouls/Claude-BugHunter",
@@ -2416,7 +2436,18 @@
         "https://github.com/bzucker4/cold-clone-companions",
         "https://majelpen.github.io/coil/books/",
         "https://github.com/yannabadie/agentrules-mcp-guard",
-        "https://ilsilfverskiold.github.io/ocr-engine-evaluation/"
+        "https://ilsilfverskiold.github.io/ocr-engine-evaluation/",
+        "https://github.com/thisnick/agent-wechat",
+        "https://github.com/lusor-ai/lusor",
+        "https://github.com/Jakubantalik/transitions.dev",
+        "https://github.com/SimplifyJobs/Summer2027-Internships",
+        "https://github.com/DenisSergeevitch/ex-ussr-kinship-research",
+        "https://github.com/OpenBMB/VoxCPM",
+        "https://filmelo.com",
+        "https://gamecube.guide/explore/",
+        "https://setofeyes.io/",
+        "https://scamlings.com/en",
+        "https://waxos.dev"
       ],
       "releases": [
         "https://github.com/langchain-ai/langchain/releases/tag/langchain-qdrant%3D%3D1.2.0",
@@ -2649,7 +2680,10 @@
         "https://huggingface.co/papers/2612.31967",
         "https://huggingface.co/papers/2006.15704",
         "https://huggingface.co/papers/2508.03680",
-        "https://huggingface.co/papers/2512.14692"
+        "https://huggingface.co/papers/2512.14692",
+        "https://huggingface.co/papers/2612.41456",
+        "https://huggingface.co/papers/2612.34357",
+        "https://huggingface.co/papers/2612.32252"
       ],
       "tutorials": [
         "https://community.openai.com/t/a-universal-model-that-isnt-allowed-to-be-universal/1419840",
@@ -3001,7 +3035,17 @@
         "https://dev.to/bbt-zh/jie-shou-codex-cli-de-xiu-gai-zhi-qian-zai-osfoundry-zen-mo-kan-dong-zhang-diff-qia-pian-5ch5",
         "https://community.openai.com/t/organization-slug-selector-missing-in-chatgpt-business-sites-urls/1449663",
         "https://dev.to/nuclr/how-to-give-claude-code-access-to-your-database-without-giving-it-the-password-ip1",
-        "https://community.openai.com/t/recommendation-for-chatgpt/1449661"
+        "https://community.openai.com/t/recommendation-for-chatgpt/1449661",
+        "https://community.openai.com/t/please-bring-back-5-6-sol-6-0-6-2-is-a-failure/1450753",
+        "https://community.openai.com/t/text-selection-no-longer-works-text-selection-handles-showing-through-other-screens/1450748",
+        "https://dev.to/hippo0913/google-antigravity-vs-claude-code-comparativa-y-uso-dual-1bmk",
+        "https://community.openai.com/t/include-sleep-data-with-new-samsung-health-integration/1450739",
+        "https://community.openai.com/t/model-like-sol-5-6-request-for-new-model-gpt-6-x/1450738",
+        "https://dev.to/recca0120/layer-tests-by-architecture-7-wrong-tests-in-a-rust-project-47i4",
+        "https://dev.to/mgabr55/my-test-passed-twice-before-it-tested-the-right-thing-2o6g",
+        "https://dev.to/hippo0913/how-to-direct-claude-code-practical-prompting-techniques-1997",
+        "https://dev.to/bbt-zh/claude-code-de-dai-ban-qing-dan-hui-sui-gong-zuo-jie-duan-xiao-shi-ren-wu-ke-yi-fang-de-si-ge-di-fang-bao-gua-osfoundry-3f6d",
+        "https://community.openai.com/t/keeplegacyvoices-make-legacy-read-aloud-voices-a-permanent-user-option/1450729"
       ],
       "research": [
         "https://research.google/blog/supercharging-transformer-residual-connections/",
@@ -3232,7 +3276,12 @@
         "https://eugeneyan.com/writing/2026-review",
         "https://www.lesswrong.com/posts/iyuiYNBrcrbmvobaQ/a-task-agi-rsi-plan",
         "https://www.lesswrong.com/posts/bcjXXhBcfgH5Hqvcf/the-wish-network",
-        "https://latent.space/p/goodfire-2/"
+        "https://latent.space/p/goodfire-2/",
+        "https://www.lesswrong.com/posts/WE7n32ZggAJsGxnfA/the-state-of-corrigibility-at-the-end-of-2026-and-prizes",
+        "https://www.lesswrong.com/posts/EtFzpkhHLGQKoNkTr/nlas-have-rarely-caught-hidden-misbehavior",
+        "https://www.lesswrong.com/posts/i9DcwcjkPcw6zPE9y/my-takeaways-from-the-metr-embedded-assessments-of-anthropic",
+        "https://latent.space/p/ai-media-2026/",
+        "https://www.lesswrong.com/posts/cLaxyqSE6d2qpTqWv/contra-habryka-on-banning-awful-dating-posts"
       ]
     }
   }
