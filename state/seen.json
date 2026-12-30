@@ -537,7 +537,8 @@
         "rss:https://www.malilion.com/articles/2026-12-26/career-essentials-generative-ai-free-certificate",
         "rss:https://www.malilion.com/articles/2026-12-27/boris-cherny-claude-code-workflow",
         "rss:https://www.malilion.com/articles/2026-12-27/antigravity-virtual-fireplace",
-        "rss:https://www.malilion.com/articles/2026-12-29/mongodb-free-ai-badges"
+        "rss:https://www.malilion.com/articles/2026-12-29/mongodb-free-ai-badges",
+        "rss:https://www.malilion.com/articles/2026-12-30/ipas-ai-planner-2027"
       ],
       "backfilling": false
     },
@@ -626,14 +627,6 @@
     }
   },
   "replies": {
-    "threads:18105148523548297": {
-      "threadId": "1582691432630583347",
-      "publishedAt": "2026-12-16T09:05:41+0000",
-      "seen": [
-        "18118716917156873"
-      ],
-      "done": true
-    },
     "threads:18052121513831717": {
       "threadId": "1582940595083677869",
       "publishedAt": "2026-12-17T01:31:52+0000",
