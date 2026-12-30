@@ -538,7 +538,9 @@
         "rss:https://www.malilion.com/articles/2026-12-27/boris-cherny-claude-code-workflow",
         "rss:https://www.malilion.com/articles/2026-12-27/antigravity-virtual-fireplace",
         "rss:https://www.malilion.com/articles/2026-12-29/mongodb-free-ai-badges",
-        "rss:https://www.malilion.com/articles/2026-12-30/ipas-ai-planner-2027"
+        "rss:https://www.malilion.com/articles/2026-12-30/ipas-ai-planner-2027",
+        "rss:https://www.malilion.com/articles/2026-12-30/mitnc-license-no-claude",
+        "rss:https://www.malilion.com/articles/2026-12-30/meta-muse-spaces"
       ],
       "backfilling": false
     },
@@ -1479,7 +1481,8 @@
       "publishedAt": "2026-12-30T07:27:34+0000",
       "seen": [
         "18009260439015338",
-        "17880895563587656"
+        "17880895563587656",
+        "18111039526990271"
       ],
       "done": true
     },
@@ -1488,7 +1491,9 @@
       "publishedAt": "2026-12-30T08:38:25+0000",
       "seen": [
         "18669079549031376",
-        "18127267481055795"
+        "18127267481055795",
+        "18177076768475764",
+        "18158243470548979"
       ],
       "done": true
     }
