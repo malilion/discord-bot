@@ -1455,14 +1455,14 @@
   "radar": {
     "lastDate": "2026-11-24",
     "posted": {
-      "news": "2026-12-29",
-      "official": "2026-12-29",
-      "tools": "2026-12-29",
-      "releases": "2026-12-29",
-      "events": "2026-12-29",
-      "papers": "2026-12-29",
-      "tutorials": "2026-12-29",
-      "research": "2026-12-29"
+      "news": "2026-12-30",
+      "official": "2026-12-30",
+      "tools": "2026-12-30",
+      "releases": "2026-12-30",
+      "events": "2026-12-30",
+      "papers": "2026-12-30",
+      "tutorials": "2026-12-30",
+      "research": "2026-12-30"
     },
     "seen": {
       "news": [
@@ -1969,7 +1969,21 @@
         "https://github.com/LayoutXML/Umber-Finch-check",
         "https://www.petervijeh.com/projects/cuba-strike",
         "https://edison-land.github.io/fraude/?lang=en",
-        "https://github.com/fournarin/claymation"
+        "https://github.com/fournarin/claymation",
+        "https://spectrum.ieee.org/spotlight-ai-semiconductor-fab-investigations",
+        "https://www.engadget.com/2359570/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments/",
+        "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+        "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPQ2R3LVJldmtzMVdRbXRrMmZPbG83YllHLTVqZ0lCd0dqTm0wbHc3dnpEdUxDMnJ6Z2lpNUZ2aEt4QW12bmNCaXZBc1dpUzlyVGp1WlB2WkpsaXZCczBpWVZhZTNHTngtT1FSeFNtYk5Qa0t0QTR2SlBON2ZTM1dka25tVVR2VGo5Y1QzT3FLakJEcnhrdy1nQzJGSnFTNHQ0WTduX21ZWl9IWFl4bUtMS1lOTzhBMWlOQWg5YmNMNncyWFVCZVhpWkJYQ19iYm9PV0hCakE3SWFwa0ZsZTZHTg?oc=5",
+        "https://www.marktechpost.com/2026/12/29/telegram-tinyasr-apache-2-on-device-speech-recognition/",
+        "https://www.cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html",
+        "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+        "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPVGJWM1dvNkpLbEp0X1NhZWVCeHgwcHVWdWlXVGQxYS1lMFdkMUVDbzNmWmlJekIzMGxJaVg3OXBMa2hiSVJ1NElZSWZ2Zk1xOVB5ZDZPRHdQenZmSHhQT2t0QndDUkx0UEFRMFVURDVKR1pFbTBiWHhNWEZ3dTJlUWhFbTR0ZzFoa1E1VUZfYlZNSHpGUTE3MGlTcHFNRU5sSkZSYzRUdzczY3ZkZTlqM3l1NDRtSHU3Zm1zbXNRRklSSTVKbXpkVVlsLWR4UDFxOWhMakFmT2FKQjc5VnRXZ21DQnNxQ01v?oc=5",
+        "https://wakefield.co/research/glibc-local-privilege-escalation",
+        "https://news.ycombinator.com/item?id=51109767",
+        "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+        "https://380kv.eu/",
+        "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
+        "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c"
       ],
       "official": [
         "https://huggingface.co/blog/allenai/robotrack",
@@ -2139,7 +2153,11 @@
         "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
         "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/",
         "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
-        "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/"
+        "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/",
+        "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+        "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+        "https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/",
+        "https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/"
       ],
       "tools": [
         "https://github.com/elementalsouls/Claude-BugHunter",
@@ -2538,7 +2556,18 @@
         "https://gamecube.guide/explore/",
         "https://setofeyes.io/",
         "https://scamlings.com/en",
-        "https://waxos.dev"
+        "https://waxos.dev",
+        "https://github.com/shinyobjectz/raea",
+        "https://github.com/infiniflow/ragflow",
+        "https://github.com/pbakaus/impeccable",
+        "https://github.com/bytedance/deer-flow",
+        "https://github.com/google/langextract",
+        "https://github.com/usestrix/strix",
+        "https://kuber.studio/math/",
+        "https://trydined.com/",
+        "https://utilityscoreboard.com/",
+        "https://onurgumus.github.io/zero-csharp/beacon/",
+        "https://remodeltotals.com/"
       ],
       "releases": [
         "https://github.com/langchain-ai/langchain/releases/tag/langchain-qdrant%3D%3D1.2.0",
@@ -2640,7 +2669,8 @@
         "https://github.com/ollama/ollama/releases/tag/v0.40.26",
         "https://github.com/ollama/ollama/releases/tag/v0.40.26-rc1",
         "https://github.com/anthropics/claude-code/releases/tag/v2.1.358",
-        "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.7"
+        "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.7",
+        "https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.8"
       ],
       "events": [
         "https://gdg.community.dev/events/details/google-gdg-taipei-presents-flutter-meetup-40/",
@@ -2774,7 +2804,8 @@
         "https://huggingface.co/papers/2512.14692",
         "https://huggingface.co/papers/2612.41456",
         "https://huggingface.co/papers/2612.34357",
-        "https://huggingface.co/papers/2612.32252"
+        "https://huggingface.co/papers/2612.32252",
+        "https://huggingface.co/papers/2502.11880"
       ],
       "tutorials": [
         "https://community.openai.com/t/a-universal-model-that-isnt-allowed-to-be-universal/1419840",
@@ -3136,7 +3167,17 @@
         "https://dev.to/mgabr55/my-test-passed-twice-before-it-tested-the-right-thing-2o6g",
         "https://dev.to/hippo0913/how-to-direct-claude-code-practical-prompting-techniques-1997",
         "https://dev.to/bbt-zh/claude-code-de-dai-ban-qing-dan-hui-sui-gong-zuo-jie-duan-xiao-shi-ren-wu-ke-yi-fang-de-si-ge-di-fang-bao-gua-osfoundry-3f6d",
-        "https://community.openai.com/t/keeplegacyvoices-make-legacy-read-aloud-voices-a-permanent-user-option/1450729"
+        "https://community.openai.com/t/keeplegacyvoices-make-legacy-read-aloud-voices-a-permanent-user-option/1450729",
+        "https://community.openai.com/t/the-civilizational-risk-of-narrative/1451331",
+        "https://community.openai.com/t/product-enhancement-proposal-conversation-capacity-project-continuity-and-knowledge-integration/1451329",
+        "https://community.openai.com/t/please-keep-the-previous-read-aloud-voice/1451327",
+        "https://community.openai.com/t/android-account-switching-may-cause-plus-subscriptions-to-be-applied-to-the-wrong-account/1451324",
+        "https://dev.to/jian_zhu/openais-codex-cloud-now-previews-ios-apps-without-xcode-heres-how-to-wire-it-into-a-real-shipping-306m",
+        "https://community.openai.com/t/cant-reapply-for-daybreak-blue-after-rejection-even-though-i-was-invited-to/1451321",
+        "https://community.openai.com/t/feature-request-spoken-replies-in-skydive/1451316",
+        "https://dev.to/raxxostudios/anthropic-pulls-a-hidden-device-scanner-from-claude-desktop-198o",
+        "https://community.openai.com/t/is-chatgpt-ada-and-gpt7-coming-soon/1451312",
+        "https://community.openai.com/t/feature-request-message-bookmarks-pinning-and-quick-navigation-in-chatgpt-conversations/1451311"
       ],
       "research": [
         "https://research.google/blog/supercharging-transformer-residual-connections/",
@@ -3372,7 +3413,11 @@
         "https://www.lesswrong.com/posts/EtFzpkhHLGQKoNkTr/nlas-have-rarely-caught-hidden-misbehavior",
         "https://www.lesswrong.com/posts/i9DcwcjkPcw6zPE9y/my-takeaways-from-the-metr-embedded-assessments-of-anthropic",
         "https://latent.space/p/ai-media-2026/",
-        "https://www.lesswrong.com/posts/cLaxyqSE6d2qpTqWv/contra-habryka-on-banning-awful-dating-posts"
+        "https://www.lesswrong.com/posts/cLaxyqSE6d2qpTqWv/contra-habryka-on-banning-awful-dating-posts",
+        "https://latent.space/p/dailygram/",
+        "https://www.lesswrong.com/posts/iJgyZYajjB6ASujps/reward-x-and-get-more-y-as-a-side-effect",
+        "https://latent.space/p/ainews-declaude/",
+        "https://www.lesswrong.com/posts/MZYzpfq4cdfgRu3kv/what-the-hell-is-going-on-at-the-other-labs"
       ]
     }
   }
