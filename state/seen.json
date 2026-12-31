@@ -1527,7 +1527,8 @@
         "18121111130043835",
         "18159291496532281",
         "18143914282630137",
-        "18124818521002791"
+        "18124818521002791",
+        "18131841062516454"
       ],
       "done": true
     },
@@ -1543,14 +1544,14 @@
   "radar": {
     "lastDate": "2026-11-24",
     "posted": {
-      "news": "2026-12-30",
-      "official": "2026-12-30",
-      "tools": "2026-12-30",
-      "releases": "2026-12-30",
-      "events": "2026-12-30",
-      "papers": "2026-12-30",
-      "tutorials": "2026-12-30",
-      "research": "2026-12-30"
+      "news": "2026-12-31",
+      "official": "2026-12-31",
+      "tools": "2026-12-31",
+      "releases": "2026-12-31",
+      "events": "2026-12-31",
+      "papers": "2026-12-31",
+      "tutorials": "2026-12-31",
+      "research": "2026-12-31"
     },
     "seen": {
       "news": [
@@ -2071,7 +2072,21 @@
         "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
         "https://380kv.eu/",
         "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
-        "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c"
+        "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
+        "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTjlGVFhTTk1DLVZIenowRTN4a083U3NTRnVnbFdzSDIxek5nbGFNdW1HMGpEbUhzd1ZET2hBblJVcWx4MTZ1ODNXV2FFdUNVMjNUNTV3VDBuREkycUZEYkxWaW82WjIxZktzczNOcVpSTnk4SEVQYUhnMDJnemJqamRrQnNOa1I2dzBWVg?oc=5",
+        "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOGU0OFkwd29QRjd0blh2REdMOC1sZGItYWcyeU02NlZ3OEdWaHZIbU9DOUE3ZzZSa3k1Tm9EdGMtUm9JLVdiTDhVaE1IazFWc001WnJ5enl5c3V4ZnhpX2FHQmlFanJyc1NwaXpabVVMV3dIcWplRmdZemdxWmlUTUtKaXNxanFhMDhSMEdfRjF5WjVMRXhaYTgyOEQ1ZmxucVg1UHNGWHNuNXhCWkx0NS04VHVzNzRSYWlEN2J4SWUwU3Bw?oc=5",
+        "https://news.google.com/rss/articles/CBMiswFBVV95cUxOX1V3NFFJeDY3bU1CWlhlWWlzb1NnalF2Z19xU3NqbGhKWEtvZlNKenFfRlQzWFkxa0JheXVQVDkzLS1wU21BNGFFZENGblVQYVllbzZ0T2F4NWtMbzVhLTJ5UWpLclkwZkdtODFjbDk3N2MyUDBaX0Y3TEcyOWFYR3VDekdVdWFlanV3TjFuV213ZWMzNWhWamQtVXZ0YndQME00enZNZHNzYnlGRGp1ZEhoWQ?oc=5",
+        "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQaUhzZXhoTWYtb3ZRSG5NdnV6WGJQZS1iVFNVcjZwd2w2SDFmbGlfN0tLVW4wcC1QS0VOc2RKTUk0OHRuZU5tUlJ3bW1qSXNRRHZVQ2J0OVE1REJDeTdSS3VSY1NsdnZ2UkNxVkxqdUpWZDcxYUc5YXlJczFCbHc2Ynpjc2NmUjFMUWQ3LVBhYTgwTnMtVUNjTDRhYU9jYnVNeDMyUl9kQzVmVHdFM0IwbzYtTHRiODBqajhCbFhmbnhDdlNzR1B5WnNFazZldFFEcjF3ZHAwRWxJandQMEhxZk04cnVlUmljbzc1QnFVamRPVVhQcEE?oc=5",
+        "https://news.google.com/rss/articles/CBMiigFBVV95cUxPcmpSOEV5bm1JT19qSkMwMkpqTVVGYkx4ZWVFVFZ5UGRKa3pOX1NfNGl3WGlZR0hqajlTamhfaHBLcHhZYjd6OTBVdmNfbUxFUS1uUzU1RmN1NUZrTjFJaml0MlBRSTR0aVNHTVhpMVRsT1Zxbm1UejktUkl4LVMzUllpbnUxWFV4cFE?oc=5",
+        "https://news.google.com/rss/articles/CBMilgFBVV95cUxPY0ZmMHVYSzcxRU5Xc0NxSmw0RkF5elBDXzQ0NUNEWTF0UlBPX0FibzFiZXZ2SlhyVmtucy1KMmd6ZXFnTnZpbnRJRXMyMHRUMFYwQkxyNjNxZnAtLTBRWmM4dFQ1THlUZFlSeUpRME55YmtKT3ZsVUNyZjBSeXFWbVdxZmQ1b3dvZEhqanFRMWJnQnJ0Wmc?oc=5",
+        "https://news.google.com/rss/articles/CBMivAFBVV95cUxQeGdBa2NqUEplZXZpbU1jb21Wd21pUUc5SDBNRjJ4anB0MVBQZHY4MkU3NGNScVFkUXRkcWZZMTVnUF9CYnViXzJGam9EODVJeWVQd1l2NWNEa2szZXJqZ1gxV0s2SzE2VTUxbWhPdVJlVlFIRlA0VWJUQ013RG1TN2RGbk5qMmtJRmFBUXhsMy0wWXN5a21WRGQ5U0JzcHo5NUxXU1FOdnV0ODM3Qk4wS3c3Z3hZME5HaTYyZw?oc=5",
+        "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html",
+        "https://ladybird.org/posts/windows-alpha/",
+        "https://www.jonathanlhuang.com/llms/",
+        "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
+        "https://chuck.is/usb-c/",
+        "https://news.ycombinator.com/item?id=51090202",
+        "https://github.com/xraymemory/shrooms.md"
       ],
       "official": [
         "https://huggingface.co/blog/allenai/robotrack",
@@ -2245,7 +2260,11 @@
         "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
         "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
         "https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/",
-        "https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/"
+        "https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/",
+        "https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/",
+        "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZUlKOEdkNXpEaWpmZllDUTBBbmNNOWxvUHQzODkxQlJMejlqMHZKOTlRRTNxMEVFdGZpQlhRX1V0NldNWFpicjcwR3JsV1ZoZVAyZUdQbHlBZnd1b2VvamFYLXZobnJrLVpqemctTTgzZ3NTdU9qSmtRcEtrTGFpdDJxWXpZYzAtMXNkRjhNdTdseDltbDN1ZnF3NExTaXUzSUV3aktrSFJQbkZHanQ2anhwNnkta3JXYUpIVk4zeTFtcGJx?oc=5",
+        "https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick/",
+        "https://aws.amazon.com/blogs/machine-learning/from-first-sign-in-to-working-app-aws-quick-user-group-bengaluru/"
       ],
       "tools": [
         "https://github.com/elementalsouls/Claude-BugHunter",
@@ -2655,7 +2674,15 @@
         "https://trydined.com/",
         "https://utilityscoreboard.com/",
         "https://onurgumus.github.io/zero-csharp/beacon/",
-        "https://remodeltotals.com/"
+        "https://remodeltotals.com/",
+        "https://github.com/coreyhaines31/marketingskills",
+        "https://github.com/anhao/ai-pose-gallery-zh",
+        "https://github.com/earthtojake/text-to-cad",
+        "https://github.com/mishafyi/OpenDesign-MCP",
+        "https://lulla.tv/",
+        "https://github.com/rpgeeganage/useless_os",
+        "https://github.com/pkamb/Muter",
+        "https://github.com/warp143-cyber/bloodypdf"
       ],
       "releases": [
         "https://github.com/langchain-ai/langchain/releases/tag/langchain-qdrant%3D%3D1.2.0",
@@ -2893,7 +2920,13 @@
         "https://huggingface.co/papers/2612.41456",
         "https://huggingface.co/papers/2612.34357",
         "https://huggingface.co/papers/2612.32252",
-        "https://huggingface.co/papers/2502.11880"
+        "https://huggingface.co/papers/2502.11880",
+        "https://huggingface.co/papers/2612.39723",
+        "https://huggingface.co/papers/2612.45409",
+        "https://huggingface.co/papers/2612.45408",
+        "https://huggingface.co/papers/2612.44721",
+        "https://huggingface.co/papers/2604.27393",
+        "https://huggingface.co/papers/2509.18154"
       ],
       "tutorials": [
         "https://community.openai.com/t/a-universal-model-that-isnt-allowed-to-be-universal/1419840",
@@ -3265,7 +3298,17 @@
         "https://community.openai.com/t/feature-request-spoken-replies-in-skydive/1451316",
         "https://dev.to/raxxostudios/anthropic-pulls-a-hidden-device-scanner-from-claude-desktop-198o",
         "https://community.openai.com/t/is-chatgpt-ada-and-gpt7-coming-soon/1451312",
-        "https://community.openai.com/t/feature-request-message-bookmarks-pinning-and-quick-navigation-in-chatgpt-conversations/1451311"
+        "https://community.openai.com/t/feature-request-message-bookmarks-pinning-and-quick-navigation-in-chatgpt-conversations/1451311",
+        "https://community.openai.com/t/responses-websocket-undocumented-frequency-penalty-and-presence-penalty-response-fields/1451931",
+        "https://community.openai.com/t/feature-request-studio-quality-text-to-speech/1451928",
+        "https://community.openai.com/t/add-show-in-folder-navigation-and-full-file-path-display-to-chatgpt-library-across-all-platforms/1451927",
+        "https://community.openai.com/t/feature-request-selective-conversation-export-and-documentary-assembly/1451925",
+        "https://dev.to/cygaco/how-to-run-247-multi-project-automations-on-one-auto-stopping-flyio-worker-with-4-tier-ai-routing-1cgn",
+        "https://community.openai.com/t/chatgpt-is-losing-its-human-touch-and-users-shouldnt-have-to-fight-to-be-heard/1451924",
+        "https://community.openai.com/t/rendez-nous-gpt-5-6-sol-svp/1451921",
+        "https://community.openai.com/t/important-discussions-about-experiences-should-not-be-unlisted/1451917",
+        "https://community.openai.com/t/a-satisfied-plus-subscriber-considering-a-100-upgrade-but-losing-trust-in-openais-pricing-practices/1451915",
+        "https://dev.to/aerfan/ai-code-review-my-coding-agent-kept-approving-its-own-bugs-1d4b"
       ],
       "research": [
         "https://research.google/blog/supercharging-transformer-residual-connections/",
@@ -3505,7 +3548,12 @@
         "https://latent.space/p/dailygram/",
         "https://www.lesswrong.com/posts/iJgyZYajjB6ASujps/reward-x-and-get-more-y-as-a-side-effect",
         "https://latent.space/p/ainews-declaude/",
-        "https://www.lesswrong.com/posts/MZYzpfq4cdfgRu3kv/what-the-hell-is-going-on-at-the-other-labs"
+        "https://www.lesswrong.com/posts/MZYzpfq4cdfgRu3kv/what-the-hell-is-going-on-at-the-other-labs",
+        "https://www.lesswrong.com/posts/JexFtbSdwximZexnJ/loebian-descent-an-algorithm-for-udt-that-doesn-t-need-to",
+        "https://www.lesswrong.com/posts/P47eHEA4mQBvSsYbp/china-in-the-last-normal-year",
+        "https://www.lesswrong.com/posts/CWTf8vz8HFHv2DHGY/could-chinese-ip-theft-destroy-the-us-ai-lead",
+        "https://www.lesswrong.com/posts/tnsKroHS4pt9A6ZiZ/little-creature-guys-as-a-service",
+        "https://latent.space/p/ainews-gemini-4-breach/"
       ]
     }
   }
